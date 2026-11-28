@@ -7,17 +7,24 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/10-me-tono-2026-27/10metono-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:001eaaf6:10-me-tono-120",
+        "title": "Σάββατο 28 Νοεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/10-me-tono/20261128-10-me-tono.jpg"
+      },
+      {
         "id": "greek_tv:ert:001eaaf6:10-me-tono-119",
         "title": "Κυριακή 22 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/10-me-tono/20261122-10-me-tono.jpg"
       },
       {
         "id": "greek_tv:ert:001eaaf6:10-me-tono-118",
         "title": "Σάββατο 21 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/10-me-tono/20261121-10-me-tono.jpg"
       }
     ]

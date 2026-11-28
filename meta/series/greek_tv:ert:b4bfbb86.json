@@ -404,6 +404,13 @@
         "season": 4,
         "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/3-7.jpg"
+      },
+      {
+        "id": "greek_tv:ert:b4bfbb86:start-59",
+        "title": "Μιχάλη Δέλτα",
+        "season": 4,
+        "episode": 6,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/7-2.jpg"
       }
     ]
   }

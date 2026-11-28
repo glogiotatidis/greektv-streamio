@@ -33,6 +33,13 @@
         "season": 2,
         "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/synora-ep09.jpg"
+      },
+      {
+        "id": "greek_tv:ert:39538063:sunora-146",
+        "title": "Η Eπικαιρότητα στις Xώρες των Βαλκανίων | 28.11.26",
+        "season": 2,
+        "episode": 5,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/synora/20261128-synora-ekp10.jpg"
       }
     ]
   }

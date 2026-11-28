@@ -7,80 +7,87 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:xn6e3w38ke597zpht7kn7m7c",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 27/11/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:kvlhvcj6til272gwb1ga7ev5",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 26/11/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:wifu83vygvrf7cnrs1icfr9c",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 25/11/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:ktsu35ryzg5dh867hwft6sf2",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 24/11/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:dwqseizpqkofh3q01c4q69bm",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 23/11/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:m880nxecey7d5s4gr3as4wiy",
-        "title": "Εργαζόμενη στα σπιτάκια ανακύκλωσης μιλάει στις Αποκαλύψεις Εργαζόμενη στα σπιτάκια ανακύκλωσης: «Δεχόμασταν καθημερινά απειλές να παραιτηθούμε – πήγαμε στην...",
+        "id": "greek_tv:ant1:106cd1b4:jgot8w0uuz6un5gcyayxqd43",
+        "title": "Αγρίνιο: Η περιγραφή της 15χρονης που οδήγησε στη σύλληψη των γονέων της",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:g36ryun8awn64fjg6trla8on",
-        "title": "Επιχείρηση «σκούπα» από την ευρωπαϊκή εισαγγελία Συνέλαβαν εκδότες και επιχειρηματίες.",
+        "id": "greek_tv:ant1:106cd1b4:ouwequuj0dowtk77j4giqc1y",
+        "title": "Αποκάλυψη σοκ: Η μητέρα φέρεται να έκλεινε τα ραντεβού της 15χρονης με ηλικιωμένους",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:svsjsand2nzlixzzskyagcp8",
-        "title": "Αποκλειστική συνέντευξη του 63χρονου που συνελήφθη για τη δολοφονία της γυναίκας του στο Θησείο",
+        "id": "greek_tv:ant1:106cd1b4:g1fw70n72jxcqjdy0rqq9891",
+        "title": "Ο Κώστας Γιαννόπουλος, πρόεδρος «Χαμόγελο του παιδιού» μιλάει στις Αποκαλύψεις Γονείς φέρονται να εξέδιδαν την 15χρονη κόρη τους από όταν ήταν 8 ετών.",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:mkdh38c77ftieopl8rbfqqxc",
-        "title": "15χρονος μεταφέρθηκε από ιδιωτικό σχολείο στο νοσοκομείο σε ημιλιπόθυμη κατάσταση Ερευνάται αν προηγήθηκε χρήση ουσιών",
+        "id": "greek_tv:ant1:106cd1b4:wp74zfwpf47fvotrgzsqclqh",
+        "title": "Αβεβαιότητα για τους απλήρωτους εργαζομένους στα σπιτάκια ανακύκλωσης - Μέρος Α",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:gwrnmyeyxpxlefswfvupbqvq",
-        "title": "Ο Γρηγόρης Κωνσταντέλλος, Δήμαρχος Βάρης-Βούλας-Βουλιαγμένης, μιλάει στις Αποκαλύψεις Γρηγόρης Κωνσταντέλλος: «Δέχθηκα πιέσεις για όσα υποστήριξα σχετικά με τα σπιτάκια ανακύκλωσης»",
+        "id": "greek_tv:ant1:106cd1b4:c9v80j2dcq9s4rcb28g4dzc4",
+        "title": "Γ. Σμυρνιώτης: «Διεκδικούμε 2,5 εκατομμύρια ευρώ για τα σπιτάκια ανακύκλωσης» Ο Γ. Σμυρνιώτης, πρόεδρος Περιφ. Συνδ. Φορέων Διαχ/σης Στ. Αποβλήτων Πελ/σου μιλάει στις Αποκαλύψεις",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:lo5y5fpwmp529h61gdyhpi26",
-        "title": "Αποκλειστικό: Το ανώνυμο e-mail που ξεσκέπασε τη δράση του κυκλώματος των ένστολων και των λογιστών",
+        "id": "greek_tv:ant1:106cd1b4:wvjgus8ns1hvspwrd85ksl26",
+        "title": "Αποκάλυψη: 201 αναφορές στην Ευρωπαϊκή Εισαγγελία με εκτιμώμενες ζημιές 2,68 δις για την Ελλάδα μέσα στο 2025",
         "season": 1,
         "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:xvojomhq6cdby9unomxnrxmk",
+        "title": "Αβεβαιότητα για τους απλήρωτους εργαζομένους στα σπιτάκια ανακύκλωσης – Μέρος Β «Φοβούνται να κάνουν καταγγελίες»",
+        "season": 1,
+        "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:c6aewf4q6gzaxq64euikkpxm",
         "title": "Αποκαλύψεις - Καθημερινά στις 14:00",
         "season": 1,
-        "episode": 11,
+        "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       }
     ]

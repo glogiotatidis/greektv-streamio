@@ -12,6 +12,13 @@
         "season": 1,
         "episode": 1,
         "thumbnail": "https://files2.app.ertflix.gr/2026/news24/stash-ert3/ert3-2026-11-21-15h37m51s420.jpg"
+      },
+      {
+        "id": "greek_tv:ert:98d742ed:stase-63",
+        "title": "Σάββατο 28 Νοεμβρίου 2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/stash-ert3/20261128-stasi.jpg"
       }
     ]
   }

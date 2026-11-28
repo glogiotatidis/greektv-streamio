@@ -445,12 +445,6 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/presidents/presidents_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:89d469bc",
-      "type": "series",
-      "name": "Maradona",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/marantona_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:279bb5b0",
       "type": "series",
       "name": "Ειδήσεις Ι Βραδινό Δελτίο",
@@ -1333,6 +1327,12 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/10-me-tono-2026-27/10metono-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:71312c4c",
+      "type": "series",
+      "name": "Καλημέρα Είπαμε;",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:3dd8b92c",
       "type": "series",
       "name": "Σαββατοκύριακο από τις 5",
@@ -1361,6 +1361,12 @@
       "type": "series",
       "name": "Όσα Φέρνει η Μνήμη",
       "poster": "https://files2.app.ertflix.gr/2026/shows/osa-phernei-e-mneme/osaferneihmnimi-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:46f1ec39",
+      "type": "series",
+      "name": "Πόλο | Α1 Ανδρών 2026-27",
+      "poster": "https://files2.app.ertflix.gr/files/sports/polo-a1-men-2026-2027/wpl-m-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:c746c86f",

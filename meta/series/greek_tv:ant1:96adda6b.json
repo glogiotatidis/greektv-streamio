@@ -56,13 +56,6 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
-        "id": "greek_tv:ant1:96adda6b:jxmyj9cvhbaei2g1gwwnl4ol",
-        "title": "THE 2NIGHT SHOW – ΕΠΕΙΣΟΔΙΟ 13 – 11ος ΚΥΚΛΟΣ",
-        "season": 11,
-        "episode": 13,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
-      },
-      {
         "id": "greek_tv:ant1:96adda6b:i7x8wo9ikrbo96ms25c0jqu2",
         "title": "THE 2NIGHT SHOW – ΕΠΕΙΣΟΔΙΟ 14 – 11ος ΚΥΚΛΟΣ",
         "season": 11,
@@ -77,10 +70,17 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
-        "id": "greek_tv:ant1:96adda6b:vsdqzz246a1lrz1lk81mb9i4",
+        "id": "greek_tv:ant1:96adda6b:yg4obm1g96adkd13ie1fgcan",
         "title": "THE 2NIGHT SHOW – BEST OF – 11ος ΚΥΚΛΟΣ",
         "season": 11,
         "episode": 16,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:96adda6b:vsdqzz246a1lrz1lk81mb9i4",
+        "title": "THE 2NIGHT SHOW – BEST OF – 11ος ΚΥΚΛΟΣ",
+        "season": 11,
+        "episode": 17,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       }
     ]

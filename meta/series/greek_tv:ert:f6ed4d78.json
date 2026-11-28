@@ -89,6 +89,13 @@
         "season": 1,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262737-pyrgos-marko.jpg"
+      },
+      {
+        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-40",
+        "title": "Μαρκό - ΠΑΟΚ Β' | 13η Αγωνιστική | 28.11.26",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261128-marco-paok-hls.jpg"
       }
     ]
   }

@@ -516,6 +516,20 @@
         "season": 1,
         "episode": 73,
         "thumbnail": "https://files2.app.ertflix.gr/files/paidika/tok-tok/ks011162-0076-tok-tok-pame-ston-paidiatro-gia-embolio.jpg"
+      },
+      {
+        "id": "greek_tv:ert:34597924:tok-tok-74",
+        "title": "Οι Περιπέτειες στο Κυκλοφοριακό Πάρκο",
+        "season": 1,
+        "episode": 74,
+        "thumbnail": "https://files2.app.ertflix.gr/files/paidika/tok-tok/ks011162-0077-tok-tok-oi-peripeteies-sto-kukloforiako-parko.jpg"
+      },
+      {
+        "id": "greek_tv:ert:34597924:tok-tok-75",
+        "title": "Η Τέχνης της Γλυπτικής",
+        "season": 1,
+        "episode": 75,
+        "thumbnail": "https://files2.app.ertflix.gr/files/paidika/tok-tok/ks011162-0075-tok-tok-h-texnh-ths-gluptikhs.jpg"
       }
     ]
   }

@@ -509,6 +509,13 @@
         "season": 2,
         "episode": 10,
         "thumbnail": "https://files2.app.ertflix.gr/2026/shows/mindzet/ert3-2026-11-21-18h27m48s074.jpg"
+      },
+      {
+        "id": "greek_tv:ert:8300898f:mindzet-75",
+        "title": "Ζώα και Άνθρωποι: Μια σχέση ζωής | 28.11.26",
+        "season": 2,
+        "episode": 11,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/shows/mindzet/20261128-mindz.jpg"
       }
     ]
   }

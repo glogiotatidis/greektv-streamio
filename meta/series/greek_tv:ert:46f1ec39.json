@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:ert:46f1ec39",
+    "type": "series",
+    "name": "Πόλο | Α1 Ανδρών 2026-27",
+    "poster": "https://files2.app.ertflix.gr/files/sports/polo-a1-men-2026-2027/wpl-m-ertflix-img.jpg",
+    "background": "https://files2.app.ertflix.gr/files/sports/polo-a1-men-2026-2027/polo-a1-men-hbbtv-bg.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ert:46f1ec39:polo-a1-andron-2026-3",
+        "title": "Παλαιό Φάληρο - Υδραϊκός ΝΟ | 9η Αγωνιστική | 28.11.26",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/polo/20261128-palaio-faliro-ydraikos-polo-andrwn.jpg"
+      }
+    ]
+  }
+}

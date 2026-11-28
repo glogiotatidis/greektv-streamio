@@ -544,6 +544,13 @@
         "season": 3,
         "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/ps058530-0007-parea-s03-afieroma-kougioumtzis.jpg"
+      },
+      {
+        "id": "greek_tv:ert:24a6f915:parea-81",
+        "title": "Ελαφρό Τραγούδι",
+        "season": 3,
+        "episode": 6,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/ps058530-0008-parea.jpg"
       }
     ]
   }

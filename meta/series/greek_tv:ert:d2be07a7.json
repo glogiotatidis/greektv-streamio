@@ -54,6 +54,13 @@
         "season": 1,
         "episode": 7,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/i-ellada-sta-mouseia-tou-kosmou/ds022639-0007-i-ellada-sta-mouseia-tou-kosmou-ep07-elvetia-500kbps.jpg"
+      },
+      {
+        "id": "greek_tv:ert:d2be07a7:e-ellada-sta-mouseia-tou-kosmou-8",
+        "title": "Βενετία",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/i-ellada-sta-mouseia-tou-kosmou/ds022639-0008-i-ellada-sta-mouseia-tou-kosmou-ep08-venetia.jpg"
       }
     ]
   }
