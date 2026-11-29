@@ -445,6 +445,12 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/presidents/presidents_landscape.jpg"
     },
     {
+      "id": "greek_tv:skai:89d469bc",
+      "type": "series",
+      "name": "Maradona",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/marantona_landscape.jpg"
+    },
+    {
       "id": "greek_tv:skai:279bb5b0",
       "type": "series",
       "name": "Ειδήσεις Ι Βραδινό Δελτίο",
@@ -497,6 +503,12 @@
       "type": "series",
       "name": "Live You",
       "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:5ddd967f",
+      "type": "series",
+      "name": "Καλημέρα",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/kalimera_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:f793384c",
@@ -625,16 +637,16 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/ta_fantasmata/final/fantasmata-1920x1080-final.jpg"
     },
     {
+      "id": "greek_tv:star_channel:3f92c17e",
+      "type": "series",
+      "name": "ΜΑΥΡΟΙ ΠΙΝΑΚΕΣ",
+      "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/mavroi_pinakes/temp/mavroi_pinakes-1920x1080-temp.png"
+    },
+    {
       "id": "greek_tv:star_channel:17bfa241",
       "type": "series",
       "name": "IQ 160",
       "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
-    },
-    {
-      "id": "greek_tv:star_channel:41aa8960",
-      "type": "series",
-      "name": "ΣΤΑ ΣΥΝΟΡΑ",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/sta_sunora/final/sta_synora-1920x1080.jpg"
     },
     {
       "id": "greek_tv:star_channel:85137388",
@@ -667,10 +679,10 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/to_mperdema/to_mperdema-1903x650a.jpg"
     },
     {
-      "id": "greek_tv:star_channel:3f92c17e",
+      "id": "greek_tv:star_channel:41aa8960",
       "type": "series",
-      "name": "ΜΑΥΡΟΙ ΠΙΝΑΚΕΣ",
-      "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/mavroi_pinakes/temp/mavroi_pinakes-1920x1080-temp.png"
+      "name": "ΣΤΑ ΣΥΝΟΡΑ",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/sta_sunora/final/sta_synora-1920x1080.jpg"
     },
     {
       "id": "greek_tv:star_channel:cc3be537",
@@ -853,10 +865,16 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-mia-gineka-cover-horizontal-1.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:432608b9",
+      "id": "greek_tv:alpha_tv:2851e75f",
       "type": "series",
-      "name": "Να Μ’ αγαπάς",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/07/alphatv-series-na-magapas-cover-horizontal1.jpg"
+      "name": "Οι Κόρες της Αρετής",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-i-kores-tis-aretis-cover-horizontal.jpg"
+    },
+    {
+      "id": "greek_tv:alpha_tv:7d15f92d",
+      "type": "series",
+      "name": "Το Σόι σου",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2026/03/alphaty-series-to-soi-sou-cover-horozontal-hp-3.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:35ed0a8d",
@@ -865,10 +883,10 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-fonoi-sto-kabanario-2-cover-horizontal-3.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:16aaec68",
+      "id": "greek_tv:alpha_tv:3d7bffbc",
       "type": "series",
-      "name": "Να Με Λες Μαμά",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-na-me-les-mama-cover-horizontal.jpg"
+      "name": "Αγαπημένες Σειρές: Μπαμπά, Σ΄αγαπώ!",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:ee0003ae",
@@ -877,10 +895,10 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-oikogeneiakes-istories-cover-horizontal-1.png"
     },
     {
-      "id": "greek_tv:alpha_tv:3d7bffbc",
+      "id": "greek_tv:alpha_tv:288533c1",
       "type": "series",
-      "name": "Αγαπημένες Σειρές: Μπαμπά, Σ΄αγαπώ!",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
+      "name": "Μην αρχίζεις τη μουρμούρα",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-min-arxizeis-tin-mourmoura-cover-horizontal.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:f5fba049",
@@ -901,22 +919,22 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2024/07/alphatv-series-agios-erotas-cover-horizontal-1.jpg"
     },
     {
+      "id": "greek_tv:alpha_tv:432608b9",
+      "type": "series",
+      "name": "Να Μ’ αγαπάς",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/07/alphatv-series-na-magapas-cover-horizontal1.jpg"
+    },
+    {
       "id": "greek_tv:alpha_tv:91f84ee5",
       "type": "series",
       "name": "Porto Leone – Στη Γειτονιά με τα Κόκκινα Φανάρια",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-porto-leone-cover-horizontal-3.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:2851e75f",
+      "id": "greek_tv:alpha_tv:16aaec68",
       "type": "series",
-      "name": "Οι Κόρες της Αρετής",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-i-kores-tis-aretis-cover-horizontal.jpg"
-    },
-    {
-      "id": "greek_tv:alpha_tv:7d15f92d",
-      "type": "series",
-      "name": "Το Σόι σου",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2026/03/alphaty-series-to-soi-sou-cover-horozontal-hp-3.jpg"
+      "name": "Να Με Λες Μαμά",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-na-me-les-mama-cover-horizontal.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:dd3a1b4a",
@@ -941,12 +959,6 @@
       "type": "series",
       "name": "Η Λέξη Που Δε Λες",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-i-lejh-pou-den-les-cover-horizontal.jpg"
-    },
-    {
-      "id": "greek_tv:alpha_tv:288533c1",
-      "type": "series",
-      "name": "Μην αρχίζεις τη μουρμούρα",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-min-arxizeis-tin-mourmoura-cover-horizontal.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:0b21b2b8",
@@ -1141,6 +1153,12 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2021/10/alphatv-shows-protagonistes-cover-horizontal-1.jpg"
     },
     {
+      "id": "greek_tv:ert:71312c4c",
+      "type": "series",
+      "name": "Καλημέρα Είπαμε;",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:1966f29c",
       "type": "series",
       "name": "Volley League Ανδρών 2026-27",
@@ -1235,12 +1253,6 @@
       "type": "series",
       "name": "10' με Τόνο",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/10-me-tono-2026-27/10metono-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:71312c4c",
-      "type": "series",
-      "name": "Καλημέρα Είπαμε;",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:34597924",
@@ -1819,16 +1831,16 @@
       "poster": "https://files2.app.ertflix.gr/files/mousiki/tamystikatismousikis/ta-mystika-ths-mousikhs-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:d8d84d3c",
+      "type": "series",
+      "name": "Νησιά στην Άκρη",
+      "poster": "https://files2.app.ertflix.gr/2024/docs/nisia-stin-akri/se2/nisia-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:84bd65a2",
       "type": "series",
       "name": "Μεσόγειος",
       "poster": "https://files2.app.ertflix.gr/files/mousiki/mesogeios/mediterranea-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:002c1bc7",
-      "type": "series",
-      "name": "Στους Δρόμους των Ελλήνων",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/stous-dromous-twn-ellhnwn/stous-dromous-twn-ellhnwn-tsoklh-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:be4be020",
@@ -1873,10 +1885,10 @@
       "poster": "https://files2.app.ertflix.gr/2023/ert3/akrites/akrites-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:d8d84d3c",
+      "id": "greek_tv:ert:002c1bc7",
       "type": "series",
-      "name": "Νησιά στην Άκρη",
-      "poster": "https://files2.app.ertflix.gr/2024/docs/nisia-stin-akri/se2/nisia-ertflix-img.jpg"
+      "name": "Στους Δρόμους των Ελλήνων",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/stous-dromous-twn-ellhnwn/stous-dromous-twn-ellhnwn-tsoklh-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:f297eb99",
@@ -2029,16 +2041,16 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/mousikes-oikogeneies/mousikes-oikogeneies-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:8efa5033",
+      "type": "series",
+      "name": "24 Ώρες στην Ελλάδα",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-24oresellada-640x360.jpg"
+    },
+    {
       "id": "greek_tv:ert:300a4390",
       "type": "series",
       "name": "Όψον και Ψαλμός",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-poster-opson-psalmos-500x750.jpg"
-    },
-    {
-      "id": "greek_tv:ert:31edeb0e",
-      "type": "series",
-      "name": "Επικίνδυνες",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epikindynes/epikindynes-ertflix-poster.jpg"
     },
     {
       "id": "greek_tv:ert:e78a7be6",
@@ -2083,10 +2095,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epoxi-eikonon/epoxi-eikonwn-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:8efa5033",
+      "id": "greek_tv:ert:31edeb0e",
       "type": "series",
-      "name": "24 Ώρες στην Ελλάδα",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-24oresellada-640x360.jpg"
+      "name": "Επικίνδυνες",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epikindynes/epikindynes-ertflix-poster.jpg"
     },
     {
       "id": "greek_tv:ert:fcccf3c7",

@@ -8,30 +8,9 @@
     "videos": [
       {
         "id": "greek_tv:skai:4acf28c2:2026-11-27-05",
-        "title": "27/11/2026",
+        "title": "Επεισόδιο 70",
         "season": 1,
-        "episode": 27,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/prwti_eikona_landscape_1.%5B1%5D.jpg"
-      },
-      {
-        "id": "greek_tv:skai:4acf28c2:2026-11-24-05",
-        "title": "Επεισόδιο 67",
-        "season": 1,
-        "episode": 67,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/prwti_eikona_landscape_1.%5B1%5D.jpg"
-      },
-      {
-        "id": "greek_tv:skai:4acf28c2:2026-11-25-05",
-        "title": "Επεισόδιο 68",
-        "season": 1,
-        "episode": 68,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/prwti_eikona_landscape_1.%5B1%5D.jpg"
-      },
-      {
-        "id": "greek_tv:skai:4acf28c2:2026-11-26-05",
-        "title": "Επεισόδιο 69",
-        "season": 1,
-        "episode": 69,
+        "episode": 70,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/prwti_eikona_landscape_1.%5B1%5D.jpg"
       }
     ]

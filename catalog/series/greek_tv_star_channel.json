@@ -7,16 +7,16 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/ta_fantasmata/final/fantasmata-1920x1080-final.jpg"
     },
     {
+      "id": "greek_tv:star_channel:3f92c17e",
+      "type": "series",
+      "name": "ΜΑΥΡΟΙ ΠΙΝΑΚΕΣ",
+      "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/mavroi_pinakes/temp/mavroi_pinakes-1920x1080-temp.png"
+    },
+    {
       "id": "greek_tv:star_channel:17bfa241",
       "type": "series",
       "name": "IQ 160",
       "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
-    },
-    {
-      "id": "greek_tv:star_channel:41aa8960",
-      "type": "series",
-      "name": "ΣΤΑ ΣΥΝΟΡΑ",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/sta_sunora/final/sta_synora-1920x1080.jpg"
     },
     {
       "id": "greek_tv:star_channel:85137388",
@@ -49,10 +49,10 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/to_mperdema/to_mperdema-1903x650a.jpg"
     },
     {
-      "id": "greek_tv:star_channel:3f92c17e",
+      "id": "greek_tv:star_channel:41aa8960",
       "type": "series",
-      "name": "ΜΑΥΡΟΙ ΠΙΝΑΚΕΣ",
-      "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/mavroi_pinakes/temp/mavroi_pinakes-1920x1080-temp.png"
+      "name": "ΣΤΑ ΣΥΝΟΡΑ",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/sta_sunora/final/sta_synora-1920x1080.jpg"
     },
     {
       "id": "greek_tv:star_channel:cc3be537",

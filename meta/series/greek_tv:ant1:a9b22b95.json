@@ -7,8 +7,8 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_The_Roadshow_3_1920x780_a3024e7003.jpg",
     "videos": [
       {
-        "id": "greek_tv:ant1:a9b22b95:rq8hkor3ch0ecabq1zdpvge7",
-        "title": "Τhe Roadshow - Σάββατο στις 21:00",
+        "id": "greek_tv:ant1:a9b22b95:ynp9bfmop20ms0tv4vlnffhn",
+        "title": "The Roadshow - Σάββατο στις 21:00",
         "season": 1,
         "episode": 1,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_The_Roadshow_3_1920x780_a3024e7003.jpg"
@@ -18,6 +18,13 @@
         "title": "THE ROADSHOW – ΕΠΕΙΣΟΔΙΟ 07 – 3η ΣΕΖΟΝ",
         "season": 3,
         "episode": 7,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_The_Roadshow_3_1920x780_a3024e7003.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a9b22b95:tu6c24q8u7rv3o8sjvu0yols",
+        "title": "THE ROADSHOW – ΕΠΕΙΣΟΔΙΟ 08 – 3η ΣΕΖΟΝ",
+        "season": 3,
+        "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_The_Roadshow_3_1920x780_a3024e7003.jpg"
       }
     ]

@@ -7,39 +7,39 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:71312c4c:kalemera-eipame-193",
+        "title": "Κυριακή 29 Νοεμβρίου 2026",
+        "season": 3,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/ls029107-0023-20261129-kalhmera.jpg"
+      },
+      {
         "id": "greek_tv:ert:71312c4c:kalemera-eipame-192",
         "title": "Σάββατο 28 Νοεμβρίου 2026",
         "season": 3,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/ls029107-0022-20261128-kalhmera.jpg"
       },
       {
         "id": "greek_tv:ert:71312c4c:kalemera-eipame-191",
         "title": "Κυριακή 22 Νοεμβρίου 2026",
         "season": 3,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/20261122-kalhmera.jpg"
       },
       {
         "id": "greek_tv:ert:71312c4c:kalemera-eipame-189",
         "title": "Σάββατο 21 Νοεμβρίου 2026",
         "season": 3,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/20261121-kalhmera.jpg"
       },
       {
         "id": "greek_tv:ert:71312c4c:kalemera-eipame-190",
         "title": "Κυριακή 15 Νοεμβρίου 2026",
         "season": 3,
-        "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/20261115-kalimera.jpg"
-      },
-      {
-        "id": "greek_tv:ert:71312c4c:kalemera-eipame-188",
-        "title": "Σάββατο 14 Νοεμβρίου 2026",
-        "season": 3,
         "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/20261114-kalimera.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/20261115-kalimera.jpg"
       }
     ]
   }

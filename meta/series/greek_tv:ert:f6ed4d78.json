@@ -96,6 +96,20 @@
         "season": 1,
         "episode": 13,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261128-marco-paok-hls.jpg"
+      },
+      {
+        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-39",
+        "title": "Ελλάς Σύρου - ΑΕΛ Novibet | 13η Αγωνιστική | 29.11.26",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/super-league-2/20261129-ellas-syrou-larisa-hls.jpg"
+      },
+      {
+        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-41",
+        "title": "Αναγέννηση Καρδίτσας - Ολυμπιακός Β' | 13η Αγωνιστική | 29.11.26",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261129-sl2-anag-karditsas-olympiakosb.jpg"
       }
     ]
   }

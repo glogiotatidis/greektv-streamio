@@ -8,38 +8,24 @@
     "videos": [
       {
         "id": "greek_tv:skai:279bb5b0:2026-11-27-19",
-        "title": "27/11/2026",
+        "title": "Επεισόδιο 97",
         "season": 1,
-        "episode": 27,
+        "episode": 97,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
       },
       {
         "id": "greek_tv:skai:279bb5b0:2026-11-28-19",
-        "title": "28/11/2026",
+        "title": "Επεισόδιο 98",
         "season": 1,
-        "episode": 28,
+        "episode": 98,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
       },
       {
-        "id": "greek_tv:skai:279bb5b0:2026-11-24-19",
-        "title": "Επεισόδιο 94",
+        "id": "greek_tv:skai:279bb5b0:2026-11-29-19",
+        "title": "Επεισόδιο 99",
         "season": 1,
-        "episode": 94,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:279bb5b0:2026-11-25-19",
-        "title": "Επεισόδιο 95",
-        "season": 1,
-        "episode": 95,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:279bb5b0:2026-11-26-19",
-        "title": "Επεισόδιο 96",
-        "season": 1,
-        "episode": 96,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
+        "episode": 99,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
       }
     ]
   }
