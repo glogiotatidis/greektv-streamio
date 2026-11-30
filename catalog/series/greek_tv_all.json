@@ -637,16 +637,16 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/ta_fantasmata/final/fantasmata-1920x1080-final.jpg"
     },
     {
-      "id": "greek_tv:star_channel:3f92c17e",
-      "type": "series",
-      "name": "ΜΑΥΡΟΙ ΠΙΝΑΚΕΣ",
-      "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/mavroi_pinakes/temp/mavroi_pinakes-1920x1080-temp.png"
-    },
-    {
       "id": "greek_tv:star_channel:17bfa241",
       "type": "series",
       "name": "IQ 160",
       "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
+    },
+    {
+      "id": "greek_tv:star_channel:41aa8960",
+      "type": "series",
+      "name": "ΣΤΑ ΣΥΝΟΡΑ",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/sta_sunora/final/sta_synora-1920x1080.jpg"
     },
     {
       "id": "greek_tv:star_channel:85137388",
@@ -679,10 +679,10 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/to_mperdema/to_mperdema-1903x650a.jpg"
     },
     {
-      "id": "greek_tv:star_channel:41aa8960",
+      "id": "greek_tv:star_channel:3f92c17e",
       "type": "series",
-      "name": "ΣΤΑ ΣΥΝΟΡΑ",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/sta_sunora/final/sta_synora-1920x1080.jpg"
+      "name": "ΜΑΥΡΟΙ ΠΙΝΑΚΕΣ",
+      "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/mavroi_pinakes/temp/mavroi_pinakes-1920x1080-temp.png"
     },
     {
       "id": "greek_tv:star_channel:cc3be537",
@@ -1831,16 +1831,16 @@
       "poster": "https://files2.app.ertflix.gr/files/mousiki/tamystikatismousikis/ta-mystika-ths-mousikhs-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:d8d84d3c",
-      "type": "series",
-      "name": "Νησιά στην Άκρη",
-      "poster": "https://files2.app.ertflix.gr/2024/docs/nisia-stin-akri/se2/nisia-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:84bd65a2",
       "type": "series",
       "name": "Μεσόγειος",
       "poster": "https://files2.app.ertflix.gr/files/mousiki/mesogeios/mediterranea-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:002c1bc7",
+      "type": "series",
+      "name": "Στους Δρόμους των Ελλήνων",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/stous-dromous-twn-ellhnwn/stous-dromous-twn-ellhnwn-tsoklh-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:be4be020",
@@ -1885,10 +1885,10 @@
       "poster": "https://files2.app.ertflix.gr/2023/ert3/akrites/akrites-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:002c1bc7",
+      "id": "greek_tv:ert:d8d84d3c",
       "type": "series",
-      "name": "Στους Δρόμους των Ελλήνων",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/stous-dromous-twn-ellhnwn/stous-dromous-twn-ellhnwn-tsoklh-ertflix-img.jpg"
+      "name": "Νησιά στην Άκρη",
+      "poster": "https://files2.app.ertflix.gr/2024/docs/nisia-stin-akri/se2/nisia-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:f297eb99",
@@ -2041,16 +2041,16 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/mousikes-oikogeneies/mousikes-oikogeneies-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:8efa5033",
-      "type": "series",
-      "name": "24 Ώρες στην Ελλάδα",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-24oresellada-640x360.jpg"
-    },
-    {
       "id": "greek_tv:ert:300a4390",
       "type": "series",
       "name": "Όψον και Ψαλμός",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-poster-opson-psalmos-500x750.jpg"
+    },
+    {
+      "id": "greek_tv:ert:31edeb0e",
+      "type": "series",
+      "name": "Επικίνδυνες",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epikindynes/epikindynes-ertflix-poster.jpg"
     },
     {
       "id": "greek_tv:ert:e78a7be6",
@@ -2095,10 +2095,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epoxi-eikonon/epoxi-eikonwn-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:31edeb0e",
+      "id": "greek_tv:ert:8efa5033",
       "type": "series",
-      "name": "Επικίνδυνες",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epikindynes/epikindynes-ertflix-poster.jpg"
+      "name": "24 Ώρες στην Ελλάδα",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-24oresellada-640x360.jpg"
     },
     {
       "id": "greek_tv:ert:fcccf3c7",
