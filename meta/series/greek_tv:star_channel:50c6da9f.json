@@ -89,27 +89,6 @@
         "season": 1,
         "episode": 12,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:50c6da9f:mission-dance",
-        "title": "Mission Dance",
-        "season": 1,
-        "episode": 13,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:50c6da9f:mission-popcorn",
-        "title": "Mission Popcorn",
-        "season": 1,
-        "episode": 14,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:50c6da9f:mission-calm",
-        "title": "Mission Calm",
-        "season": 1,
-        "episode": 15,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       }
     ]
   }

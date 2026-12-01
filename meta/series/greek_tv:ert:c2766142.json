@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "id": "greek_tv:ert:c2766142",
+    "type": "series",
+    "name": "ΜαγειριKidz",
+    "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg",
+    "background": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-hbbtv-bg.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ert:c2766142:mageirikidz-1",
+        "title": "Έρρικα Πρεζεράκου",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0008-mageirikidz-ep01-prezerakou.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c2766142:mageirikidz-2",
+        "title": "Θανάσης Βισκαδουράκης",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0010-mageirikidz-ep02-viskadourakis.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c2766142:mageirikidz-3",
+        "title": "Μάξιμος Μουμούρης",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0009-mageirikidz-ep03-moumouris.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c2766142:mageirikidz-4",
+        "title": "Μαρία Λουίζα Βούρου",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0004-mageirikidz-ep04-vourou.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c2766142:mageirikidz-5",
+        "title": "Μαντώ Γαστεράτου",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0007-mageirikidz-ep05-gasteratou.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c2766142:mageirikidz-6",
+        "title": "Στέλιος Κρητικός",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0001-mageirikidz-ep06-krhtikos.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c2766142:mageirikidz-7",
+        "title": "Κάρμεν Ρουγγέρη",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0016-mageirikidz-ep07-rouggeri.jpg"
+      }
+    ]
+  }
+}

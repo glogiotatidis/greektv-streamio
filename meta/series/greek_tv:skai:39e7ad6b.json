@@ -8,9 +8,9 @@
     "videos": [
       {
         "id": "greek_tv:skai:39e7ad6b:2026-09-01-01",
-        "title": "Επεισόδιο 2",
+        "title": "01/09/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 1,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2024_2025/diki_land.jpg"
       },
       {
@@ -88,6 +88,13 @@
         "title": "Επεισόδιο 14",
         "season": 1,
         "episode": 14,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2024_2025/diki_land.jpg"
+      },
+      {
+        "id": "greek_tv:skai:39e7ad6b:2026-12-01-01",
+        "title": "Επεισόδιο 15",
+        "season": 1,
+        "episode": 15,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2024_2025/diki_land.jpg"
       }
     ]

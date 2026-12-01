@@ -85,6 +85,12 @@
       "poster": "https://files2.app.ertflix.gr/2026/shows/perimetros-26-27/perimetros-ertflix-img-2026-2027.jpg"
     },
     {
+      "id": "greek_tv:ert:c2766142",
+      "type": "series",
+      "name": "ΜαγειριKidz",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:e92f15a0",
       "type": "series",
       "name": "20ο Φεστιβάλ Ελληνικού Ντοκιμαντέρ Χαλκίδας",
@@ -263,12 +269,6 @@
       "type": "series",
       "name": "Ποδόσφαιρο Γυναικών | Α' Εθνική 2026-27",
       "poster": "https://files2.app.ertflix.gr/files/sports/podosfairo-a1-gynaikwn/womensfootballleague26-27-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:66c767f5",
-      "type": "series",
-      "name": "67ο Φεστιβάλ Κινηματογράφου Θεσσαλονίκης",
-      "poster": "https://files2.app.ertflix.gr/2026/festivals/67o-phestibal-kinematographou-thessalonikes/67o-festival-kinima-thess-horizontalposter.jpg"
     },
     {
       "id": "greek_tv:ert:890d264d",

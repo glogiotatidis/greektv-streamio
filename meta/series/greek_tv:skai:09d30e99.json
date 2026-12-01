@@ -7,20 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:09d30e99:2026-11-11-18",
-        "title": "Επεισόδιο 37",
-        "season": 1,
-        "episode": 37,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_37.jpg"
-      },
-      {
-        "id": "greek_tv:skai:09d30e99:2026-11-12-18",
-        "title": "Επεισόδιο 38",
-        "season": 1,
-        "episode": 38,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_38.jpg"
-      },
-      {
         "id": "greek_tv:skai:09d30e99:2026-11-13-18",
         "title": "Επεισόδιο 39",
         "season": 1,
@@ -88,13 +74,20 @@
         "title": "Επεισόδιο 48",
         "season": 1,
         "episode": 48,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg"
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_48.jpg"
       },
       {
         "id": "greek_tv:skai:09d30e99:2026-11-27-18",
-        "title": "Αντώνιος & Κλεοπάτρα | Επεισόδιο 49 27/11/2026",
+        "title": "Επεισόδιο 49",
         "season": 1,
         "episode": 49,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_49.jpg"
+      },
+      {
+        "id": "greek_tv:skai:09d30e99:2026-11-30-18",
+        "title": "Επεισόδιο 50",
+        "season": 1,
+        "episode": 50,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg"
       }
     ]

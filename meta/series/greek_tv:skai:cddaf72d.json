@@ -8,9 +8,9 @@
     "videos": [
       {
         "id": "greek_tv:skai:cddaf72d:2026-11-23-18",
-        "title": "Επεισόδιο 92",
+        "title": "23/11/2026",
         "season": 1,
-        "episode": 92,
+        "episode": 23,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
       },
       {
@@ -53,6 +53,13 @@
         "title": "Επεισόδιο 98",
         "season": 1,
         "episode": 98,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:cddaf72d:2026-11-30-18",
+        "title": "Επεισόδιο 99",
+        "season": 1,
+        "episode": 99,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
       }
     ]

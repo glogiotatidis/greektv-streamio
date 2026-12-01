@@ -54,6 +54,13 @@
         "season": 1,
         "episode": 7,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/all_in/2026_2027/all_in_7.jpg"
+      },
+      {
+        "id": "greek_tv:skai:17bf8bd1:2026-11-30-23",
+        "title": "Επεισόδιο 8",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/all_in/2026_2027/all_in_landscape1.jpg"
       }
     ]
   }

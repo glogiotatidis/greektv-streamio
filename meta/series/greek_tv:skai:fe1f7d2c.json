@@ -88,6 +88,13 @@
         "title": "Επεισόδιο 60",
         "season": 1,
         "episode": 60,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_60.jpg"
+      },
+      {
+        "id": "greek_tv:skai:fe1f7d2c:2026-11-30-21",
+        "title": "Μπλε Ώρες | Επεισόδιο 61 30/11/2026",
+        "season": 1,
+        "episode": 61,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
       }
     ]

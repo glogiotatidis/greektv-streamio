@@ -8,16 +8,16 @@
     "videos": [
       {
         "id": "greek_tv:skai:f793384c:2026-11-28-09",
-        "title": "Ρεπορτάζ στις 10 28/11/2026",
+        "title": "Επεισόδιο 27",
         "season": 1,
-        "episode": 10,
+        "episode": 27,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/reportaz10_landscape.jpg"
       },
       {
-        "id": "greek_tv:skai:f793384c:2026-11-22-09",
-        "title": "Επεισόδιο 26",
+        "id": "greek_tv:skai:f793384c:2026-11-29-09",
+        "title": "Επεισόδιο 28",
         "season": 1,
-        "episode": 26,
+        "episode": 28,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/reportaz10_landscape.jpg"
       }
     ]

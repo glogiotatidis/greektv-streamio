@@ -283,6 +283,12 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/mellon_ena/2026_2027/mellon_ena_landscape.jpg"
     },
     {
+      "id": "greek_tv:skai:19a35167",
+      "type": "series",
+      "name": "Μέλλον Ένα με Ακουστική Περιγραφή (AD)",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/mellon_ena/2026_2027/mellon_ena_ad_landscape.jpg"
+    },
+    {
       "id": "greek_tv:skai:04d929c3",
       "type": "series",
       "name": "The Voice of Greece | Αφιέρωμα στον Γιώργο Μαζωνάκη",
@@ -305,12 +311,6 @@
       "type": "series",
       "name": "Αντώνης Βαρδής: Με Μια Αγκαλιά Τραγούδια",
       "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2024_2025/vardis_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:19a35167",
-      "type": "series",
-      "name": "Μέλλον Ένα με Ακουστική Περιγραφή (AD)",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/mellon_ena/2026_2027/mellon_ena_ad_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:ab42ce26",
@@ -433,22 +433,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/1821_2.jpg"
     },
     {
-      "id": "greek_tv:skai:a71869e0",
-      "type": "series",
-      "name": "Το Μέλλον του Στέμματος",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/mellon_stemmatos_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:1df2e99d",
       "type": "series",
       "name": "The Presidents",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/presidents/presidents_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:89d469bc",
-      "type": "series",
-      "name": "Maradona",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/marantona_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:279bb5b0",
@@ -1237,6 +1225,12 @@
       "poster": "https://files2.app.ertflix.gr/2026/shows/perimetros-26-27/perimetros-ertflix-img-2026-2027.jpg"
     },
     {
+      "id": "greek_tv:ert:c2766142",
+      "type": "series",
+      "name": "ΜαγειριKidz",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:e92f15a0",
       "type": "series",
       "name": "20ο Φεστιβάλ Ελληνικού Ντοκιμαντέρ Χαλκίδας",
@@ -1415,12 +1409,6 @@
       "type": "series",
       "name": "Ποδόσφαιρο Γυναικών | Α' Εθνική 2026-27",
       "poster": "https://files2.app.ertflix.gr/files/sports/podosfairo-a1-gynaikwn/womensfootballleague26-27-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:66c767f5",
-      "type": "series",
-      "name": "67ο Φεστιβάλ Κινηματογράφου Θεσσαλονίκης",
-      "poster": "https://files2.app.ertflix.gr/2026/festivals/67o-phestibal-kinematographou-thessalonikes/67o-festival-kinima-thess-horizontalposter.jpg"
     },
     {
       "id": "greek_tv:ert:890d264d",

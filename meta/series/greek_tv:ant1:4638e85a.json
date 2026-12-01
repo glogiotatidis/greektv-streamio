@@ -35,10 +35,17 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Antenna_gr_1920x780_Nixta_Apokalipseon_a83726da94.jpg"
       },
       {
-        "id": "greek_tv:ant1:4638e85a:xlvq904yp1m5pbef517h9bqg",
+        "id": "greek_tv:ant1:4638e85a:deyc4rcqw2euq5tgfeu1pgcg",
         "title": "Νύχτα Αποκαλύψεων - Τετάρτη στις 24:00",
         "season": 1,
         "episode": 5,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Antenna_gr_1920x780_Nixta_Apokalipseon_a83726da94.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4638e85a:nnv3z8067jt6la5iug0edo40",
+        "title": "Νύχτα Αποκαλύψεων - Τετάρτη στις 24:00",
+        "season": 1,
+        "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Antenna_gr_1920x780_Nixta_Apokalipseon_a83726da94.jpg"
       }
     ]

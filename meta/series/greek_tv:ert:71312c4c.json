@@ -21,25 +21,11 @@
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/ls029107-0022-20261128-kalhmera.jpg"
       },
       {
-        "id": "greek_tv:ert:71312c4c:kalemera-eipame-191",
-        "title": "Κυριακή 22 Νοεμβρίου 2026",
-        "season": 3,
-        "episode": 3,
-        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/20261122-kalhmera.jpg"
-      },
-      {
         "id": "greek_tv:ert:71312c4c:kalemera-eipame-189",
         "title": "Σάββατο 21 Νοεμβρίου 2026",
         "season": 3,
-        "episode": 4,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/20261121-kalhmera.jpg"
-      },
-      {
-        "id": "greek_tv:ert:71312c4c:kalemera-eipame-190",
-        "title": "Κυριακή 15 Νοεμβρίου 2026",
-        "season": 3,
-        "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/20261115-kalimera.jpg"
       }
     ]
   }

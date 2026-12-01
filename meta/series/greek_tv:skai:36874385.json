@@ -8,23 +8,23 @@
     "videos": [
       {
         "id": "greek_tv:skai:36874385:2026-10-18-17",
-        "title": "Επεισόδιο 6",
+        "title": "Επεισόδιο 2",
         "season": 1,
-        "episode": 6,
+        "episode": 2,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/super_league/pao_asteras_superleaque_landscape.jpg"
       },
       {
         "id": "greek_tv:skai:36874385:2026-11-08-17",
-        "title": "Επεισόδιο 8",
+        "title": "Επεισόδιο 4",
         "season": 1,
-        "episode": 8,
+        "episode": 4,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/super_league/iraklis_pao_superleaque_landscape1.jpg"
       },
       {
         "id": "greek_tv:skai:36874385:2026-11-22-17",
-        "title": "Επεισόδιο 9",
+        "title": "Επεισόδιο 5",
         "season": 1,
-        "episode": 9,
+        "episode": 5,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/super_league/pao_ofi_superleaque_landscape1.jpg"
       }
     ]
