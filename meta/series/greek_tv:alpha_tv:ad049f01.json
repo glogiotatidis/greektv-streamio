@@ -735,8 +735,8 @@
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-show-deal-cover-horizontal-4.jpg"
       },
       {
-        "id": "greek_tv:alpha_tv:ad049f01:776853-s10-epeisodio-9",
-        "title": "Σ10 – ΕΠΕΙΣΟΔΙΟ 9",
+        "id": "greek_tv:alpha_tv:ad049f01:776850-s10-epeisodio-8",
+        "title": "Σ10 – ΕΠΕΙΣΟΔΙΟ 8",
         "season": 1,
         "episode": 105,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-show-deal-cover-horizontal-4.jpg"
@@ -858,6 +858,13 @@
         "title": "Σ10 – ΕΠΕΙΣΟΔΙΟ 26",
         "season": 1,
         "episode": 122,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-show-deal-cover-horizontal-4.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:ad049f01:795004-s10-epeisodio-27",
+        "title": "Σ10 – ΕΠΕΙΣΟΔΙΟ 27",
+        "season": 1,
+        "episode": 123,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-show-deal-cover-horizontal-4.jpg"
       }
     ]

@@ -7,17 +7,10 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:65fabb86:2026-11-30-13",
-        "title": "30/11/2026",
+        "id": "greek_tv:skai:65fabb86:2026-12-01-13",
+        "title": "01/12/2026",
         "season": 1,
-        "episode": 30,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:65fabb86:2026-11-27-13",
-        "title": "Επεισόδιο 96",
-        "season": 1,
-        "episode": 96,
+        "episode": 1,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
       },
       {
@@ -33,6 +26,13 @@
         "season": 1,
         "episode": 98,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/eco_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:65fabb86:2026-11-30-13",
+        "title": "Επεισόδιο 99",
+        "season": 1,
+        "episode": 99,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
       }
     ]
   }

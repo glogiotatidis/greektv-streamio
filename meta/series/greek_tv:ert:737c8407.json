@@ -7,39 +7,39 @@
     "background": "https://files2.app.ertflix.gr/2026/shows/perimetros-26-27/perimetros-hbbtv-bg-2026-2027.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:737c8407:perimetros-1572",
+        "title": "Τρίτη 01 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/shows/perimetros-26-27/perimetros-hbbtv-bg-2026-2027.jpg"
+      },
+      {
         "id": "greek_tv:ert:737c8407:perimetros-1570",
         "title": "Δευτέρα 30 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261130-perimetros.jpg"
       },
       {
         "id": "greek_tv:ert:737c8407:perimetros-1569",
         "title": "Κυριακή 29 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/greece-1080-hd-nov22-13-00-21.jpg"
       },
       {
         "id": "greek_tv:ert:737c8407:perimetros-1568",
         "title": "Σάββατο 28 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261128-perimetros.jpg"
       },
       {
         "id": "greek_tv:ert:737c8407:perimetros-1566",
         "title": "Παρασκευή 27 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261127-perimetros.jpg"
-      },
-      {
-        "id": "greek_tv:ert:737c8407:perimetros-1565",
-        "title": "Τρίτη 24 Νοεμβρίου 2026",
-        "season": 1,
         "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261124-peimetros.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261127-perimetros.jpg"
       }
     ]
   }
