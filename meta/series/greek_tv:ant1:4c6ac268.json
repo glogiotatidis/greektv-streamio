@@ -7,94 +7,101 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:4c6ac268:naot2dzq5j3ircx505e1mbky",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 03/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:f6ihhddrk0x0dvjgwztrc5yt",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 02/12/2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
         "id": "greek_tv:ant1:4c6ac268:urg46hw82kk6htxhhn1w23y0",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 01/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:kwx13yrs0pfvkz0bwtw1hf6q",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 30/11/2026",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:4c6ac268:dymu112pfumg7cnt0ugqumyf",
-        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 27/11/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:4c6ac268:dp0qj844im3cvh69za56fdg6",
-        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 26/11/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:arx4gufn1p3b7nsq247c4ut3",
-        "title": "Η Τουρκία αφήνει τους S-400 για τα F-35 - Καλημέρα Ελλάδα - 02/12/2026 Άνοιγμα της Τουρκίας προς την Ουάσιγκτον.",
+        "id": "greek_tv:ant1:4c6ac268:xwmoz0aevct1wckdrcjq27vk",
+        "title": "Ν. Βιτώρος: Ο δικηγόρος των επιχειρηματιών που προφυλακίστηκαν για τα \"σπιτάκια\", στο Καλημέρα Ελλάδα - 03/12/2026 Νίκος Βιτώρος: \"Δεν υπάρχει πουθενά στη δικογραφία κοστολόγηση των μηχανημάτων ανακύκλωσης\".",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:sb77tbml28agrzz3v7bjyso7",
-        "title": "«Καίνε» οι τιμές σε ρεύμα και φυσικό αέριο - Καλημέρα Ελλάδα - 02/12/2026 Έρχονται νέες αυξήσεις.",
+        "id": "greek_tv:ant1:4c6ac268:ezo43lxh1wtg8qz2iemz30wu",
+        "title": "1ο Δημοτικό Σχολείο Πεύκων: Αντιδράσεις γονέων για τις συνθήκες στο σχολείο - Κινητοποίηση για την έλλειψη θέρμανσης - Καλημέρα Ελλάδα - 03/12/2026 Η Ξένια Μπαλάσκα, μέλος Συλλόγου Γονεών και Κηδεμόνων, μιλάει στο Καλημέρα Ελλάδα.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:axwg6ns6dwz96z7ypzn6na82",
-        "title": "Χειμωνιάτικο τοπίο στην Αττική - Καλημέρα Ελλάδα - 02/12/2026 Στα λευκά η Ιπποκράτειος Πολιτεία.",
+        "id": "greek_tv:ant1:4c6ac268:xj0klj66t0tn88n6ipdqt31g",
+        "title": "Ο Ερντογάν καλωσορίζει την προοπτική απόκτησης των F-35 - Καλημέρα Ελλάδα - 03/12/2026 Πράσινο φως από τον Τραμπ προς την Άγκυρα.",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:ectz1fplhwv40hbhncm78r57",
-        "title": "Στα «λευκά» ντύθηκε ο Παρνασσός - Καλημέρα Ελλάδα - 02/12/2026 Ο δήμαρχος Αράχωβας, Ιωάννης Σταθάς στο Καλημέρα Ελλάδα.",
+        "id": "greek_tv:ant1:4c6ac268:q0zavzlohsjve3h7kdxwl0so",
+        "title": "Χειμωνιάτικο σκηνικό στην Αττική - Το \"έστρωσε\" στους Θρακομακεδόνες - Καλημέρα Ελλάδα - 03/12/2026 Χιονίζει στους Θρακομακεδόνες.",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:ybjer3ngw5hnzrk32tqcjr8d",
-        "title": "Υπόθεση «Σπιτάκια Ανακύκλωσης»: Ολονύχτιες απολογίες των τεσσάρων κατηγορουμένων - Καλημέρα Ελλάδα - 02/12/2026 Υπόθεση «Σπιτάκια Ανακύκλωσης»: Ολονύχτιες απολογίες των τεσσάρων κατηγορουμένων στην Ευρωπαία...",
+        "id": "greek_tv:ant1:4c6ac268:rsu9gm1e2sqgd1epbqjz8c4e",
+        "title": "Ο Πάνος Καμμένος στο Καλημέρα Ελλάδα - 03/12/2026 Τι τυρί πήρε ο Πάνος Καμμένος και πλήρωσε 34 ευρώ...",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:b7fk9j7fcap71j5lwf5mzlvs",
-        "title": "Ο υπουργός Μετανάστευσης και Ασύλου, Θάνος Πλεύρης, στο Καλημέρα Ελλάδα - 02/12/2026 Κραυγή αγωνίας από τους Αθανάτους Κρήτης, για τους μετανάστες...",
+        "id": "greek_tv:ant1:4c6ac268:fmsyjxfiexpo7kv4p8ty8lze",
+        "title": "Θεσσαλονίκη: Φαντασμαγορική φωταγώγηση του χριστουγεννιάτικου δέντρου στην Αριστοτέλους - Καλημέρα Ελλάδα - 03/12/2026",
         "season": 1,
         "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:yqfv29ly5bhx3u2eq66o4fj0",
-        "title": "Χοντραίνει το... \"παιχνίδι\" με την ανακύκλωση - Καλημέρα Ελλάδα - 02/12/2026 Η Ζέττα Μακρή και η Θεοδώρα Τζακρή στο Καλημέρα Ελλάδα.",
+        "id": "greek_tv:ant1:4c6ac268:u9uiusgg4osft7f4im3705hy",
+        "title": "Ο υπουργός Εσωτερικών, Θεόδωρος Λιβάνιος, στο Καλημέρα Ελλάδα - 03/12/2026 Ο υπουργός Εσωτερικών, Θεόδωρος Λιβάνιος μιλάει για τη θέρμανση στα σχολεία, στο Καλημέρα Ελλάδα.",
         "season": 1,
         "episode": 11,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:q0n5oic7joeqfm9z8a58gwzi",
+        "title": "Ανοίγει η \"βεντάλια\" με τα \"σπιτάκια της ανακύκλωσης\" - Καλημέρα Ελλάδα - 03/12/2026 Η Ζ. Ράπτη και ο Ν. Νυφούδης, μιλούν στο Καλημέρα Ελλάδα.",
+        "season": 1,
+        "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:wk0qiu88duhqff36a0rd0539",
         "title": "Καιρός - Καλημέρα Ελλάδα - 02/12/2026 Η Χαρά Μάλεση μας ενημερώνει για τον καιρό.",
         "season": 1,
-        "episode": 12,
+        "episode": 13,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:flnbaw0rrkyafdsybg2vwhd4",
         "title": "Καλημέρα Ελλάδα - Καθημερινά στις 06:00",
         "season": 1,
-        "episode": 13,
+        "episode": 14,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       }
     ]

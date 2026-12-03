@@ -194,6 +194,13 @@
         "season": 2,
         "episode": 7,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/prime/20261125-prime.jpg"
+      },
+      {
+        "id": "greek_tv:ert:99ff75da:praim-26",
+        "title": "Τετάρτη 02 Δεκεμβρίου 2026",
+        "season": 2,
+        "episode": 8,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/prime/20261202-prime.jpg"
       }
     ]
   }

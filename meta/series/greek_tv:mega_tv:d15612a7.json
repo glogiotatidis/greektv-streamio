@@ -7,13 +7,6 @@
     "background": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg",
     "videos": [
       {
-        "id": "greek_tv:mega_tv:d15612a7:epeisodio-35-16",
-        "title": "Επεισόδιο 35 -",
-        "season": 1,
-        "episode": 35,
-        "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
-      },
-      {
         "id": "greek_tv:mega_tv:d15612a7:epeisodio-36-16",
         "title": "Επεισόδιο 36 -",
         "season": 1,
@@ -151,6 +144,13 @@
         "title": "Επεισόδιο 55 -",
         "season": 1,
         "episode": 55,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:d15612a7:epeisodio-56-13",
+        "title": "Επεισόδιο 56 -",
+        "season": 1,
+        "episode": 56,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
       }
     ]

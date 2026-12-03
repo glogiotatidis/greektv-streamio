@@ -19,6 +19,13 @@
         "season": 1,
         "episode": 2,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/kypello_elladas/paok_aek_superbet_kypello.jpg"
+      },
+      {
+        "id": "greek_tv:skai:e3a2013f:2026-12-02-18",
+        "title": "Επεισόδιο 3",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/kypello_elladas/olympiakos_pao_kypello_landscape.jpg"
       }
     ]
   }

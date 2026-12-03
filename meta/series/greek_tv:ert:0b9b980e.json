@@ -488,6 +488,13 @@
         "season": 2,
         "episode": 9,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/istorima/ds022732-0009.jpg"
+      },
+      {
+        "id": "greek_tv:ert:0b9b980e:istorima-112",
+        "title": "Οι Μελισσοκόμοι της Καρύστου",
+        "season": 2,
+        "episode": 10,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/istorima/ds022732-0010-istorima-s02.jpg"
       }
     ]
   }

@@ -131,6 +131,13 @@
         "season": 2,
         "episode": 8,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/rizes/20261125-rizes-abroad.jpg"
+      },
+      {
+        "id": "greek_tv:ert:df75fc0b:rizes-abroad-19",
+        "title": "Τετάρτη 02 Δεκεμβρίου 2026",
+        "season": 2,
+        "episode": 9,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/rizes/20261202-rizes-abroad.jpg"
       }
     ]
   }
