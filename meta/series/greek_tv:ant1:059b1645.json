@@ -7,29 +7,29 @@
     "background": "https://www.antenna.gr/imgHandler/1920/7027ab07-570d-4ee0-9071-500da4a822f8.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:059b1645:au4b00xs74wesyas1pevk105",
+        "title": "ΕΝΩΠΙΟΣ ΕΝΩΠΙΩ – 03/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/7027ab07-570d-4ee0-9071-500da4a822f8.jpg"
+      },
+      {
         "id": "greek_tv:ant1:059b1645:mne94rcmg6l1pdxxsbq3ofe9",
         "title": "ΕΝΩΠΙΟΣ ΕΝΩΠΙΩ – 29/10/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/7027ab07-570d-4ee0-9071-500da4a822f8.jpg"
       },
       {
         "id": "greek_tv:ant1:059b1645:pfvm28ervijsgkpf4n9c4d9q",
         "title": "ΕΝΩΠΙΟΣ ΕΝΩΠΙΩ – 08/10/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/7027ab07-570d-4ee0-9071-500da4a822f8.jpg"
       },
       {
         "id": "greek_tv:ant1:059b1645:uwgs2n4sszg5034r5v5z8ip6",
         "title": "ΕΝΩΠΙΟΣ ΕΝΩΠΙΩ – 01/10/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/7027ab07-570d-4ee0-9071-500da4a822f8.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:059b1645:nlsc13kp2tyry0qssn8vhsg4",
-        "title": "Ενώπιος Ενωπίω - Πέμπτη στις 24:00",
         "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/7027ab07-570d-4ee0-9071-500da4a822f8.jpg"

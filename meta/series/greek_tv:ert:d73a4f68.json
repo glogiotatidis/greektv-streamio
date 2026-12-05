@@ -287,18 +287,18 @@
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261115-diaspora.jpg"
       },
       {
-        "id": "greek_tv:ert:d73a4f68:diaspora-109",
-        "title": "Ομογενειακά Νέα | 29.11.26",
-        "season": 2,
-        "episode": 9,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/shows/diaspora-26-27/20261129-diaspora.jpg"
-      },
-      {
         "id": "greek_tv:ert:d73a4f68:diaspora-108",
         "title": "Ομογενειακά Νέα | 22.11.26",
         "season": 2,
-        "episode": 10,
+        "episode": 9,
         "thumbnail": "https://files2.app.ertflix.gr/2026/shows/diaspora-26-27/diaspora-20261122a.jpg"
+      },
+      {
+        "id": "greek_tv:ert:d73a4f68:diaspora-109",
+        "title": "Ομογενειακά Νέα | 29.11.26",
+        "season": 2,
+        "episode": 10,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/shows/diaspora-26-27/20261129-diaspora.jpg"
       }
     ]
   }

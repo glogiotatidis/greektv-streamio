@@ -35,17 +35,10 @@
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20261111-podosfairo-sallas-ael-pyrgos.jpg"
       },
       {
-        "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-6",
-        "title": "Α.Σ.Ε. Δούκα - Α.Ε.Λ. | 6η Αγωνιστική | 03.11.26",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20261103-doukas-ael-hls.jpg"
-      },
-      {
         "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-1",
         "title": "Α.Ο. Αθλητικού Οργανισμού Δήμου Κορυδαλλού - Ερμής Ζωγράφου | 1η Αγωνιστική | 22.09.26",
         "season": 1,
-        "episode": 6,
+        "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20260923-podosfairo-salas-koridallos-zografou.jpg"
       }
     ]

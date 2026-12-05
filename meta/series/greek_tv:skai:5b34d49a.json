@@ -47,6 +47,13 @@
         "season": 1,
         "episode": 6,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/dragons_den/2026_2027/dragons_6.jpg"
+      },
+      {
+        "id": "greek_tv:skai:5b34d49a:2026-12-03-22",
+        "title": "Επεισόδιο 7",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/dragons_den/2026_2027/dragons_7.jpg"
       }
     ]
   }

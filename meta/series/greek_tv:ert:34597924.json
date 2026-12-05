@@ -530,6 +530,20 @@
         "season": 1,
         "episode": 75,
         "thumbnail": "https://files2.app.ertflix.gr/files/paidika/tok-tok/ks011162-0075-tok-tok-h-texnh-ths-gluptikhs.jpg"
+      },
+      {
+        "id": "greek_tv:ert:34597924:tok-tok-76",
+        "title": "Αθήνα, η Πρωτεύουσα της Ελλάδας",
+        "season": 1,
+        "episode": 76,
+        "thumbnail": "https://files2.app.ertflix.gr/files/paidika/tok-tok/ks011162-0070-tok-tok-athina-h-prwteuousa-ths-elladas.jpg"
+      },
+      {
+        "id": "greek_tv:ert:34597924:tok-tok-77",
+        "title": "Η Γειτονιά μας",
+        "season": 1,
+        "episode": 77,
+        "thumbnail": "https://files2.app.ertflix.gr/files/paidika/tok-tok/ks011162-0079-tok-tok-h-geitonia-mas.jpg"
       }
     ]
   }

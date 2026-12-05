@@ -8,14 +8,14 @@
     "videos": [
       {
         "id": "greek_tv:skai:fe1f7d2c:2026-11-17-21",
-        "title": "Επεισόδιο 52",
+        "title": "Μπλε Ώρες | Επεισόδιο 52 17/11/2026",
         "season": 1,
         "episode": 52,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/blue_52.jpg"
       },
       {
         "id": "greek_tv:skai:fe1f7d2c:2026-11-18-21",
-        "title": "Επεισόδιο 53",
+        "title": "Μπλε Ώρες | Επεισόδιο 53 18/11/2026",
         "season": 1,
         "episode": 53,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_53.jpg"
@@ -89,6 +89,20 @@
         "season": 1,
         "episode": 63,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_63.jpg"
+      },
+      {
+        "id": "greek_tv:skai:fe1f7d2c:2026-12-03-21",
+        "title": "Επεισόδιο 64",
+        "season": 1,
+        "episode": 64,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_64.jpg"
+      },
+      {
+        "id": "greek_tv:skai:fe1f7d2c:2026-12-04-21",
+        "title": "Επεισόδιο 65",
+        "season": 1,
+        "episode": 65,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
       }
     ]
   }

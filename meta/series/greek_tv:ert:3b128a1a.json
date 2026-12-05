@@ -7,46 +7,32 @@
     "background": "https://files2.app.ertflix.gr/2026/news24/meta-tis-eideseis/meta-tis-eidhseis-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-66",
+        "title": "Πέμπτη 03 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/meta-tis-eideseis/20261203-meta-tis-eidhseis.jpg"
+      },
+      {
         "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-65",
         "title": "Τετάρτη 02 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261125-meta.jpg"
       },
       {
         "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-64",
         "title": "Τρίτη 01 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261201-meta.jpg"
       },
       {
         "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-63",
         "title": "Δευτέρα 30 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261130-meta.jpg"
-      },
-      {
-        "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-62",
-        "title": "Παρασκευή 27 Νοεμβρίου 2026",
-        "season": 1,
         "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/meta-tis-eideseis/20261127-meta-tis-eidhseis.jpg"
-      },
-      {
-        "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-61",
-        "title": "Πέμπτη 26 Νοεμβρίου 2026",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261126-metamp4-2026-11-27-09h51m36s171.jpg"
-      },
-      {
-        "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-47",
-        "title": "Παρασκευή 06 Νοεμβρίου 2026",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/meta-tis-eideseis/20261107-meta.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261130-meta.jpg"
       }
     ]
   }
