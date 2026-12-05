@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:ert:a97db1cf",
+    "type": "series",
+    "name": "ΣΚ Μαζί",
+    "poster": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/sk-mazi-ertflix-img.jpg",
+    "background": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/sk-mazi-hbbtv-bg.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ert:a97db1cf:sk-mazi-1",
+        "title": "Σάββατο 05 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/20261205-sk-mazi.jpg"
+      }
+    ]
+  }
+}

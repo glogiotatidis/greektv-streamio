@@ -7,6 +7,12 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
     },
     {
+      "id": "greek_tv:mega_tv:de39529b",
+      "type": "series",
+      "name": "Χαμογέλα και Πάλι!",
+      "poster": "https://www.megatv.com/wp-content/uploads/2024/09/Image_xamogela_960X600-b.jpg"
+    },
+    {
       "id": "greek_tv:mega_tv:d15612a7",
       "type": "series",
       "name": "The Chase",
@@ -49,28 +55,16 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2022/09/Image_SDG5_960X600.jpg"
     },
     {
-      "id": "greek_tv:mega_tv:bf96e796",
-      "type": "series",
-      "name": "Νταντά της Γειτονιάς",
-      "poster": "https://www.megatv.com/wp-content/uploads/2026/10/Image_Ntanta_ths_geitonias_960X600-1.jpg"
-    },
-    {
-      "id": "greek_tv:mega_tv:de39529b",
-      "type": "series",
-      "name": "Χαμογέλα και Πάλι!",
-      "poster": "https://www.megatv.com/wp-content/uploads/2024/09/Image_xamogela_960X600-b.jpg"
-    },
-    {
-      "id": "greek_tv:mega_tv:02de66cf",
-      "type": "series",
-      "name": "Maestro",
-      "poster": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
-    },
-    {
       "id": "greek_tv:mega_tv:28961fc6",
       "type": "series",
       "name": "Σύγκρουση",
       "poster": "https://www.megatv.com/wp-content/uploads/2026/10/Image_Sygkroysi_960X600.jpg"
+    },
+    {
+      "id": "greek_tv:mega_tv:bf96e796",
+      "type": "series",
+      "name": "Νταντά της Γειτονιάς",
+      "poster": "https://www.megatv.com/wp-content/uploads/2026/10/Image_Ntanta_ths_geitonias_960X600-1.jpg"
     },
     {
       "id": "greek_tv:mega_tv:1d3cff09",
@@ -83,6 +77,12 @@
       "type": "series",
       "name": "Κάμπινγκ",
       "poster": "https://www.megatv.com/wp-content/uploads/2026/07/Image_Camping_960X600-c.jpg"
+    },
+    {
+      "id": "greek_tv:mega_tv:02de66cf",
+      "type": "series",
+      "name": "Maestro",
+      "poster": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
     },
     {
       "id": "greek_tv:mega_tv:233653fe",
@@ -103,12 +103,6 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2026/07/Image_mega-athlitika_powered_by_stoiximan_960X600.jpg"
     },
     {
-      "id": "greek_tv:mega_tv:824d3278",
-      "type": "series",
-      "name": "ΣΟΦΙΑ ΒΕΜΠΟ, Η ΦΩΝΗ ΠΟΥ ΝΙΚΗΣΕ ΤΟΝ ΦΑΣΙΣΜΟ",
-      "poster": "https://www.megatv.com/wp-content/uploads/2025/10/27-1024x576.jpg"
-    },
-    {
       "id": "greek_tv:mega_tv:67259746",
       "type": "series",
       "name": "Από το Χθες στο Αύριο",
@@ -127,10 +121,10 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2026/03/KYRILOS_Image_960X600.jpg"
     },
     {
-      "id": "greek_tv:mega_tv:4664701c",
+      "id": "greek_tv:mega_tv:824d3278",
       "type": "series",
-      "name": "Οι Εικόνες Μιλούν",
-      "poster": "https://www.megatv.com/wp-content/uploads/2026/02/ΟΙ-ΕΙΚΟΝΕΣ-ΜΙΛΟΥΝ-2_Image_960X600.jpg"
+      "name": "ΣΟΦΙΑ ΒΕΜΠΟ, Η ΦΩΝΗ ΠΟΥ ΝΙΚΗΣΕ ΤΟΝ ΦΑΣΙΣΜΟ",
+      "poster": "https://www.megatv.com/wp-content/uploads/2025/10/27-1024x576.jpg"
     },
     {
       "id": "greek_tv:mega_tv:1d56975e",
@@ -149,6 +143,12 @@
       "type": "series",
       "name": "Όσιος Ιωάννης ο Ρώσσος “O Άγιος της υπομονής”",
       "poster": "https://www.megatv.com/wp-content/uploads/2025/11/ΟΣΙΟΣ-ΙΩΑΝΝΗΣ-Ο-ΡΩΣΟΣ_Image_960X600.jpg"
+    },
+    {
+      "id": "greek_tv:mega_tv:4664701c",
+      "type": "series",
+      "name": "Οι Εικόνες Μιλούν",
+      "poster": "https://www.megatv.com/wp-content/uploads/2026/02/ΟΙ-ΕΙΚΟΝΕΣ-ΜΙΛΟΥΝ-2_Image_960X600.jpg"
     },
     {
       "id": "greek_tv:mega_tv:e944bf7f",
@@ -841,16 +841,16 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2026/03/alphaty-series-to-soi-sou-cover-horozontal-hp-3.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:16aaec68",
-      "type": "series",
-      "name": "Να Με Λες Μαμά",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-na-me-les-mama-cover-horizontal.jpg"
-    },
-    {
       "id": "greek_tv:alpha_tv:35ed0a8d",
       "type": "series",
       "name": "Φόνοι στο Καμπαναριό",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-fonoi-sto-kabanario-2-cover-horizontal-3.jpg"
+    },
+    {
+      "id": "greek_tv:alpha_tv:3d7bffbc",
+      "type": "series",
+      "name": "Αγαπημένες Σειρές: Μπαμπά, Σ΄αγαπώ!",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:ee0003ae",
@@ -889,10 +889,10 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-porto-leone-cover-horizontal-3.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:3d7bffbc",
+      "id": "greek_tv:alpha_tv:16aaec68",
       "type": "series",
-      "name": "Αγαπημένες Σειρές: Μπαμπά, Σ΄αγαπώ!",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
+      "name": "Να Με Λες Μαμά",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-na-me-les-mama-cover-horizontal.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:dd3a1b4a",
@@ -1117,6 +1117,12 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2021/10/alphatv-shows-protagonistes-cover-horizontal-1.jpg"
     },
     {
+      "id": "greek_tv:ert:a97db1cf",
+      "type": "series",
+      "name": "ΣΚ Μαζί",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/sk-mazi-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:8de9addd",
       "type": "series",
       "name": "Κουτσουπιές",
@@ -1165,10 +1171,10 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/off-the-record-ertflix-poster.jpg"
     },
     {
-      "id": "greek_tv:ert:a37db29d",
+      "id": "greek_tv:ert:ae484152",
       "type": "series",
-      "name": "Ευθέως",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/eutheos/eythews-ertflix-img.jpg"
+      "name": "Στο Δια Ταύτα",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-dia-tauta/sto-dia-tauta-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:3b128a1a",
@@ -1219,16 +1225,16 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/soccer-sallas-2026-27/futsalsuperleague26-27-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:a37db29d",
+      "type": "series",
+      "name": "Ευθέως",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/eutheos/eythews-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:42e26a37",
       "type": "series",
       "name": "Μπάσκετ | Elite League 2026-27",
       "poster": "https://files2.app.ertflix.gr/files/sports/basket-elite-league/elite-league-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:ae484152",
-      "type": "series",
-      "name": "Στο Δια Ταύτα",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-dia-tauta/sto-dia-tauta-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:e92f15a0",
@@ -1285,16 +1291,16 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:39538063",
-      "type": "series",
-      "name": "Σύνορα",
-      "poster": "https://files2.app.ertflix.gr/2026/shows/synora-26-27/sta-synora-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:3dd8b92c",
       "type": "series",
       "name": "Σαββατοκύριακο από τις 5",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/savvatokyriako-apo-tis-pente-5/new-2026-27/savvatokuriako-26-27-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:1966f29c",
+      "type": "series",
+      "name": "Volley League Ανδρών 2026-27",
+      "poster": "https://files2.app.ertflix.gr/files/sports/volley-league-adron-2026-27/novibet-volley-league-andron-2026-27-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:2af966c8",
@@ -1339,10 +1345,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/cool-crips-on-tour/ad-cc/cool-crips-on-tour-ad-cc-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:1966f29c",
+      "id": "greek_tv:ert:39538063",
       "type": "series",
-      "name": "Volley League Ανδρών 2026-27",
-      "poster": "https://files2.app.ertflix.gr/files/sports/volley-league-adron-2026-27/novibet-volley-league-andron-2026-27-ertflix-img.jpg"
+      "name": "Σύνορα",
+      "poster": "https://files2.app.ertflix.gr/2026/shows/synora-26-27/sta-synora-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:c2766142",
@@ -1411,16 +1417,16 @@
       "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/oneiro-htan/oneirohtan-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:0b9b980e",
-      "type": "series",
-      "name": "Istorima",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/istorima/nea-dimiourgika-2024/istorima-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:36ba2715",
       "type": "series",
       "name": "Άμυνα Ζώνης",
       "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/amyna-zonis/amyna-zonis-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:6a2ddf74",
+      "type": "series",
+      "name": "Σκιές στο Περιστύλιο",
+      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/skies-sto-peristylio/skies-sto-peristylio-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:03b62698",
@@ -1465,10 +1471,10 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/rizes/new-creatives/rizes-abroad-ertflix-img-new.jpg"
     },
     {
-      "id": "greek_tv:ert:6a2ddf74",
+      "id": "greek_tv:ert:0b9b980e",
       "type": "series",
-      "name": "Σκιές στο Περιστύλιο",
-      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/skies-sto-peristylio/skies-sto-peristylio-ertflix-img.jpg"
+      "name": "Istorima",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/istorima/nea-dimiourgika-2024/istorima-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:d73a4f68",
@@ -2005,16 +2011,16 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epikindynes/epikindynes-ertflix-poster.jpg"
     },
     {
-      "id": "greek_tv:ert:2098bbd0",
-      "type": "series",
-      "name": "+Άνθρωποι",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/synanthropoi/anthropoi-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:e78a7be6",
       "type": "series",
       "name": "Μικρά Βιβλία Μεγάλες Ιδέες",
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/mikra-vivlia-megales-idees/mikravivliamegalesideesertflix-poster.jpg"
+    },
+    {
+      "id": "greek_tv:ert:f48ae4cc",
+      "type": "series",
+      "name": "Το Δίκτυο",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/to-diktyo/to-diktyo-ertflix-poster.jpg"
     },
     {
       "id": "greek_tv:ert:42e7fd59",
@@ -2059,10 +2065,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/kyriaki-sto-xorio-xana/kiriakistoxorioxana-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:f48ae4cc",
+      "id": "greek_tv:ert:2098bbd0",
       "type": "series",
-      "name": "Το Δίκτυο",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/to-diktyo/to-diktyo-ertflix-poster.jpg"
+      "name": "+Άνθρωποι",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/synanthropoi/anthropoi-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:f1990d9d",
