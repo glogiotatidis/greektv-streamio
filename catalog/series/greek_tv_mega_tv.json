@@ -127,6 +127,12 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2025/10/27-1024x576.jpg"
     },
     {
+      "id": "greek_tv:mega_tv:4664701c",
+      "type": "series",
+      "name": "Οι Εικόνες Μιλούν",
+      "poster": "https://www.megatv.com/wp-content/uploads/2026/02/ΟΙ-ΕΙΚΟΝΕΣ-ΜΙΛΟΥΝ-2_Image_960X600.jpg"
+    },
+    {
       "id": "greek_tv:mega_tv:1d56975e",
       "type": "series",
       "name": "Τα Μοναστήρια της Ορθοδοξίας",
@@ -143,12 +149,6 @@
       "type": "series",
       "name": "Όσιος Ιωάννης ο Ρώσσος “O Άγιος της υπομονής”",
       "poster": "https://www.megatv.com/wp-content/uploads/2025/11/ΟΣΙΟΣ-ΙΩΑΝΝΗΣ-Ο-ΡΩΣΟΣ_Image_960X600.jpg"
-    },
-    {
-      "id": "greek_tv:mega_tv:4664701c",
-      "type": "series",
-      "name": "Οι Εικόνες Μιλούν",
-      "poster": "https://www.megatv.com/wp-content/uploads/2026/02/ΟΙ-ΕΙΚΟΝΕΣ-ΜΙΛΟΥΝ-2_Image_960X600.jpg"
     },
     {
       "id": "greek_tv:mega_tv:e944bf7f",
