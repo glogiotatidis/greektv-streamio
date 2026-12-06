@@ -7,6 +7,13 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/athlitika/2026_2027/monobala/monobala_landscape.jpg",
     "videos": [
       {
+        "id": "greek_tv:skai:5d4daf14:2026-12-06-12",
+        "title": "06/12/2026",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/monobala/monobala_landscape.jpg"
+      },
+      {
         "id": "greek_tv:skai:5d4daf14:2026-10-19-00",
         "title": "Επεισόδιο 13",
         "season": 1,

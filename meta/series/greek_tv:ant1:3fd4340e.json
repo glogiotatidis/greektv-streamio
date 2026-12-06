@@ -7,38 +7,45 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:3fd4340e:vx695v72yd0y42lczbcbghdf",
+        "title": "ANT1 NEWS 06-12-2026 ΣΤΙΣ 18:45",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:3fd4340e:jgilp3cdx8epf4c320qmiqzq",
+        "title": "ANT1 NEWS 05-12-2026 ΣΤΙΣ 18:45",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
+      },
+      {
         "id": "greek_tv:ant1:3fd4340e:e08ibxqu5otwzisuza1u2lre",
         "title": "ANT1 NEWS 04-12-2026 ΣΤΙΣ 18:45",
         "season": 1,
-        "episode": 1,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
       },
       {
         "id": "greek_tv:ant1:3fd4340e:gsgwjbdpjqwwcqxhyzdyi5hv",
         "title": "ANT1 NEWS 03-12-2026 ΣΤΙΣ 18:45",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:3fd4340e:zqtag1wyhizvg68ltcd5ps02",
-        "title": "ANT1 NEWS 02-12-2026 ΣΤΙΣ 18:45",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:3fd4340e:kqjv33csp05e1fyh68q7vvlc",
-        "title": "ANT1 NEWS 01-12-2026 ΣΤΙΣ 18:45",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
       },
       {
-        "id": "greek_tv:ant1:3fd4340e:sbjjc312vhlnbj12049wzzu1",
-        "title": "ANT1 NEWS 04-12-2026 ΣΤΗ ΝΟΗΜΑΤΙΚΗ",
+        "id": "greek_tv:ant1:3fd4340e:piwdh8cshii2zxdoy856mz6k",
+        "title": "ANT1 NEWS 06-12-2026 ΣΤΙΣ 13:00",
         "season": 1,
         "episode": 5,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:3fd4340e:gml4betd2ryfnw2rva2jabic",
+        "title": "ANT1 NEWS 06-12-2026 ΣΤΗ ΝΟΗΜΑΤΙΚΗ",
+        "season": 1,
+        "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
       }
     ]

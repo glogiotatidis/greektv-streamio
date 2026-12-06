@@ -7,94 +7,87 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:f60aef3a:m48v4ugy7eit6hxqbuyuibbs",
+        "title": "FOR YOU – 06/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:jclhubhqruqui00qiuaumuq0",
+        "title": "FOR YOU – 05/12/2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
         "id": "greek_tv:ant1:f60aef3a:bqke0u3ivesqwkd5tay3h9c3",
         "title": "FOR YOU – 29/11/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
         "id": "greek_tv:ant1:f60aef3a:dfqrm6j0wr72eeds6hk6lbrh",
         "title": "FOR YOU – 28/11/2026",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:f60aef3a:c7clbmc6k4e9j9o20g86clza",
-        "title": "FOR YOU – 22/11/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:f60aef3a:sfvtqjmang0drp1v3ffcppxc",
-        "title": "FOR YOU – 21/11/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:o6z9a7xm0akbxau9jxudthvw",
-        "title": "\"Κρίνο και Αγκάθι\": Αποκλειστικό απόσπασμα - For You - 29/11/2026 \"Κρίνο και Αγκάθι\": Από Δευτέρα έως Τετάρτη στις 21:00.",
+        "id": "greek_tv:ant1:f60aef3a:vapmkvf7o8yuhillprl7d2x5",
+        "title": "Το τρέιλερ από το special επεισόδιο του \"Εκατομμυριούχου\" με παρουσιαστή τον Ν. Χατζηνικολάου που θα μεταδοθεί πριν τον τηλεμαραθώνιο - For You - 06/12/2026 Δεύτερος Χριστουγεννιάτικος Τηλεμαραθώνιος για τα παιδιά την Κυριακή 13 Δεκεμβρίου στις 21:00.",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:ja2l04awpx211ict35wzsqgr",
-        "title": "Ο Στέφανος Κορκολής στο For You - 29/11/2026 Στ. Κορκολής: \"Αυτό που έχω είναι ένας καρκίνος που έρχεται και φεύγει. Δόξα τω Θεό είμαι καλά αλλά...",
+        "id": "greek_tv:ant1:f60aef3a:r9qr6kdmqzmd1lcidia83ox2",
+        "title": "Λίτσα Πατέρα: Οι αστρολογικές προβλέψεις για όλο τον Δεκέμβριο - For You - 06/12/2026 Οι προβλέψεις του Δεκεμβρίου.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:nz2n0w367hgcl1cwyuadz5fd",
-        "title": "Η Γιούλη Τσαγκαράκη μιλάει στο For You - 29/11/2026 Γ. Τσαγκαράκη: \"H «Θέια Σταματίνα» από την σειρά «Σέρρες» ήταν ένας μεγάλος σταθμός στην καρίερα...",
+        "id": "greek_tv:ant1:f60aef3a:y1oqta3i2rvro906tvzzn1jk",
+        "title": "\"Κρίνο και Αγκάθι\": Από Δευτέρα έως Τετάρτη στις 21:00 - For You - 06/12/2026 Αποκλειστικό απόσπασμα.",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:epqq4ah06v60zm5w60wo2xch",
-        "title": "Η κόρη του Κώστα Χατζή, για τη σχέση με τον μπαμπά της - For You - 29/11/2026 Η κόρη του Κώστα Χατζή, για τη σχέση με τον μπαμπά της, την καταγωγή της. Το τραγούδι του, που την...",
+        "id": "greek_tv:ant1:f60aef3a:qn8vyjnhvm2uj3cavxodujay",
+        "title": "Ο Πέτρος Κουσουλός μιλάει στο For You - 06/12/2026 Π. Κουσουλός: \"Έχουν μεγαλώσει λίγο τα παιδιά μου κι έχουν αντιληφθεί ότι το ωράριό μου είναι πάρα...",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:ldhw6t2x5dbci0p1r1o7280c",
-        "title": "Ζώγια Σεβαστιανού: \"Το 2016 αποφάσισα οτι δε θέλω να είμαι ηθοποιός\" - For You - 29/11/2026",
+        "id": "greek_tv:ant1:f60aef3a:jhcskwlln6w3o696fh5rixjm",
+        "title": "Κ. Τερζοπούλου: \"Ποτέ δεν έζησα για τους άλλους - Έζησα και ζω μόνο για μένα\" - For You - 06/12/2026 Κατερίνα Τερζοπούλου: Η γυναίκα πίσω από τη \"Γυναίκα\", σε μάι σπάνια συνέντευξη για τη μόδα, την...",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:dkv9ss2j36kvfxol1vw9z342",
-        "title": "Ραγδαία επιδείνωση του καιρού με την κακοκαιρία \"Άργος\" - For You - 29/11/2026 Η Χαρά Μάλεση μας ενημερώνει για τον καιρό.",
+        "id": "greek_tv:ant1:f60aef3a:us3i2jhd5f8rtbjkkztj82yr",
+        "title": "Josephine: \"Κάθε μήνα με την εταιρεία μου τη Heaven βγάζουμε και ένα καινούργιο τραγούδι\" - For You - 06/12/2026 Η Josephine μιλάει στο For You.",
         "season": 1,
         "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:hxiskwexon79d6vfy6x8zmi8",
-        "title": "Ο Γιώργος Γεροντιδάκης στο For You – 29/11/2026 Ο Γιώργος Γεροντιδάκης σε μια συνέντευξη εφ' όλης της ύλης στο For You.",
+        "id": "greek_tv:ant1:f60aef3a:zjh3fsf8qt58or7ivkl9ctmc",
+        "title": "Η Αναστασία Παντούση στο For You – 06/12/2026 Η Αναστασία Παντούση σε μια συνέντευξη εφ' όλης της ύλης στο For You.",
         "season": 1,
         "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:d15qshbq27k1sgaaoxx9djrb",
-        "title": "Μπισκοτένιο γλυκό με γιαούρτι - For You - 29/11/2026 Ο chef Γιώργος Τσούλης ετοιμάζει μπισκοτένιο γλυκό με γιαούρτι.",
+        "id": "greek_tv:ant1:f60aef3a:r69lmuhnp2xbzdqzygl2uhbx",
+        "title": "Brookies - For You - 06/12/2026 Ο chef Γιώργος Τσούλης μας ετοιμάζει brookies.",
         "season": 1,
         "episode": 12,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:f60aef3a:c1q1xqtiaz03xu5sdks120io",
-        "title": "For You – Σάββατο στις 09:50",
-        "season": 1,
-        "episode": 13,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       }
     ]

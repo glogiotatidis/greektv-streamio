@@ -19,6 +19,20 @@
         "season": 1,
         "episode": 2,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ki___hi-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:7b2fe6a7:grandmas-at-war",
+        "title": "Grandmas At War",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ki___hi-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:7b2fe6a7:a-stroke-of-luck",
+        "title": "A Stroke Of Luck",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ki___hi-1920x1080.jpg"
       }
     ]
   }

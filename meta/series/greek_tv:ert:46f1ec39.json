@@ -12,6 +12,13 @@
         "season": 1,
         "episode": 1,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/polo/20261128-palaio-faliro-ydraikos-polo-andrwn.jpg"
+      },
+      {
+        "id": "greek_tv:ert:46f1ec39:polo-a1-andron-2026-4",
+        "title": "Βουλιαγμένη - Παναθηναϊκός | 11η Αγωνιστική | 05.12.26",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/polo-a1-men-2026-2027/20261205-polo-a1-andron-vouliagmeni-panathinaikos.jpg"
       }
     ]
   }

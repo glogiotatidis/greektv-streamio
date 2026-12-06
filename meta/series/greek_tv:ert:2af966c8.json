@@ -110,6 +110,20 @@
         "season": 1,
         "episode": 15,
         "thumbnail": "https://files2.app.ertflix.gr/files/ellinikes-seires/tv-land/ps048838-tvland.jpg"
+      },
+      {
+        "id": "greek_tv:ert:2af966c8:tv-land-16",
+        "title": "Το Παιδί Κινδυνεύει",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://files2.app.ertflix.gr/files/ellinikes-seires/tv-land/tvland-ep16.jpg"
+      },
+      {
+        "id": "greek_tv:ert:2af966c8:tv-land-17",
+        "title": "Οι Μυστικοί Πέντε",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://files2.app.ertflix.gr/files/ellinikes-seires/tv-land/tvland-ep17.jpg"
       }
     ]
   }

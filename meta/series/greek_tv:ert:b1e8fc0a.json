@@ -558,6 +558,13 @@
         "season": 3,
         "episode": 11,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syntheseis/2026-2027/ps058555-0012-synthesis-voyager-a.jpg"
+      },
+      {
+        "id": "greek_tv:ert:b1e8fc0a:suntheseis-84",
+        "title": "Voyager Μια Μέρα Φωτός - Β' Μέρος | 05.12.26",
+        "season": 3,
+        "episode": 12,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syntheseis/2026-2027/20261205-synthesis-b-meros.jpg"
       }
     ]
   }

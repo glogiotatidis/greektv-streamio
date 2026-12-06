@@ -40,6 +40,13 @@
         "season": 1,
         "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/volleyleague-women-26-27/20261129-vl-paok-thetis-w.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c745e384:volley-league-gunaikon-2026-10",
+        "title": "Πανιώνιος Betsson - Π.Α.Ο.Κ. F&U | 9η Αγωνιστική | 06.12.26",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/volleyleague-women-26-27/20261206-volley-league-gynaikon-panionios-paok.jpg"
       }
     ]
   }

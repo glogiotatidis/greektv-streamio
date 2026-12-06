@@ -551,6 +551,13 @@
         "season": 3,
         "episode": 6,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/ps058530-0008-parea.jpg"
+      },
+      {
+        "id": "greek_tv:ert:24a6f915:parea-82",
+        "title": "Αφιέρωμα στον Μίμη Πλέσσα - Β' Μέρος",
+        "season": 3,
+        "episode": 7,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/ps058530-0005-s03-afieroma-plessas-b.jpg"
       }
     ]
   }

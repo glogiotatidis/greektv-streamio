@@ -7,20 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/voice/2026_2027/voice_new_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:44d8b4ff:2026-10-24-21",
-        "title": "Επεισόδιο 5",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/voice/2026_2027/voice_6.jpg"
-      },
-      {
-        "id": "greek_tv:skai:44d8b4ff:2026-10-25-21",
-        "title": "Επεισόδιο 6",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/voice/2026_2027/voice_7.jpg"
-      },
-      {
         "id": "greek_tv:skai:44d8b4ff:2026-10-31-21",
         "title": "Επεισόδιο 7",
         "season": 1,
@@ -89,6 +75,27 @@
         "season": 1,
         "episode": 16,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/voice/2026_2027/voice_17.jpg"
+      },
+      {
+        "id": "greek_tv:skai:44d8b4ff:2026-12-05-21",
+        "title": "Επεισόδιο 17",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/voice/2026_2027/voice_new_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:44d8b4ff:2026-12-06-21",
+        "title": "Επεισόδιο 18",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/voice/2026_2027/voice_new_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:44d8b4ff:2026-10-25-21",
+        "title": "The Voice of Greece powered by Telekom 25/10/2026",
+        "season": 1,
+        "episode": 25,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/voice/2026_2027/voice_7.jpg"
       }
     ]
   }

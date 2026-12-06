@@ -11,7 +11,14 @@
         "title": "Σάββατο 05 Δεκεμβρίου 2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/20261205-sk-mazi.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/20261205-sk-mazi-n.jpg"
+      },
+      {
+        "id": "greek_tv:ert:a97db1cf:sk-mazi-2",
+        "title": "Κυριακή 06 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/20261206-sk-mazi.jpg"
       }
     ]
   }

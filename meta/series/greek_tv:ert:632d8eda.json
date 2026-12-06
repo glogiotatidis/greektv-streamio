@@ -75,6 +75,13 @@
         "season": 1,
         "episode": 10,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/stigmiotupo-othones-2026-11-27-114627.jpg"
+      },
+      {
+        "id": "greek_tv:ert:632d8eda:ekhos-tou-borra-11",
+        "title": "Τα Τραγούδια Βρίσκουν το Δρόμο τους",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/hxostouvorra-ep11-preview-45min-20261007-ert-mp4-2026-12-02-12h21m33s712.jpg"
       }
     ]
   }

@@ -26,6 +26,13 @@
         "season": 1,
         "episode": 3,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:ada42966:o-magos-tou-roz",
+        "title": "Ο Μάγος του Ροζ -",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg"
       }
     ]
   }
