@@ -13,12 +13,6 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2024/09/Image_xamogela_960X600-b.jpg"
     },
     {
-      "id": "greek_tv:mega_tv:d15612a7",
-      "type": "series",
-      "name": "The Chase",
-      "poster": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
-    },
-    {
       "id": "greek_tv:mega_tv:db76fffc",
       "type": "series",
       "name": "Αλ Τσαντίρι Νιουζ",
@@ -53,6 +47,12 @@
       "type": "series",
       "name": "Στον Δρόμο για το 5άρι",
       "poster": "https://www.megatv.com/wp-content/uploads/2022/09/Image_SDG5_960X600.jpg"
+    },
+    {
+      "id": "greek_tv:mega_tv:d15612a7",
+      "type": "series",
+      "name": "The Chase",
+      "poster": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
     },
     {
       "id": "greek_tv:mega_tv:28961fc6",
@@ -877,12 +877,6 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:ee0003ae",
-      "type": "series",
-      "name": "Οικογενειακές Ιστορίες",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-oikogeneiakes-istories-cover-horizontal-1.png"
-    },
-    {
       "id": "greek_tv:alpha_tv:288533c1",
       "type": "series",
       "name": "Μην αρχίζεις τη μουρμούρα",
@@ -917,6 +911,12 @@
       "type": "series",
       "name": "Να Με Λες Μαμά",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-na-me-les-mama-cover-horizontal.jpg"
+    },
+    {
+      "id": "greek_tv:alpha_tv:ee0003ae",
+      "type": "series",
+      "name": "Οικογενειακές Ιστορίες",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-oikogeneiakes-istories-cover-horizontal-1.png"
     },
     {
       "id": "greek_tv:alpha_tv:dd3a1b4a",
@@ -1933,28 +1933,28 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/martyries-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:7f6a3322",
+      "id": "greek_tv:ert:04ea9f27",
       "type": "series",
-      "name": "Μνήμη μου σε Λένε Πόντο",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mnimi-mou-se-lene-ponto/mnimipontos-ertflix-img.jpg"
+      "name": "Η Ιστορία των Ελληνικών Σιδηροδρόμων",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/trains/istoria-ellinikon-sidirodromon-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:f6b5ba36",
+      "id": "greek_tv:ert:c72943d2",
       "type": "series",
-      "name": "Art Week",
-      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-artweek-640x360.jpg"
+      "name": "Η Αυλή των Χρωμάτων",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/i-avli-twn-xrwmatwn/h-aylh-twn-xrwmatwn-2022-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:e5548b9e",
+      "type": "series",
+      "name": "Το Αλάτι της Γης",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-alati-ghs-640x360-1.jpg"
     },
     {
       "id": "greek_tv:ert:e024275e",
       "type": "series",
       "name": "Ταραγμένα Χρόνια",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/taragmena-xronia/taragmena-chronia-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:beab40f7",
-      "type": "series",
-      "name": "Φιλοξενούμενοι",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/filoksenoumenoi/filoxenoumenoi-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:266cbe87",
@@ -1987,28 +1987,28 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/oinosagapitos/ertflix-oinosagapitos-640x360.jpg"
     },
     {
-      "id": "greek_tv:ert:04ea9f27",
-      "type": "series",
-      "name": "Η Ιστορία των Ελληνικών Σιδηροδρόμων",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/trains/istoria-ellinikon-sidirodromon-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:c72943d2",
-      "type": "series",
-      "name": "Η Αυλή των Χρωμάτων",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/i-avli-twn-xrwmatwn/h-aylh-twn-xrwmatwn-2022-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:e5548b9e",
-      "type": "series",
-      "name": "Το Αλάτι της Γης",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-alati-ghs-640x360-1.jpg"
-    },
-    {
       "id": "greek_tv:ert:f80d159a",
       "type": "series",
       "name": "Διασπορά-Παροικίες-Ευεργεσία. Από το Εγώ στο Εμείς",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/diasporaegwemeis/diasporaegwemeis-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:7f6a3322",
+      "type": "series",
+      "name": "Μνήμη μου σε Λένε Πόντο",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mnimi-mou-se-lene-ponto/mnimipontos-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:f6b5ba36",
+      "type": "series",
+      "name": "Art Week",
+      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-artweek-640x360.jpg"
+    },
+    {
+      "id": "greek_tv:ert:beab40f7",
+      "type": "series",
+      "name": "Φιλοξενούμενοι",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/filoksenoumenoi/filoxenoumenoi-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:c7dc38bd",
@@ -2221,10 +2221,10 @@
       "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
     },
     {
-      "id": "greek_tv:ant1:4638e85a",
+      "id": "greek_tv:ant1:84d3e000",
       "type": "series",
-      "name": "ΝΥΧΤΑ ΑΠΟΚΑΛΥΨΕΩΝ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Antenna_gr_1920x780_Nixta_Apokalipseon_a83726da94.jpg"
+      "name": "ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ;",
+      "poster": "https://www.antenna.gr/imgHandler/1920/cea0f55e-d6b4-4fe9-b23d-e7ff567fc69f.jpg"
     },
     {
       "id": "greek_tv:ant1:f60aef3a",
@@ -2275,16 +2275,16 @@
       "poster": "https://www.antenna.gr/imgHandler/1920/7027ab07-570d-4ee0-9071-500da4a822f8.jpg"
     },
     {
+      "id": "greek_tv:ant1:4638e85a",
+      "type": "series",
+      "name": "ΝΥΧΤΑ ΑΠΟΚΑΛΥΨΕΩΝ",
+      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Antenna_gr_1920x780_Nixta_Apokalipseon_a83726da94.jpg"
+    },
+    {
       "id": "greek_tv:ant1:c38ff60c",
       "type": "series",
       "name": "ΠΡΟΣΩΠΟ ΜΕ ΠΡΟΣΩΠΟ",
       "poster": "https://www.antenna.gr/imgHandler/1920/3e3c7eed-2432-43b3-ad58-24ced417b757.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:84d3e000",
-      "type": "series",
-      "name": "ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ;",
-      "poster": "https://www.antenna.gr/imgHandler/1920/cea0f55e-d6b4-4fe9-b23d-e7ff567fc69f.jpg"
     },
     {
       "id": "greek_tv:ant1:ae69d93a",
