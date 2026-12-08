@@ -7,64 +7,64 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:xsdq8q74xhz8brwfvhqtflel",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 07/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:rqp29qjqkme7vj6zj42amxru",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 04/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:uekb83z7et4o52n8uvwnrqri",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 03/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:cw4ejnsndh6x30c8jvue0enw",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 02/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:pcyymi84hgw8e0z1lcccncm4",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 01/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:lwsljd5mz86qplqlfuxsadje",
-        "title": "Αυτοψία της εκπομπής Αποκαλύψεις: Γωνίες και σπιτάκια της ανακύκλωσης σαπίζουν στην Αθήνα",
+        "id": "greek_tv:ant1:106cd1b4:k8dj9i16p2mnnt3jfg8lq6j1",
+        "title": "Χριστουγεννιάτικος Τηλεμαραθώνιος ΑΝΤ1 – Κυριακή 13 Δεκεμβρίου στις 21:00",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:qs2mmy9kdrufaamry02xhz1a",
-        "title": "Στις Αποκαλύψεις για πρώτη φορά σπάει τη σιωπή της η μητέρα της 8χρονης που έπεσε θύμα ασέλγειας Μητέρα 8χρονης: «Η κόρη μου τον έλεγε παππού»",
+        "id": "greek_tv:ant1:106cd1b4:zjzejc1o85os5iyhjqb6jh09",
+        "title": "Ο Νίκος Καρακούκης στις Αποκαλύψεις Τι απαντά στα δημοσιεύματα για τα «ξεχασμένα» βιολογικά δείγματα θυμάτων της τραγωδίας των Τεμπών.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:sp03rzic81rt41uacmnv1lk2",
-        "title": "Μεγάλη κυβερνοεπίθεση στους servers της Γενικής Γραμματείας Πληροφορικών Συστημάτων Ο Βασίλης Ζωγράφος, υποψήφιος Δρ. Πληροφορικής και Επιστήμης Δεδομένων μιλάει στις Αποκαλύψεις.",
+        "id": "greek_tv:ant1:106cd1b4:u1wnkxx0rjuowunzs8gzuqg0",
+        "title": "Η έκκληση της μητέρας για να πάρει στο σπίτι την 8χρονη κόρη της που έπεσε θύμα ασέλγειας",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:mqbyj5vr226zd8d6jcqp3id9",
-        "title": "Διάλογοι-σοκ: Έτσι εξαπατούσαν ηλικιωμένους οι «μαϊμού» τεχνικοί του ΔΕΔΔΗΕ",
+        "id": "greek_tv:ant1:106cd1b4:sgph75pdv4gefzt0kdiz8vn7",
+        "title": "Συγκλονιστική περιγραφή για την άγρια επίθεση σε σκυλάκια σε πάρκο των Ιωαννίνων Η Μαρία Καλοχέρη, κηδεμόνας του σκύλου που κατασπάραξε το πιτ μπουλ, μιλάει στις Αποκαλύψεις.",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:oy9abqwof23s0ps79eg2d71w",
-        "title": "Στις Αποκαλύψεις μιλάει παρολίγον θύμα των Ρομά που υποδύονταν τους υπαλλήλους του ΔΕΔΔΗΕ",
+        "id": "greek_tv:ant1:106cd1b4:hv6uad5wbzj2ahu5nsmxo2jx",
+        "title": "Ο Δήμαρχος Αχαρνών, Σπύρος Βρεττός, μιλάει στις Αποκαλύψεις Στις 3 Δεκεμβρίου υπέγραψε ο Δήμαρχος Αχαρνών την εντολή για το πετρέλαιο στα σχολεία.",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"

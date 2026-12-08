@@ -89,27 +89,6 @@
         "season": 1,
         "episode": 12,
         "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
-      },
-      {
-        "id": "greek_tv:star_channel:5bcfe350:pumpkin-munch-mayhem",
-        "title": "Pumpkin Munch Mayhem",
-        "season": 1,
-        "episode": 13,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
-      },
-      {
-        "id": "greek_tv:star_channel:5bcfe350:fly-by-night",
-        "title": "Fly By Night",
-        "season": 1,
-        "episode": 14,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
-      },
-      {
-        "id": "greek_tv:star_channel:5bcfe350:snowbod",
-        "title": "Snowbod",
-        "season": 1,
-        "episode": 15,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       }
     ]
   }

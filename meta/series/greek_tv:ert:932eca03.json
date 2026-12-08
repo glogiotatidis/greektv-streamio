@@ -7,39 +7,39 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/syndeseisnl-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:932eca03:sundeseis-1394",
+        "title": "Δευτέρα 07 Νοεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261207-syndeseis.jpg"
+      },
+      {
         "id": "greek_tv:ert:932eca03:sundeseis-1393",
         "title": "Παρασκευή 04 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261204-syndeseis.jpg"
       },
       {
         "id": "greek_tv:ert:932eca03:sundeseis-1392",
         "title": "Πέμπτη 03 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261203-syndeseis.jpg"
       },
       {
         "id": "greek_tv:ert:932eca03:sundeseis-1391",
         "title": "Τετάρτη 02 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261202-syndeseis.jpg"
       },
       {
         "id": "greek_tv:ert:932eca03:sundeseis-1390",
         "title": "Τρίτη 01 Νοεμβρίου 2026",
         "season": 1,
-        "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261201-syndeseis.jpg"
-      },
-      {
-        "id": "greek_tv:ert:932eca03:sundeseis-1389",
-        "title": "Δευτέρα 30 Νοεμβρίου 2026",
-        "season": 1,
         "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261130-syndeseis.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261201-syndeseis.jpg"
       }
     ]
   }

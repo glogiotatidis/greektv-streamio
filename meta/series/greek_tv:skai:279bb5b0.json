@@ -22,9 +22,9 @@
       },
       {
         "id": "greek_tv:skai:279bb5b0:2026-12-04-19",
-        "title": "Επεισόδιο 104",
+        "title": "04/12/2026",
         "season": 1,
-        "episode": 104,
+        "episode": 4,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
       },
       {
@@ -40,6 +40,13 @@
         "season": 1,
         "episode": 106,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/vidou_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:279bb5b0:2026-12-07-19",
+        "title": "Επεισόδιο 107",
+        "season": 1,
+        "episode": 107,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
       }
     ]
   }

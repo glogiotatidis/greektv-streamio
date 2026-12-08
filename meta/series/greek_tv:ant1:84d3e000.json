@@ -7,17 +7,17 @@
     "background": "https://www.antenna.gr/imgHandler/1920/cea0f55e-d6b4-4fe9-b23d-e7ff567fc69f.jpg",
     "videos": [
       {
-        "id": "greek_tv:ant1:84d3e000:zbmyeqijvn3dndwqkah424q3",
-        "title": "Ποιος θέλει να γίνει εκατομμυριούχος; - Δευτέρα έως Κυριακή στις 20:00",
+        "id": "greek_tv:ant1:84d3e000:dwha4s4q9712pojlgb8vkalf",
+        "title": "Ποιος θέλει να γίνει Εκατομμυριούχος; - Κυριακή 13/12 στις 20:00",
         "season": 1,
         "episode": 1,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/cea0f55e-d6b4-4fe9-b23d-e7ff567fc69f.jpg"
       },
       {
-        "id": "greek_tv:ant1:84d3e000:hbyp4m4jhwq56ae3qg6yihmh",
-        "title": "ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ; - ΕΠΕΙΣΟΔΙΟ 13 – 4η ΣΕΖΟΝ",
-        "season": 4,
-        "episode": 13,
+        "id": "greek_tv:ant1:84d3e000:zbmyeqijvn3dndwqkah424q3",
+        "title": "Ποιος θέλει να γίνει εκατομμυριούχος; - Δευτέρα έως Κυριακή στις 20:00",
+        "season": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/cea0f55e-d6b4-4fe9-b23d-e7ff567fc69f.jpg"
       },
       {
@@ -39,6 +39,13 @@
         "title": "ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ; - ΕΠΕΙΣΟΔΙΟ 16 – 4η ΣΕΖΟΝ",
         "season": 4,
         "episode": 16,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/cea0f55e-d6b4-4fe9-b23d-e7ff567fc69f.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:84d3e000:fhn7box4ol44xiq9mqi9h1e1",
+        "title": "ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ; - ΕΠΕΙΣΟΔΙΟ 17 – 4η ΣΕΖΟΝ",
+        "season": 4,
+        "episode": 17,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/cea0f55e-d6b4-4fe9-b23d-e7ff567fc69f.jpg"
       }
     ]

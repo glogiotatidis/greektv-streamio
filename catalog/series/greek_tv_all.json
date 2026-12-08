@@ -13,6 +13,12 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2024/09/Image_xamogela_960X600-b.jpg"
     },
     {
+      "id": "greek_tv:mega_tv:d15612a7",
+      "type": "series",
+      "name": "The Chase",
+      "poster": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
+    },
+    {
       "id": "greek_tv:mega_tv:db76fffc",
       "type": "series",
       "name": "Αλ Τσαντίρι Νιουζ",
@@ -47,12 +53,6 @@
       "type": "series",
       "name": "Στον Δρόμο για το 5άρι",
       "poster": "https://www.megatv.com/wp-content/uploads/2022/09/Image_SDG5_960X600.jpg"
-    },
-    {
-      "id": "greek_tv:mega_tv:d15612a7",
-      "type": "series",
-      "name": "The Chase",
-      "poster": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
     },
     {
       "id": "greek_tv:mega_tv:28961fc6",
@@ -379,12 +379,6 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
     },
     {
-      "id": "greek_tv:skai:f26d1a38",
-      "type": "series",
-      "name": "Takis.",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:fa309bea",
       "type": "series",
       "name": "Ίμια: 30 Χρόνια Μετά",
@@ -448,7 +442,7 @@
       "id": "greek_tv:skai:65fabb86",
       "type": "series",
       "name": "Ειδήσεις Ι Μεσημβρινό Δελτίο",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
+      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:cddaf72d",
@@ -491,12 +485,6 @@
       "type": "series",
       "name": "Live You",
       "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:5ddd967f",
-      "type": "series",
-      "name": "Καλημέρα",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/kalimera_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:f793384c",
@@ -877,6 +865,12 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
     },
     {
+      "id": "greek_tv:alpha_tv:ee0003ae",
+      "type": "series",
+      "name": "Οικογενειακές Ιστορίες",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-oikogeneiakes-istories-cover-horizontal-1.png"
+    },
+    {
       "id": "greek_tv:alpha_tv:288533c1",
       "type": "series",
       "name": "Μην αρχίζεις τη μουρμούρα",
@@ -911,12 +905,6 @@
       "type": "series",
       "name": "Να Με Λες Μαμά",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-na-me-les-mama-cover-horizontal.jpg"
-    },
-    {
-      "id": "greek_tv:alpha_tv:ee0003ae",
-      "type": "series",
-      "name": "Οικογενειακές Ιστορίες",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-oikogeneiakes-istories-cover-horizontal-1.png"
     },
     {
       "id": "greek_tv:alpha_tv:dd3a1b4a",
@@ -1345,10 +1333,10 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/handball-premiere-2026-27/handball-premier-1-2026-27-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:b4d43cbd",
+      "id": "greek_tv:ert:0aba9315",
       "type": "series",
-      "name": "Forcé",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/force/2026-2027/force-2026-27-ertflix-img.jpg"
+      "name": "Θάλασσες μας Χώρισαν",
+      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/cc/thalassesmaschorisan-cc-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:b6a3ed60",
@@ -1393,10 +1381,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:0aba9315",
+      "id": "greek_tv:ert:b4d43cbd",
       "type": "series",
-      "name": "Θάλασσες μας Χώρισαν",
-      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/cc/thalassesmaschorisan-cc-ertflix-img.jpg"
+      "name": "Forcé",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/force/2026-2027/force-2026-27-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:84f08fa8",
@@ -1933,28 +1921,28 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/martyries-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:04ea9f27",
+      "id": "greek_tv:ert:7f6a3322",
       "type": "series",
-      "name": "Η Ιστορία των Ελληνικών Σιδηροδρόμων",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/trains/istoria-ellinikon-sidirodromon-ertflix-img.jpg"
+      "name": "Μνήμη μου σε Λένε Πόντο",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mnimi-mou-se-lene-ponto/mnimipontos-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:c72943d2",
+      "id": "greek_tv:ert:f6b5ba36",
       "type": "series",
-      "name": "Η Αυλή των Χρωμάτων",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/i-avli-twn-xrwmatwn/h-aylh-twn-xrwmatwn-2022-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:e5548b9e",
-      "type": "series",
-      "name": "Το Αλάτι της Γης",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-alati-ghs-640x360-1.jpg"
+      "name": "Art Week",
+      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-artweek-640x360.jpg"
     },
     {
       "id": "greek_tv:ert:e024275e",
       "type": "series",
       "name": "Ταραγμένα Χρόνια",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/taragmena-xronia/taragmena-chronia-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:beab40f7",
+      "type": "series",
+      "name": "Φιλοξενούμενοι",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/filoksenoumenoi/filoxenoumenoi-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:266cbe87",
@@ -1987,28 +1975,28 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/oinosagapitos/ertflix-oinosagapitos-640x360.jpg"
     },
     {
+      "id": "greek_tv:ert:04ea9f27",
+      "type": "series",
+      "name": "Η Ιστορία των Ελληνικών Σιδηροδρόμων",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/trains/istoria-ellinikon-sidirodromon-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:c72943d2",
+      "type": "series",
+      "name": "Η Αυλή των Χρωμάτων",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/i-avli-twn-xrwmatwn/h-aylh-twn-xrwmatwn-2022-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:e5548b9e",
+      "type": "series",
+      "name": "Το Αλάτι της Γης",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-alati-ghs-640x360-1.jpg"
+    },
+    {
       "id": "greek_tv:ert:f80d159a",
       "type": "series",
       "name": "Διασπορά-Παροικίες-Ευεργεσία. Από το Εγώ στο Εμείς",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/diasporaegwemeis/diasporaegwemeis-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:7f6a3322",
-      "type": "series",
-      "name": "Μνήμη μου σε Λένε Πόντο",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mnimi-mou-se-lene-ponto/mnimipontos-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:f6b5ba36",
-      "type": "series",
-      "name": "Art Week",
-      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-artweek-640x360.jpg"
-    },
-    {
-      "id": "greek_tv:ert:beab40f7",
-      "type": "series",
-      "name": "Φιλοξενούμενοι",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/filoksenoumenoi/filoxenoumenoi-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:c7dc38bd",
@@ -2255,12 +2243,6 @@
       "type": "series",
       "name": "ΑΠΟΚΑΛΥΨΕΙΣ",
       "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:35800f78",
-      "type": "series",
-      "name": "ΚΑΤΙ ΨΗΝΕΤΑΙ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_KATI_PSINETE_NEW_453a472b17.jpg"
     },
     {
       "id": "greek_tv:ant1:a9b22b95",

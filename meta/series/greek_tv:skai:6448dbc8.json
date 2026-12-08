@@ -7,20 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/kitchen_lab/2026_2027/kithen_lab_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:6448dbc8:2026-10-18-16",
-        "title": "Επεισόδιο 6",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/kitchen_lab/2026_2027/kitchen_6.jpg"
-      },
-      {
-        "id": "greek_tv:skai:6448dbc8:2026-10-24-16",
-        "title": "Επεισόδιο 7",
-        "season": 1,
-        "episode": 7,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/kitchen_lab/2026_2027/kitchen_7.jpg"
-      },
-      {
         "id": "greek_tv:skai:6448dbc8:2026-10-25-16",
         "title": "Επεισόδιο 8",
         "season": 1,
@@ -89,6 +75,20 @@
         "season": 1,
         "episode": 17,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/kitchen_lab/2026_2027/kitchen_18.jpg"
+      },
+      {
+        "id": "greek_tv:skai:6448dbc8:2026-12-05-16",
+        "title": "Επεισόδιο 18",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/kitchen_lab/2026_2027/kitchen_19.jpg"
+      },
+      {
+        "id": "greek_tv:skai:6448dbc8:2026-12-06-16",
+        "title": "Επεισόδιο 19",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/kitchen_lab/2026_2027/kitchen_20.jpg"
       }
     ]
   }

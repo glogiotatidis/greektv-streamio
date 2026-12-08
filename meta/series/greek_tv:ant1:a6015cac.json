@@ -7,13 +7,6 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg",
     "videos": [
       {
-        "id": "greek_tv:ant1:a6015cac:v3snfqullmsv61rizay5ojxg",
-        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ - ΕΠΕΙΣΟΔΙΟ 29",
-        "season": 1,
-        "episode": 29,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg"
-      },
-      {
         "id": "greek_tv:ant1:a6015cac:sst7d9q1bi1vru36up1j7mt0",
         "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ - ΕΠΕΙΣΟΔΙΟ 30",
         "season": 1,
@@ -28,24 +21,38 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg"
       },
       {
-        "id": "greek_tv:ant1:a6015cac:u2o0go4vhpanudvxs2p1yzpf",
-        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ – SNEAK PREVIEW – ΕΠΕΙΣΟΔΙΟ 31",
+        "id": "greek_tv:ant1:a6015cac:orm93pea41ktgykrq4e2dzb4",
+        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ - ΕΠΕΙΣΟΔΙΟ 32",
         "season": 1,
         "episode": 32,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg"
       },
       {
-        "id": "greek_tv:ant1:a6015cac:skio7uwvo2w45abi109y8teo",
-        "title": "Κρίνο και Αγκάθι – Δευτέρα έως Τετάρτη στις 21:00",
+        "id": "greek_tv:ant1:a6015cac:tdec7rm9419zp7tfjpb0j16k",
+        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ – SNEAK PREVIEW 01 – ΕΠΕΙΣΟΔΙΟ 32",
         "season": 1,
         "episode": 33,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg"
       },
       {
-        "id": "greek_tv:ant1:a6015cac:yic8zzxm00pd4cwxchf0yd84",
-        "title": "Κρίνο και Αγκάθι - Δευτέρα έως Τετάρτη στις 21:00",
+        "id": "greek_tv:ant1:a6015cac:tdrllh5qv7mgu74mj5amiklh",
+        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ – SNEAK PREVIEW 02 – ΕΠΕΙΣΟΔΙΟ 32",
         "season": 1,
         "episode": 34,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a6015cac:ax5f9a8jxcvf2gbw1ar53l9p",
+        "title": "Κρίνο και Αγκάθι – Τρίτη στις 21:00",
+        "season": 1,
+        "episode": 35,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a6015cac:spxg0v4whvmbkvx4mlpyo0vd",
+        "title": "Κρίνο και Αγκάθι - Δευτέρα στις 21:00",
+        "season": 1,
+        "episode": 36,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg"
       }
     ]

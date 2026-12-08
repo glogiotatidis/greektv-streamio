@@ -205,10 +205,10 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/handball-premiere-2026-27/handball-premier-1-2026-27-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:b4d43cbd",
+      "id": "greek_tv:ert:0aba9315",
       "type": "series",
-      "name": "Forcé",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/force/2026-2027/force-2026-27-ertflix-img.jpg"
+      "name": "Θάλασσες μας Χώρισαν",
+      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/cc/thalassesmaschorisan-cc-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:b6a3ed60",
@@ -253,10 +253,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:0aba9315",
+      "id": "greek_tv:ert:b4d43cbd",
       "type": "series",
-      "name": "Θάλασσες μας Χώρισαν",
-      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/cc/thalassesmaschorisan-cc-ertflix-img.jpg"
+      "name": "Forcé",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/force/2026-2027/force-2026-27-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:84f08fa8",
@@ -793,28 +793,28 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/martyries-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:04ea9f27",
+      "id": "greek_tv:ert:7f6a3322",
       "type": "series",
-      "name": "Η Ιστορία των Ελληνικών Σιδηροδρόμων",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/trains/istoria-ellinikon-sidirodromon-ertflix-img.jpg"
+      "name": "Μνήμη μου σε Λένε Πόντο",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mnimi-mou-se-lene-ponto/mnimipontos-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:c72943d2",
+      "id": "greek_tv:ert:f6b5ba36",
       "type": "series",
-      "name": "Η Αυλή των Χρωμάτων",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/i-avli-twn-xrwmatwn/h-aylh-twn-xrwmatwn-2022-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:e5548b9e",
-      "type": "series",
-      "name": "Το Αλάτι της Γης",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-alati-ghs-640x360-1.jpg"
+      "name": "Art Week",
+      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-artweek-640x360.jpg"
     },
     {
       "id": "greek_tv:ert:e024275e",
       "type": "series",
       "name": "Ταραγμένα Χρόνια",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/taragmena-xronia/taragmena-chronia-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:beab40f7",
+      "type": "series",
+      "name": "Φιλοξενούμενοι",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/filoksenoumenoi/filoxenoumenoi-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:266cbe87",
@@ -847,28 +847,28 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/oinosagapitos/ertflix-oinosagapitos-640x360.jpg"
     },
     {
+      "id": "greek_tv:ert:04ea9f27",
+      "type": "series",
+      "name": "Η Ιστορία των Ελληνικών Σιδηροδρόμων",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/trains/istoria-ellinikon-sidirodromon-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:c72943d2",
+      "type": "series",
+      "name": "Η Αυλή των Χρωμάτων",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/i-avli-twn-xrwmatwn/h-aylh-twn-xrwmatwn-2022-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:e5548b9e",
+      "type": "series",
+      "name": "Το Αλάτι της Γης",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-alati-ghs-640x360-1.jpg"
+    },
+    {
       "id": "greek_tv:ert:f80d159a",
       "type": "series",
       "name": "Διασπορά-Παροικίες-Ευεργεσία. Από το Εγώ στο Εμείς",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/diasporaegwemeis/diasporaegwemeis-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:7f6a3322",
-      "type": "series",
-      "name": "Μνήμη μου σε Λένε Πόντο",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mnimi-mou-se-lene-ponto/mnimipontos-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:f6b5ba36",
-      "type": "series",
-      "name": "Art Week",
-      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-artweek-640x360.jpg"
-    },
-    {
-      "id": "greek_tv:ert:beab40f7",
-      "type": "series",
-      "name": "Φιλοξενούμενοι",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/filoksenoumenoi/filoxenoumenoi-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:c7dc38bd",

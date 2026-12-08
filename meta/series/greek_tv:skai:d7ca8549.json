@@ -7,13 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/studio_stis_3/2026_2027/studio_stis3_landscape2.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:d7ca8549:2026-11-19-15",
-        "title": "Επεισόδιο 59",
-        "season": 1,
-        "episode": 59,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_59.jpg"
-      },
-      {
         "id": "greek_tv:skai:d7ca8549:2026-11-20-15",
         "title": "Επεισόδιο 60",
         "season": 1,
@@ -88,6 +81,13 @@
         "title": "Επεισόδιο 70",
         "season": 1,
         "episode": 70,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_70.jpg"
+      },
+      {
+        "id": "greek_tv:skai:d7ca8549:2026-12-07-15",
+        "title": "Επεισόδιο 71",
+        "season": 1,
+        "episode": 71,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_stis3_landscape2.jpg"
       }
     ]
