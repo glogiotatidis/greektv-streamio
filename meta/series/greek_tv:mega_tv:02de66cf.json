@@ -7,24 +7,52 @@
     "background": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg",
     "videos": [
       {
+        "id": "greek_tv:mega_tv:02de66cf:epeisodio-1-season-iii",
+        "title": "Επεισόδιο 1 | Season III -",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:02de66cf:epeisodio-2-season-iii",
+        "title": "Επεισόδιο 2 | Season III -",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:02de66cf:epeisodio-3-season-iii",
+        "title": "Επεισόδιο 3 | Season III -",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:02de66cf:epeisodio-4-season-iii",
+        "title": "Επεισόδιο 4 | Season III -",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
+      },
+      {
         "id": "greek_tv:mega_tv:02de66cf:epeisodio-4-101",
         "title": "Επεισόδιο 4 | Season II - 2ος Κύκλος",
         "season": 1,
-        "episode": 4,
+        "episode": 5,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:02de66cf:epeisodio-5-97",
         "title": "Επεισόδιο 5 | Season II - 2ος Κύκλος",
         "season": 1,
-        "episode": 5,
+        "episode": 6,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:02de66cf:epeisodio-6-103",
         "title": "Επεισόδιο 6 | Season II - 2ος Κύκλος",
         "season": 1,
-        "episode": 6,
+        "episode": 7,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
       }
     ]

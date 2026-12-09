@@ -7,13 +7,6 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png",
     "videos": [
       {
-        "id": "greek_tv:ant1:6b71e430:r8n9skyomv67seahnx0l0zfx",
-        "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 32",
-        "season": 1,
-        "episode": 32,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
-      },
-      {
         "id": "greek_tv:ant1:6b71e430:vhc0n5jug2qj7bs2vyikyw19",
         "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 33",
         "season": 1,
@@ -28,24 +21,31 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
-        "id": "greek_tv:ant1:6b71e430:uh1dr0axqxip8kzo9vv4fvra",
-        "title": "ΝΤΕΡΤΙ – SNEAK PREVIEW 01 – ΕΠΕΙΣΟΔΙΟ 34",
+        "id": "greek_tv:ant1:6b71e430:howfiuo5y5n6wb43yir87lka",
+        "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 35",
         "season": 1,
         "episode": 35,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
-        "id": "greek_tv:ant1:6b71e430:fzdmjzhxigtk44utwzf6u5dz",
-        "title": "ΝΤΕΡΤΙ – SNEAK PREVIEW 02 – ΕΠΕΙΣΟΔΙΟ 34",
+        "id": "greek_tv:ant1:6b71e430:hkgpdpjml1cx25mocd7jflcr",
+        "title": "ΝΤΕΡΤΙ – SNEAK PREVIEW 01 – ΕΠΕΙΣΟΔΙΟ 35",
         "season": 1,
         "episode": 36,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
-        "id": "greek_tv:ant1:6b71e430:dh7iqueial4e7w7q361ijkqz",
-        "title": "Ντέρτι – Τρίτη στις 22:30",
+        "id": "greek_tv:ant1:6b71e430:wc8jvxr7eyh2nsw4yonxomw7",
+        "title": "ΝΤΕΡΤΙ – SNEAK PREVIEW 02 – ΕΠΕΙΣΟΔΙΟ 35",
         "season": 1,
         "episode": 37,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+      },
+      {
+        "id": "greek_tv:ant1:6b71e430:cus5va1d6gknu6irgl2b6qc3",
+        "title": "Ντέρτι – Τετάρτη στις 22:30",
+        "season": 1,
+        "episode": 38,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       }
     ]

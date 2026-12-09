@@ -7,34 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:279bb5b0:2026-12-02-17",
-        "title": "02/12/2026",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:279bb5b0:2026-12-03-19",
-        "title": "03/12/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:279bb5b0:2026-12-04-19",
-        "title": "04/12/2026",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:279bb5b0:2026-12-05-19",
-        "title": "Επεισόδιο 105",
-        "season": 1,
-        "episode": 105,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/vidou_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:279bb5b0:2026-12-06-19",
         "title": "Επεισόδιο 106",
         "season": 1,
@@ -46,6 +18,13 @@
         "title": "Επεισόδιο 107",
         "season": 1,
         "episode": 107,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:279bb5b0:2026-12-08-19",
+        "title": "Επεισόδιο 108",
+        "season": 1,
+        "episode": 108,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
       }
     ]

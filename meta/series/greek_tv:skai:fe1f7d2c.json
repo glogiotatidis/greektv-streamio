@@ -7,13 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:fe1f7d2c:2026-11-20-21",
-        "title": "Επεισόδιο 55",
-        "season": 1,
-        "episode": 55,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_55.jpg"
-      },
-      {
         "id": "greek_tv:skai:fe1f7d2c:2026-11-23-21",
         "title": "Επεισόδιο 56",
         "season": 1,
@@ -88,6 +81,13 @@
         "title": "Επεισόδιο 66",
         "season": 1,
         "episode": 66,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_66.jpg"
+      },
+      {
+        "id": "greek_tv:skai:fe1f7d2c:2026-12-08-21",
+        "title": "Επεισόδιο 67",
+        "season": 1,
+        "episode": 67,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
       }
     ]

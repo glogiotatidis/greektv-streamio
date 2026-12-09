@@ -7,73 +7,94 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:ivgm2a09fw95lnmsd901um57",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 08/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:xsdq8q74xhz8brwfvhqtflel",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 07/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:rqp29qjqkme7vj6zj42amxru",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 04/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:uekb83z7et4o52n8uvwnrqri",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 03/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:cw4ejnsndh6x30c8jvue0enw",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 02/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:k8dj9i16p2mnnt3jfg8lq6j1",
-        "title": "Χριστουγεννιάτικος Τηλεμαραθώνιος ΑΝΤ1 – Κυριακή 13 Δεκεμβρίου στις 21:00",
+        "id": "greek_tv:ant1:106cd1b4:e7bq5lts3izxpjvppjrkg2o5",
+        "title": "Χριστουγεννιάτικος τηλεμαραθώνιος για τα παιδιά – Κυριακή 13 Δεκεμβρίου στις 21:00",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:zjzejc1o85os5iyhjqb6jh09",
-        "title": "Ο Νίκος Καρακούκης στις Αποκαλύψεις Τι απαντά στα δημοσιεύματα για τα «ξεχασμένα» βιολογικά δείγματα θυμάτων της τραγωδίας των Τεμπών.",
+        "id": "greek_tv:ant1:106cd1b4:hnqxoy9sn237l4abdci6ebci",
+        "title": "Αποκλειστικό: Άγριος ξυλοδαρμός οδηγού αστικού λεωφορείου Συνάδελφος του τον γρονθοκόπησε στο πρόσωπο.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:u1wnkxx0rjuowunzs8gzuqg0",
-        "title": "Η έκκληση της μητέρας για να πάρει στο σπίτι την 8χρονη κόρη της που έπεσε θύμα ασέλγειας",
+        "id": "greek_tv:ant1:106cd1b4:abhqxwacef4ownw2tgrgtgvo",
+        "title": "Ο δήμαρχος Κερατσινίου-Δραπετσώνας, Χρήστος Βρεττάκος, μιλάει στις Αποκαλύψεις Δήμαρχος Κερατσινίου-Δραπετσώνας: «Μας ενημέρωσαν την Παρασκευή ότι χάλασε ένας αισθητήρας στο 12ο...",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:sgph75pdv4gefzt0kdiz8vn7",
-        "title": "Συγκλονιστική περιγραφή για την άγρια επίθεση σε σκυλάκια σε πάρκο των Ιωαννίνων Η Μαρία Καλοχέρη, κηδεμόνας του σκύλου που κατασπάραξε το πιτ μπουλ, μιλάει στις Αποκαλύψεις.",
+        "id": "greek_tv:ant1:106cd1b4:grwepuckaj3abz32tumymneu",
+        "title": "Σπιτάκια Ανακύκλωσης – Τα πορίσματα του ΕΟΑΝ που «θάφτηκαν» Η αρνητική εισήγηση των 97 σελίδων – τι είχαν ανακαλύψει οι υπάλληλοι που βρέθηκαν στο στόχαστρο.",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:hv6uad5wbzj2ahu5nsmxo2jx",
-        "title": "Ο Δήμαρχος Αχαρνών, Σπύρος Βρεττός, μιλάει στις Αποκαλύψεις Στις 3 Δεκεμβρίου υπέγραψε ο Δήμαρχος Αχαρνών την εντολή για το πετρέλαιο στα σχολεία.",
+        "id": "greek_tv:ant1:106cd1b4:izub8t01x8w04r8ocbextzzz",
+        "title": "Στις Αποκαλύψεις μιλάει ο 59χρονος καθηγητής που καταγγέλλεται για κακοποίηση του 9χρονου στη Θεσσαλονίκη",
         "season": 1,
         "episode": 9,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:kmlhriq5tjhznaocx0irhx9i",
+        "title": "Σοκ στη Θεσσαλονίκη: Εφιάλτης για 9χρονο σε ΚΔΑΠ Καταγγελία ότι τον χτυπούσαν και τον έβριζαν δύο εκπαιδευτικοί",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:aa51h8imarroao6cc81dqsbm",
+        "title": "Παιδιά κάνουν ακόμη μάθημα σε κοντέινερ με προβληματικά κλιματιστικά 27 χρόνια μετά το σεισμό του 1999 Η Μαρία Γιαννούλη, πρόεδρος Γονέων και Κηδεμόνων 19ου δημοτικού σχολείου Αχαρνών, μιλάει στις...",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:gn0n1lxbuov5jikxwjz1uzvv",
+        "title": "Έκλεψαν κλιματιστικά από το 8ο γυμνάσιο Αχαρνών Η Δέσποινα Χανιώτη, πρόεδρος γονέων και κηδεμόνων 8ου γυμνασίου Αχαρνών, στις Αποκαλύψεις.",
+        "season": 1,
+        "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:d885xic1blfmfch53iadtqzk",
         "title": "Αποκαλύψεις - Καθημερινά στις 14:00",
         "season": 1,
-        "episode": 10,
+        "episode": 13,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       }
     ]

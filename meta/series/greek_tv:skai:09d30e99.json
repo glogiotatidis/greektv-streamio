@@ -7,20 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:09d30e99:2026-11-18-18",
-        "title": "Αντώνιος & Κλεοπάτρα | Επεισόδιο 42 18/11/2026",
-        "season": 1,
-        "episode": 42,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_42.jpg"
-      },
-      {
-        "id": "greek_tv:skai:09d30e99:2026-11-19-18",
-        "title": "Επεισόδιο 43",
-        "season": 1,
-        "episode": 43,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_43.jpg"
-      },
-      {
         "id": "greek_tv:skai:09d30e99:2026-11-20-18",
         "title": "Επεισόδιο 44",
         "season": 1,
@@ -95,6 +81,13 @@
         "title": "Επεισόδιο 54",
         "season": 1,
         "episode": 54,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_54.jpg"
+      },
+      {
+        "id": "greek_tv:skai:09d30e99:2026-12-08-18",
+        "title": "Επεισόδιο 55",
+        "season": 1,
+        "episode": 55,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg"
       }
     ]

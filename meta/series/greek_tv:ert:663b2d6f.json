@@ -82,6 +82,20 @@
         "season": 2,
         "episode": 11,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/noris-noris/20261207-noris-noris.jpg"
+      },
+      {
+        "id": "greek_tv:ert:663b2d6f:noris-noris-277",
+        "title": "Τρίτη 08 Δεκεμβρίου 2026",
+        "season": 2,
+        "episode": 12,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/noris-noris/20261208-noris-noris.jpg"
+      },
+      {
+        "id": "greek_tv:ert:663b2d6f:noris-noris-278",
+        "title": "Τετάρτη 09 Δεκεμβρίου 2026",
+        "season": 2,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/noris-noris/20261209-noris-noris.jpg"
       }
     ]
   }

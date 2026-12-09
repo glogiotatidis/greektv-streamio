@@ -12,6 +12,20 @@
         "season": 1,
         "episode": 76,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/atairiastoi_landscape_1.jpg"
+      },
+      {
+        "id": "greek_tv:skai:e8d3cfe5:2026-12-08-09",
+        "title": "Επεισόδιο 77",
+        "season": 1,
+        "episode": 77,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/atairiastoi_landscape_1.jpg"
+      },
+      {
+        "id": "greek_tv:skai:e8d3cfe5:2026-12-09-09",
+        "title": "Επεισόδιο 78",
+        "season": 1,
+        "episode": 78,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/atairiastoi_landscape_1.jpg"
       }
     ]
   }

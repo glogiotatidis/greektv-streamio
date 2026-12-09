@@ -7,73 +7,59 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg",
     "videos": [
       {
-        "id": "greek_tv:ant1:96adda6b:rkfmrxpzc1vxw7e677ytsflg",
-        "title": "THE 2NIGHT SHOW – Μαρίνα Βερνίκου Ο Γρηγόρης Αρναούτογλου φιλοξενεί στο «The 2Night Show» τη διεθνώς αναγνωρισμένη φωτογράφο και...",
+        "id": "greek_tv:ant1:96adda6b:ztojoiekfxcxfp0mnahn7gkk",
+        "title": "THE 2NIGHT SHOW – Αλέξανδρος Σκουρλέτης Ο Γρηγόρης Αρναούτογλου φιλοξενεί στο «The 2Night Show» τον Αλέξανδρο Σκουρλέτη, τον οποίο φέτος...",
         "season": 1,
         "episode": 1,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
-        "id": "greek_tv:ant1:96adda6b:lltk3nenzw1bkldo4gjrdmjj",
-        "title": "THE 2NIGHT SHOW – Νίκος Βερλέκης O Γρηγόρης Αρναούτογλου υποδέχεται στο «The 2Night Show» τον Νίκο Βερλέκη.",
+        "id": "greek_tv:ant1:96adda6b:kwsob6ltmybzem322kysnq7z",
+        "title": "THE 2NIGHT SHOW - Πασχάλης O Γρηγόρης Αρναούτογλου υποδέχεται στο αποψινό «The 2Night Show» τον Πασχάλη, σε μία εφ’ όλης της...",
         "season": 1,
         "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:96adda6b:l3pcr9013h52mmmygaaomeqp",
+        "title": "THE 2NIGHT SHOW - Josephine Ο Γρηγόρης Αρναούτογλου καλωσορίζει στο «The 2Night Show» την Josephine.",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:96adda6b:q0dm69bdzzusv2qixjt3yj47",
+        "title": "THE 2NIGHT SHOW – Σόλωνας Τσούνης Ο Γρηγόρης Αρναούτογλου φιλοξενεί αποψινό «The 2Night Show» τον Σόλωνα Τσούνη",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:96adda6b:fuqhd740vvkh5bnat6y8lii9",
+        "title": "THE 2NIGHT SHOW – Αλεξάνδρα Παναγιώταρου Ο Γρηγόρης Αρναούτογλου υποδέχεται στο «The 2Night Show» την Αλεξάνδρα Παναγιώταρου.",
+        "season": 1,
+        "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
         "id": "greek_tv:ant1:96adda6b:bueakp4xquqe3qf7gy4qzhoe",
         "title": "THE 2NIGHT SHOW – Νεκτάριος Παλιακής Ο Γρηγόρης Αρναούτογλου καλωσορίζει στο «The 2Night Show» τον αγαπημένο «Πολύτεκνο Αγρότη» του...",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:96adda6b:pcs1l1zxfru0q2wwdpol08k0",
-        "title": "THE 2NIGHT SHOW – Ορέστης Τζιόβας Ο Γρηγόρης Αρναούτογλου υποδέχεται στο «The 2Night Show» τον Ορέστη Τζιόβα, τον οποίο φέτος...",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:96adda6b:jo47pw5y98l1drcz4jsu3vi7",
-        "title": "THE 2NIGHT SHOW – Ρουσσέτος Δημητρόγλου Ο Γρηγόρης Αρναούτογλου φιλοξενεί στο αποψινό «The 2Night Show» και τον μουσικό και κιθαρίστα...",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:96adda6b:bizisgmehfxahkstocpmimk5",
-        "title": "THE 2NIGHT SHOW - Αντιγόνη Νεοφύτου Ο Γρηγόρης Αρναούτογλου φιλοξενεί στο «The 2Night Show» την Αντιγόνη Νεοφύτου, την οποία φέτος...",
-        "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
-        "id": "greek_tv:ant1:96adda6b:wr6zm0xxbmye6jqhu17ewth0",
-        "title": "THE 2NIGHT SHOW - Θανάσης Τσαλταμπάσης - Ίαν Στρατής O Γρηγόρης Αρναούτογλου υποδέχεται στο «The 2Night Show» τον Θανάση Τσαλταμπάση και τον Ίαν Στρατή.",
+        "id": "greek_tv:ant1:96adda6b:lltk3nenzw1bkldo4gjrdmjj",
+        "title": "THE 2NIGHT SHOW – Νίκος Βερλέκης O Γρηγόρης Αρναούτογλου υποδέχεται στο «The 2Night Show» τον Νίκο Βερλέκη.",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
-        "id": "greek_tv:ant1:96adda6b:f6gx9z1u16kahfruivl9egu7",
-        "title": "THE 2NIGHT SHOW – Ηλίας Βρεττός Ο Γρηγόρης Αρναούτογλου καλωσορίζει στο «The 2Night Show» και τον Ηλία Βρεττό.",
+        "id": "greek_tv:ant1:96adda6b:rkfmrxpzc1vxw7e677ytsflg",
+        "title": "THE 2NIGHT SHOW – Μαρίνα Βερνίκου Ο Γρηγόρης Αρναούτογλου φιλοξενεί στο «The 2Night Show» τη διεθνώς αναγνωρισμένη φωτογράφο και...",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:96adda6b:y43yaoafd38o9teixkxr64lp",
-        "title": "The 2night Show - Δευτέρα στις 24:00",
-        "season": 1,
-        "episode": 9,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:96adda6b:by37m9orwfecxx663okf14jz",
-        "title": "THE 2NIGHT SHOW – ΕΠΕΙΣΟΔΙΟ 16 – 11ος ΚΥΚΛΟΣ",
-        "season": 11,
-        "episode": 16,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
@@ -84,17 +70,24 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
-        "id": "greek_tv:ant1:96adda6b:g90lwbph38ub8g7zqfmi4c2s",
-        "title": "THE 2NIGHT SHOW – BEST OF – 11ος ΚΥΚΛΟΣ",
+        "id": "greek_tv:ant1:96adda6b:f03r8s8wlw3mvxu4lhtkqxya",
+        "title": "THE 2NIGHT SHOW – ΕΠΕΙΣΟΔΙΟ 18 – 11ος ΚΥΚΛΟΣ",
         "season": 11,
         "episode": 18,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       },
       {
-        "id": "greek_tv:ant1:96adda6b:yg4obm1g96adkd13ie1fgcan",
-        "title": "THE 2NIGHT SHOW – BEST OF – 11ος ΚΥΚΛΟΣ",
+        "id": "greek_tv:ant1:96adda6b:vrmxklnljnp4pmwx4qxwer6g",
+        "title": "THE 2NIGHT SHOW – ΕΠΕΙΣΟΔΙΟ 19 – 11ος ΚΥΚΛΟΣ",
         "season": 11,
         "episode": 19,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:96adda6b:g90lwbph38ub8g7zqfmi4c2s",
+        "title": "THE 2NIGHT SHOW – BEST OF – 11ος ΚΥΚΛΟΣ",
+        "season": 11,
+        "episode": 20,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
       }
     ]
