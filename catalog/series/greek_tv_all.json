@@ -805,6 +805,12 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
     },
     {
+      "id": "greek_tv:star_channel:cf1c01f3",
+      "type": "series",
+      "name": "BOOBA",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
+    },
+    {
       "id": "greek_tv:star_channel:d7d6af2c",
       "type": "series",
       "name": "Η ΜΑΣΑ ΚΑΙ Ο ΑΡΚΟΥΔΟΣ (MASHA AND THE BEAR)",
@@ -845,12 +851,6 @@
       "type": "series",
       "name": "Μια Γυναίκα",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-mia-gineka-cover-horizontal-1.jpg"
-    },
-    {
-      "id": "greek_tv:star_channel:cf1c01f3",
-      "type": "series",
-      "name": "BOOBA",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:2851e75f",
@@ -907,10 +907,10 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2025/07/alphatv-series-na-magapas-cover-horizontal1.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:91f84ee5",
+      "id": "greek_tv:alpha_tv:550ba75e",
       "type": "series",
-      "name": "Porto Leone – Στη Γειτονιά με τα Κόκκινα Φανάρια",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-porto-leone-cover-horizontal-3.jpg"
+      "name": "Το Τατουάζ",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/to_tatouaz1-scaled.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:16aaec68",
@@ -949,16 +949,16 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2021/07/alphatv-series-sasmos-cover-horizontal.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:550ba75e",
-      "type": "series",
-      "name": "Το Τατουάζ",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/to_tatouaz1-scaled.jpg"
-    },
-    {
       "id": "greek_tv:alpha_tv:fb3a659f",
       "type": "series",
       "name": "Τρομεροί Γονείς",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2025/07/alphatv-series-agios-erotas-cover-horizontal1.jpg"
+    },
+    {
+      "id": "greek_tv:alpha_tv:91f84ee5",
+      "type": "series",
+      "name": "Porto Leone – Στη Γειτονιά με τα Κόκκινα Φανάρια",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/06/alphatv-series-porto-leone-cover-horizontal-3.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:7be2c053",
@@ -1333,10 +1333,10 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/praim/praim-2026-27-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:9b90c7cd",
+      "id": "greek_tv:ert:c2766142",
       "type": "series",
-      "name": "Στο Κέντρο",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-kentro/sto-kentro-ertflix-img.jpg"
+      "name": "ΜαγειριKidz",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:55d2768c",
@@ -1387,22 +1387,22 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/volleyleague-women-26-27/volley-league-gynaikon-2026-2027-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:c2766142",
+      "id": "greek_tv:ert:0aba9315",
       "type": "series",
-      "name": "ΜαγειριKidz",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg"
+      "name": "Θάλασσες μας Χώρισαν",
+      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/cc/thalassesmaschorisan-cc-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:9b90c7cd",
+      "type": "series",
+      "name": "Στο Κέντρο",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-kentro/sto-kentro-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:84f08fa8",
       "type": "series",
       "name": "(AD, CC) Θάλασσες μας Χώρισαν",
       "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/ad-cc/thalassesmaschorisan-ad-cc-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:0aba9315",
-      "type": "series",
-      "name": "Θάλασσες μας Χώρισαν",
-      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/cc/thalassesmaschorisan-cc-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:8f5d2f8e",
@@ -1639,16 +1639,16 @@
       "poster": "https://files2.app.ertflix.gr/files/mousiki/85-xronia-mikis-theodorakis/85-xronia-mikis-theodorakis-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:2f2a2416",
+      "id": "greek_tv:ert:2e5fdcf6",
       "type": "series",
-      "name": "Ανοιχτό Βιβλίο",
-      "poster": "https://files2.app.ertflix.gr/2024/series/vivlio-anoixto/anoixto-biblio-ertflix-img.jpg"
+      "name": "Ανακαλύπτοντας τον Κόσμο",
+      "poster": "https://files2.app.ertflix.gr/files/paidika/anakalyptontas-ton-kosmo/anakalyptontastonkosmo-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:1e0e1ea8",
+      "id": "greek_tv:ert:108a2e78",
       "type": "series",
-      "name": "Είναι στο Χέρι σου",
-      "poster": "https://files2.app.ertflix.gr/2025/shows-25/einai-sto-xeri-sou-se03/einaistoxerisou-ertflix-img.jpg"
+      "name": "Φτάσαμε",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ftasame/dimiourgika/ftasame-ertflix-img-cc.jpg"
     },
     {
       "id": "greek_tv:ert:82dac0e0",
@@ -1693,22 +1693,22 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ethnikes-ekloges-1974-2019/ethnikes-ekloges-1974-2019-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:2f2a2416",
+      "type": "series",
+      "name": "Ανοιχτό Βιβλίο",
+      "poster": "https://files2.app.ertflix.gr/2024/series/vivlio-anoixto/anoixto-biblio-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:1e0e1ea8",
+      "type": "series",
+      "name": "Είναι στο Χέρι σου",
+      "poster": "https://files2.app.ertflix.gr/2025/shows-25/einai-sto-xeri-sou-se03/einaistoxerisou-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:6c224256",
       "type": "series",
       "name": "Μαμά-δες",
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/mama-des/2024-2025/mamades-2024-2025-ertflix-img-new.jpg"
-    },
-    {
-      "id": "greek_tv:ert:2e5fdcf6",
-      "type": "series",
-      "name": "Ανακαλύπτοντας τον Κόσμο",
-      "poster": "https://files2.app.ertflix.gr/files/paidika/anakalyptontas-ton-kosmo/anakalyptontastonkosmo-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:108a2e78",
-      "type": "series",
-      "name": "Φτάσαμε",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ftasame/dimiourgika/ftasame-ertflix-img-cc.jpg"
     },
     {
       "id": "greek_tv:ert:6b0343a0",
@@ -2191,16 +2191,16 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-sixroni-paradosiaki-mousiki-640x360.jpg"
     },
     {
-      "id": "greek_tv:ant1:96adda6b",
-      "type": "series",
-      "name": "THE 2NIGHT SHOW",
-      "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
-    },
-    {
       "id": "greek_tv:ant1:4c6ac268",
       "type": "series",
       "name": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ",
       "poster": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+    },
+    {
+      "id": "greek_tv:ant1:6b71e430",
+      "type": "series",
+      "name": "ΝΤΕΡΤΙ",
+      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
     },
     {
       "id": "greek_tv:ant1:a6015cac",
@@ -2245,10 +2245,10 @@
       "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_SUPER_HEROES_efabdfebd8.jpg"
     },
     {
-      "id": "greek_tv:ant1:6b71e430",
+      "id": "greek_tv:ant1:96adda6b",
       "type": "series",
-      "name": "ΝΤΕΡΤΙ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+      "name": "THE 2NIGHT SHOW",
+      "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
     },
     {
       "id": "greek_tv:ant1:106cd1b4",
