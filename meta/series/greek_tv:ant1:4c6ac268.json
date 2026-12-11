@@ -7,101 +7,108 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:4c6ac268:e4t6sgz60k05p6j3tz9fnppv",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 10/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:vt7y8pio9bnnwvifaboy4no1",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 09/12/2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
         "id": "greek_tv:ant1:4c6ac268:lx03vvc443bk7h73zclz725k",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 08/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:m01les85kvux82dsmnsj4qwv",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 07/12/2026",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:4c6ac268:raw730mdpjt9c9jp2kc7cir5",
-        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 04/12/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:4c6ac268:naot2dzq5j3ircx505e1mbky",
-        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 03/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:lbn293yd17nve1xq49aagfqh",
-        "title": "Κυριακή 13 Δεκεμβρίου: Ο μεγάλος Τηλεμαραθώνιος του Antenna για τα παιδιά - Καλημέρα Ελλάδα - 09/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:m27xrmsq1jsz8zv3wkttkw5i",
+        "title": "Τι αποκαλύπτει στο βιβλίο της η Ντ. Μπακογιάννη - Καλημέρα Ελλάδα - 10/12/2026 Αποκλειστικά αποσπάσματα.",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:eofxx9cs4m895yp38c358f6i",
-        "title": "Νέες αποκαλύψεις για την πολύκροτη υπόθεση της ανακύκλωσης - Καλημέρα Ελλάδα - 09/12/2026 Οι Γιώργος Βήτας, Θεόδωρος Μαντάς και Τάσος Τέλλογλου, μιλούν στο Καλημέρα Ελλάδα.",
+        "id": "greek_tv:ant1:4c6ac268:tbewsuho91cubk64knb3zegv",
+        "title": "Αποκλειστικά στον ANT1 - Ηχηρά μηνύματα κατά της πώλησης των F-35 στην Τουρκία - Καλημέρα Ελλάδα - 10/12/2026 Η Νικόλ Μαλλιωτάκη, βουλευτής ρεπουμπλικανικού κόμματος ΗΠΑ και η Τζούλι Ρέιμαν, αντιπρόεδρος...",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:nubrlqcbij2j1h6kpebr1nr4",
-        "title": "Τροχαίο στην Καλλιθέα: Βίντεο από την πρόσκρουση σε σταθμευμένα Ι.Χ. - Καλημέρα Ελλάδα - 09/12/2026 Τροχαίο στην Καλλιθέα με δύο τραυματίες.",
+        "id": "greek_tv:ant1:4c6ac268:c3yvzfre3lnmb7l23mbgoz5i",
+        "title": "Έκρηξη σε εργοστάσιο στο Σχηματάρι με τέσσερις τραυματίες - Καλημέρα Ελλάδα - 10/12/2026",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:orzalo3t8aygii6ufpnibc8p",
-        "title": "Βαρβάκειος: Έρευνα αγοράς πριν από το γιορτινό τραπέζι - Καλημέρα Ελλάδα - 09/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:vcqdi6l7k2jkabzhgj3q8p0n",
+        "title": "Έφοδος της Ασφάλειας σε παράνομο γηροκομείο στους Αμπελόκηπους - Καλημέρα Ελλάδα - 10/12/2026 Συνελήφθη η υπεύθυνη του χώρου.",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:mnzlvuabpqcvuz2iannzksne",
-        "title": "Κ. Μητσοτάκης: Ο πρωθυπουργός στο νέο ανισόπεδο κόμβο της Μεταμόρφωσης - Καλημέρα Ελλάδα - 09/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:yi599mkhyhgupu5odrxtnluq",
+        "title": "Κυβερνοεπίθεση με στόχο τα δεδομένα ξενοδοχειακών κρατήσεων - Καλημέρα Ελλάδα - 10/12/2026 Οι Τ. Κουρεμένος, Ν. Σαρούκος και Μ. Παρασκευοπούλου, μιλούν στο Καλημέρα Ελλάδα.",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:gxre7jtma3slpdtxha6z3iao",
-        "title": "Ο Χάρης Δούκας, δήμαρχος Αθηναίων, στο Καλημέρα Ελλάδα – 09/12/2026 Χ. Δούκας: \"Ζητάμε δίκαιες αποκαταστάσεις στα κτήρια που έχουν πληγεί από τον μετροπόντικα\".",
+        "id": "greek_tv:ant1:4c6ac268:ywfn8253heeue9d6rj4llbn9",
+        "title": "Μυστικός ο αγοραστής των S-400 της Τουρκίας - Καλημέρα Ελλάδα - 10/12/2026 Έτοιμο το προσχέδιο πώλησης.",
         "season": 1,
         "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:ramnykozjpcjb0mopyej0zq9",
-        "title": "Η Αφροδίτη Λατινοπούλου στο Καλημέρα Ελλάδα – 09/12/2026 Η Αφροδίτη Λατινοπούλου, πρόεδρος «Φωνής Λογικής», στο Καλημέρα Ελλάδα",
+        "id": "greek_tv:ant1:4c6ac268:gzns63v4x4s8eola20tnee34",
+        "title": "Ο Δημήτρης Νατσιός, πρόεδρος της \"Νίκης\", στο Καλημέρα Ελλάδα - 10/12/2026 Δ. Νατσιός: \"Στη \"Νίκη\" δεν ενδιαφερόμαστε για συνεργασίες\".",
         "season": 1,
         "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:glud1gbb61k2ht9qbztwt7tu",
-        "title": "Σκληραίνει η πολιτική αντιπαράθεση με φόντο την \"κριτική\" στις αποφάσεις της Δικαιοσύνης - Καλημέρα Ελλάδα - 09/12/2026 Οι Γιάννης Οικονόμου, Αλέξανδρος Αυλωνίτης και Μίλτος Ζαμπάρας, μιλούν στο Καλημέρα Ελλάδα.",
+        "id": "greek_tv:ant1:4c6ac268:zwphwomy95obkk5ao97u7vy5",
+        "title": "Η Έλενα Ράπτη, υφυπουργός Κοινωνικής Συνοχής & Οικογένειας, στο Καλημέρα Ελλάδα - 10/12/2026 Διαθέσιμες υπηρεσίες προστασίας και υποστήριξης για κακοποιημένες γυναίκες.",
         "season": 1,
         "episode": 12,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:e1gax6i329zxba7jvztuepwe",
+        "title": "Πολιτική αντιπαράθεση με φόντο τη διαφθορά - Καλημέρα Ελλάδα - 10/12/2026 Ο Τάσος Γαϊτάνης και ο Θανάσης Σκορδάς, μιλούν στο Καλημέρα Ελλάδα.",
+        "season": 1,
+        "episode": 13,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:wpasregepwi00nwlrmbgjr8b",
         "title": "Καιρός - Καλημέρα Ελλάδα - 04/12/2026 Η Χαρά Μάλεση μας ενημερώνει για τον καιρό.",
         "season": 1,
-        "episode": 13,
+        "episode": 14,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:flnbaw0rrkyafdsybg2vwhd4",
         "title": "Καλημέρα Ελλάδα - Καθημερινά στις 06:00",
         "season": 1,
-        "episode": 14,
+        "episode": 15,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       }
     ]

@@ -7,20 +7,6 @@
     "background": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg",
     "videos": [
       {
-        "id": "greek_tv:mega_tv:d15612a7:epeisodio-39-16",
-        "title": "Επεισόδιο 39 -",
-        "season": 1,
-        "episode": 39,
-        "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
-      },
-      {
-        "id": "greek_tv:mega_tv:d15612a7:epeisodio-40-16",
-        "title": "Επεισόδιο 40 -",
-        "season": 1,
-        "episode": 40,
-        "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
-      },
-      {
         "id": "greek_tv:mega_tv:d15612a7:epeisodio-41-16",
         "title": "Επεισόδιο 41 -",
         "season": 1,
@@ -158,6 +144,20 @@
         "title": "Επεισόδιο 60 -",
         "season": 1,
         "episode": 60,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:d15612a7:epeisodio-61-10",
+        "title": "Επεισόδιο 61 -",
+        "season": 1,
+        "episode": 61,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:d15612a7:epeisodio-62-11",
+        "title": "Επεισόδιο 62 -",
+        "season": 1,
+        "episode": 62,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
       }
     ]

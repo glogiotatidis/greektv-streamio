@@ -565,6 +565,20 @@
         "season": 2,
         "episode": 10,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:3d7bffbc:801743-s2-epeisodio-11-2",
+        "title": "Σ2 – ΕΠΕΙΣΟΔΙΟ 11",
+        "season": 2,
+        "episode": 11,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:3d7bffbc:802753-s2-epeisodio-12",
+        "title": "Σ2 – ΕΠΕΙΣΟΔΙΟ 12",
+        "season": 2,
+        "episode": 12,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/02/alphatv-series-mpampa-sagapw-cover-horizontal1.jpg"
       }
     ]
   }

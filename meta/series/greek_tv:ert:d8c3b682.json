@@ -7,32 +7,32 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/news-room-new-photo/newsroom-siadimas-hbbtv-bg-new.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:d8c3b682:news-room-1188",
+        "title": "Πέμπτη 10 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261210-newsroom.jpg"
+      },
+      {
+        "id": "greek_tv:ert:d8c3b682:news-room-1187",
+        "title": "Τετάρτη 09 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261209-newsroom.jpg"
+      },
+      {
         "id": "greek_tv:ert:d8c3b682:news-room-1186",
         "title": "Τρίτη 08 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261208-newsroom.jpg"
       },
       {
         "id": "greek_tv:ert:d8c3b682:news-room-1185",
         "title": "Δευτέρα 07 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261207-newsroom.jpg"
-      },
-      {
-        "id": "greek_tv:ert:d8c3b682:news-room-1184",
-        "title": "Πέμπτη 03 Δεκεμβρίου 2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261203-newsroom.jpg"
-      },
-      {
-        "id": "greek_tv:ert:d8c3b682:news-room-1183",
-        "title": "Τετάρτη 02 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261202-newsroom.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261207-newsroom.jpg"
       },
       {
         "id": "greek_tv:ert:d8c3b682:news-room-1182",
@@ -40,13 +40,6 @@
         "season": 1,
         "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261127-newsroom.jpg"
-      },
-      {
-        "id": "greek_tv:ert:d8c3b682:news-room-1179",
-        "title": "Πέμπτη 26 Νοεμβρίου 2026",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/vlcsnap-2026-11-26-14h27m50s215.jpg"
       }
     ]
   }

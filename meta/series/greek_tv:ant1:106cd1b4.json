@@ -7,85 +7,85 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:uajk3045mdwt7l7voibgj2hv",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 10/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:ivgm2a09fw95lnmsd901um57",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 08/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:xsdq8q74xhz8brwfvhqtflel",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 07/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:rqp29qjqkme7vj6zj42amxru",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 04/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:uekb83z7et4o52n8uvwnrqri",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 03/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:e7bq5lts3izxpjvppjrkg2o5",
-        "title": "Χριστουγεννιάτικος τηλεμαραθώνιος για τα παιδιά – Κυριακή 13 Δεκεμβρίου στις 21:00",
+        "id": "greek_tv:ant1:106cd1b4:ywverw41idpomlqbg43c8umn",
+        "title": "Αποκλειστικά στις Αποκαλύψεις ο αδελφός του δράστη της γυναικοκτονίας στη Ζάκυνθο Αδελφός του δράστη: «Τον έβγαλαν από το σπίτι, κοιμόταν σε ένα αυτοκίνητο»",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:hnqxoy9sn237l4abdci6ebci",
-        "title": "Αποκλειστικό: Άγριος ξυλοδαρμός οδηγού αστικού λεωφορείου Συνάδελφος του τον γρονθοκόπησε στο πρόσωπο.",
+        "id": "greek_tv:ant1:106cd1b4:zgrnqdshu7hoav7z9ubqnmxu",
+        "title": "Ο πατέρας της Κυριακής Γρίβα μιλάει στις Αποκαλύψεις Πατέρας Κυριακής Γρίβα: «Οι αστυνομικοί πρέπει να τιμωρηθούν ως εγκληματίες»",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:abhqxwacef4ownw2tgrgtgvo",
-        "title": "Ο δήμαρχος Κερατσινίου-Δραπετσώνας, Χρήστος Βρεττάκος, μιλάει στις Αποκαλύψεις Δήμαρχος Κερατσινίου-Δραπετσώνας: «Μας ενημέρωσαν την Παρασκευή ότι χάλασε ένας αισθητήρας στο 12ο...",
+        "id": "greek_tv:ant1:106cd1b4:xcy0zz3ra84zde01d479w588",
+        "title": "ΑΝΤΕΝΝΑ ΕΙΜΑΣΤΕ ΕΝΑ: 2ος Χριστουγεννιάτικος Τηλεμαραθώνιος για τα παιδιά Κυριακή 13 Δεκεμβρίου στις 21:00 στον ΑΝΤ1",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:grwepuckaj3abz32tumymneu",
-        "title": "Σπιτάκια Ανακύκλωσης – Τα πορίσματα του ΕΟΑΝ που «θάφτηκαν» Η αρνητική εισήγηση των 97 σελίδων – τι είχαν ανακαλύψει οι υπάλληλοι που βρέθηκαν στο στόχαστρο.",
+        "id": "greek_tv:ant1:106cd1b4:nlm55uqp3tgvar5yrnz3mzs4",
+        "title": "Ιστολογικές Γιώργου Μαζωνάκη: Πρόσφατες ισχαιμικές αλλοιώσεις στην καρδιά",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:izub8t01x8w04r8ocbextzzz",
-        "title": "Στις Αποκαλύψεις μιλάει ο 59χρονος καθηγητής που καταγγέλλεται για κακοποίηση του 9χρονου στη Θεσσαλονίκη",
+        "id": "greek_tv:ant1:106cd1b4:l76ksh6n585ooadiks57vhzn",
+        "title": "Γυναικοκτονία στη Ζάκυνθο: 57χρονος έστησε καρτέρι στην πρώην σύζυγο του Την σκότωσε την ώρα που έβγαινε από το σπίτι της - Στη συνέχεια έβαλε τέλος στη ζωή του",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:kmlhriq5tjhznaocx0irhx9i",
-        "title": "Σοκ στη Θεσσαλονίκη: Εφιάλτης για 9χρονο σε ΚΔΑΠ Καταγγελία ότι τον χτυπούσαν και τον έβριζαν δύο εκπαιδευτικοί",
+        "id": "greek_tv:ant1:106cd1b4:mji1n40jw99h6f3cunsr5eoz",
+        "title": "Στο νοσοκομείο οι τρεις ηλικιωμένες που βρίσκονταν στο παράνομο νοσοκομείο στους Αμπελόκηπους",
         "season": 1,
         "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:aa51h8imarroao6cc81dqsbm",
-        "title": "Παιδιά κάνουν ακόμη μάθημα σε κοντέινερ με προβληματικά κλιματιστικά 27 χρόνια μετά το σεισμό του 1999 Η Μαρία Γιαννούλη, πρόεδρος Γονέων και Κηδεμόνων 19ου δημοτικού σχολείου Αχαρνών, μιλάει στις...",
+        "id": "greek_tv:ant1:106cd1b4:pbqmefx8662yhcghn65o687g",
+        "title": "Παράνομο γηροκομείο στους Αμπελόκηπους: Ο γιος της ηλικιωμένης τα έβαλε με τους αστυνομικούς Αποκάλυψη: Ο γιος της ηλικιωμένης τα έβαλε με τους αστυνομικούς που έκαναν το καθήκον τους",
         "season": 1,
         "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:gn0n1lxbuov5jikxwjz1uzvv",
-        "title": "Έκλεψαν κλιματιστικά από το 8ο γυμνάσιο Αχαρνών Η Δέσποινα Χανιώτη, πρόεδρος γονέων και κηδεμόνων 8ου γυμνασίου Αχαρνών, στις Αποκαλύψεις.",
+        "id": "greek_tv:ant1:106cd1b4:godi2m98nn5jxdn0841zf62s",
+        "title": "Στις Αποκαλύψεις μιλάει ο αδελφός του 57χρονου που σκότωσε την γυναίκα του και αυτοκτόνησε Αδελφός 57χρονου: «Τον έδιωξε από το σπίτι, του πήρε τα λεφτά»",
         "season": 1,
         "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"

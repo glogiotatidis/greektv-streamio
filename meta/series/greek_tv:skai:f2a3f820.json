@@ -7,13 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:f2a3f820:2026-12-06-20",
-        "title": "Επεισόδιο 97",
-        "season": 1,
-        "episode": 97,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:f2a3f820:2026-12-07-20",
         "title": "Επεισόδιο 98",
         "season": 1,
@@ -25,6 +18,20 @@
         "title": "Επεισόδιο 99",
         "season": 1,
         "episode": 99,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:f2a3f820:2026-12-09-20",
+        "title": "Επεισόδιο 100",
+        "season": 1,
+        "episode": 100,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:f2a3f820:2026-12-10-20",
+        "title": "Επεισόδιο 101",
+        "season": 1,
+        "episode": 101,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
       }
     ]

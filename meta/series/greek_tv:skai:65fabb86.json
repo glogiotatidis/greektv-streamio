@@ -7,24 +7,24 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:65fabb86:2026-12-06-13",
-        "title": "Επεισόδιο 105",
-        "season": 1,
-        "episode": 105,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/iwannidis_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:65fabb86:2026-12-07-13",
-        "title": "Επεισόδιο 106",
-        "season": 1,
-        "episode": 106,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:65fabb86:2026-12-08-13",
         "title": "Επεισόδιο 107",
         "season": 1,
         "episode": 107,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:65fabb86:2026-12-09-13",
+        "title": "Επεισόδιο 108",
+        "season": 1,
+        "episode": 108,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:65fabb86:2026-12-10-13",
+        "title": "Επεισόδιο 109",
+        "season": 1,
+        "episode": 109,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
       }
     ]
