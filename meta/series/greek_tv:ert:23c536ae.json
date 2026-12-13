@@ -19,6 +19,13 @@
         "season": 1,
         "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-a1-gynaikwn/20261122-panathinaikos-aek-hls.jpg"
+      },
+      {
+        "id": "greek_tv:ert:23c536ae:podosphairo-gunaikon-a-ethnike-2026-9",
+        "title": "Παναθηναϊκός - Αγία Παρασκευή | 9η Αγωνιστική | 12.12.26",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-a1-gynaikwn/womensfootballleague26-27-hbbtv-bg.jpg"
       }
     ]
   }

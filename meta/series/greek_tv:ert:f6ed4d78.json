@@ -89,6 +89,13 @@
         "season": 1,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262743-ael-panionios.jpg"
+      },
+      {
+        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-45",
+        "title": "Αστέρας Τρίπολης Β' - Μαρκό | 15η Αγωνιστική | 12.12.26",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/superbet-league-2-2026-2027-hbbtv-bg.jpg"
       }
     ]
   }

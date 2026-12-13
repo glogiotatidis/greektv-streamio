@@ -89,6 +89,13 @@
         "season": 1,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/stigmiotupo-othones-2026-12-02-120908.jpg"
+      },
+      {
+        "id": "greek_tv:ert:9cbc9441:osa-phernei-e-mneme-13",
+        "title": "Γιάννης Μετζικώφ",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/stigmiotupo-othones-2026-12-09-142300.jpg"
       }
     ]
   }

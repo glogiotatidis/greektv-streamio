@@ -558,6 +558,13 @@
         "season": 3,
         "episode": 7,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/ps058530-0005-s03-afieroma-plessas-b.jpg"
+      },
+      {
+        "id": "greek_tv:ert:24a6f915:parea-83",
+        "title": "Αφιέρωμα στην Αλίκη Βουγιουκλάκη",
+        "season": 3,
+        "episode": 8,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/ps058530-0006-s03-afieroma-aliki-vougiouklaki.jpg"
       }
     ]
   }

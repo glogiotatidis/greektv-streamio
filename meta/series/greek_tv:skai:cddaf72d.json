@@ -7,20 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:cddaf72d:2026-12-04-18",
-        "title": "Επεισόδιο 103",
-        "season": 1,
-        "episode": 103,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:cddaf72d:2026-12-05-17",
-        "title": "Επεισόδιο 104",
-        "season": 1,
-        "episode": 104,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:cddaf72d:2026-12-06-17",
         "title": "Επεισόδιο 105",
         "season": 1,
@@ -53,6 +39,20 @@
         "title": "Επεισόδιο 109",
         "season": 1,
         "episode": 109,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:cddaf72d:2026-12-11-18",
+        "title": "Επεισόδιο 110",
+        "season": 1,
+        "episode": 110,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:cddaf72d:2026-12-12-17",
+        "title": "Επεισόδιο 111",
+        "season": 1,
+        "episode": 111,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
       }
     ]

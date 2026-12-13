@@ -523,6 +523,13 @@
         "season": 2,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261205-mz.jpg"
+      },
+      {
+        "id": "greek_tv:ert:8300898f:mindzet-77",
+        "title": "Το Δώρο της Προσφοράς | 12.12.26",
+        "season": 2,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/shows/mindzet/20261212-mindz.jpg"
       }
     ]
   }

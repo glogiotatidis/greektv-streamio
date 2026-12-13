@@ -7,94 +7,73 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:csao0duqvd6iefpazsul8640",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 11/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:uajk3045mdwt7l7voibgj2hv",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 10/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:ivgm2a09fw95lnmsd901um57",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 08/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:xsdq8q74xhz8brwfvhqtflel",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 07/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:rqp29qjqkme7vj6zj42amxru",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 04/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:ywverw41idpomlqbg43c8umn",
-        "title": "Αποκλειστικά στις Αποκαλύψεις ο αδελφός του δράστη της γυναικοκτονίας στη Ζάκυνθο Αδελφός του δράστη: «Τον έβγαλαν από το σπίτι, κοιμόταν σε ένα αυτοκίνητο»",
+        "id": "greek_tv:ant1:106cd1b4:fwk213okszedr9lxpby13zwb",
+        "title": "Αποκλειστικό: Στις Αποκαλύψεις μιλάει ο αδερφός της 53χρονης που δολοφονήθηκε από τον πρώην σύζυγο της στη Ζάκυνθο",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:zgrnqdshu7hoav7z9ubqnmxu",
-        "title": "Ο πατέρας της Κυριακής Γρίβα μιλάει στις Αποκαλύψεις Πατέρας Κυριακής Γρίβα: «Οι αστυνομικοί πρέπει να τιμωρηθούν ως εγκληματίες»",
+        "id": "greek_tv:ant1:106cd1b4:vxprfq6k7jjyorez8xqvh9os",
+        "title": "Διπλό φονικό στο κάμπινγκ της Φοινικούντας: Ο Απόστολος Λύτρας, δικηγόρος 22χρονου, μιλάει στις Αποκαλύψεις Απόστολος Λύτρας: «Ο εντολέας μου δεν μπορεί να συνεννοηθεί με εμάς τους δικηγόρους του».",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:xcy0zz3ra84zde01d479w588",
-        "title": "ΑΝΤΕΝΝΑ ΕΙΜΑΣΤΕ ΕΝΑ: 2ος Χριστουγεννιάτικος Τηλεμαραθώνιος για τα παιδιά Κυριακή 13 Δεκεμβρίου στις 21:00 στον ΑΝΤ1",
+        "id": "greek_tv:ant1:106cd1b4:a8vflhjyn55wkomwup9hc99a",
+        "title": "Εκρηκτικό το κλίμα στη Βουλή με αφορμή τις υποκλοπές και εν όψει της ψήφισης του προϋπολογισμού",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:nlm55uqp3tgvar5yrnz3mzs4",
-        "title": "Ιστολογικές Γιώργου Μαζωνάκη: Πρόσφατες ισχαιμικές αλλοιώσεις στην καρδιά",
+        "id": "greek_tv:ant1:106cd1b4:fua9zaw9yz1fimiqkiaroqwk",
+        "title": "Διπλό φονικό στο κάμπινγκ της Φοινικούντας: Μεγάλη ανατροπή στην έναρξη της δίκης Τι είπαν για τις κατηγορίες οι δύο 22χρονοι και ο ανιψιός του ιδιοκτήτη.",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:l76ksh6n585ooadiks57vhzn",
-        "title": "Γυναικοκτονία στη Ζάκυνθο: 57χρονος έστησε καρτέρι στην πρώην σύζυγο του Την σκότωσε την ώρα που έβγαινε από το σπίτι της - Στη συνέχεια έβαλε τέλος στη ζωή του",
+        "id": "greek_tv:ant1:106cd1b4:o5vq4zu4t499xtxs9dn7aq8b",
+        "title": "Διπλό φονικό στο κάμπινγκ της Φοινικούντας: Ο αδελφός του δολοφονημένου επιστάτη στις Αποκαλύψεις Αδελφός δολοφονημένου επιστάτη: «Θέλουμε να μάθουμε την αλήθεια και ποιος πυροβόλησε».",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:mji1n40jw99h6f3cunsr5eoz",
-        "title": "Στο νοσοκομείο οι τρεις ηλικιωμένες που βρίσκονταν στο παράνομο νοσοκομείο στους Αμπελόκηπους",
-        "season": 1,
-        "episode": 10,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:pbqmefx8662yhcghn65o687g",
-        "title": "Παράνομο γηροκομείο στους Αμπελόκηπους: Ο γιος της ηλικιωμένης τα έβαλε με τους αστυνομικούς Αποκάλυψη: Ο γιος της ηλικιωμένης τα έβαλε με τους αστυνομικούς που έκαναν το καθήκον τους",
-        "season": 1,
-        "episode": 11,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:godi2m98nn5jxdn0841zf62s",
-        "title": "Στις Αποκαλύψεις μιλάει ο αδελφός του 57χρονου που σκότωσε την γυναίκα του και αυτοκτόνησε Αδελφός 57χρονου: «Τον έδιωξε από το σπίτι, του πήρε τα λεφτά»",
-        "season": 1,
-        "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:d885xic1blfmfch53iadtqzk",
         "title": "Αποκαλύψεις - Καθημερινά στις 14:00",
         "season": 1,
-        "episode": 13,
+        "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       }
     ]

@@ -7,13 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:09d30e99:2026-11-24-18",
-        "title": "Επεισόδιο 46",
-        "season": 1,
-        "episode": 46,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_46.jpg"
-      },
-      {
         "id": "greek_tv:skai:09d30e99:2026-11-25-18",
         "title": "Επεισόδιο 47",
         "season": 1,
@@ -88,6 +81,13 @@
         "title": "Επεισόδιο 57",
         "season": 1,
         "episode": 57,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_57.jpg"
+      },
+      {
+        "id": "greek_tv:skai:09d30e99:2026-12-11-18",
+        "title": "Επεισόδιο 58",
+        "season": 1,
+        "episode": 58,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg"
       }
     ]

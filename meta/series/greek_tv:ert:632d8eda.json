@@ -82,6 +82,13 @@
         "season": 1,
         "episode": 11,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/hxostouvorra-ep11-preview-45min-20261007-ert-mp4-2026-12-02-12h21m33s712.jpg"
+      },
+      {
+        "id": "greek_tv:ert:632d8eda:ekhos-tou-borra-12",
+        "title": "Θεσσαλονίκη σε Λαϊκούς Ρυθμούς",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/epis12-viewing-ertmp4-2026-12-09-14h42m33s170.jpg"
       }
     ]
   }
