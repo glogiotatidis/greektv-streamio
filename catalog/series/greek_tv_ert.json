@@ -49,10 +49,10 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/polo-a1-men-2026-2027/wpl-m-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:34597924",
+      "id": "greek_tv:ert:c746c86f",
       "type": "series",
-      "name": "Τοκ - Τοκ",
-      "poster": "https://files2.app.ertflix.gr/files/paidika/tok-tok/tok-tok-ertflix-img.jpg"
+      "name": "Cool Crips on Tour",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/cool-crips-on-tour/cc/cool-crips-on-tour-cc-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:a8057a76",
@@ -103,16 +103,16 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:34597924",
+      "type": "series",
+      "name": "Τοκ - Τοκ",
+      "poster": "https://files2.app.ertflix.gr/files/paidika/tok-tok/tok-tok-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:3dd8b92c",
       "type": "series",
       "name": "Σαββατοκύριακο από τις 5",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/savvatokyriako-apo-tis-pente-5/new-2026-27/savvatokuriako-26-27-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:c746c86f",
-      "type": "series",
-      "name": "Cool Crips on Tour",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/cool-crips-on-tour/cc/cool-crips-on-tour-cc-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:3ab63262",
@@ -967,10 +967,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-keimena21-640x360.jpg"
     },
     {
-      "id": "greek_tv:ert:fb99ab2a",
+      "id": "greek_tv:ert:70ab22be",
       "type": "series",
-      "name": "Τοπόσημα του 1821",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/toposima1821/toposima1821-img-cc.jpg"
+      "name": "Ελλήνων Δρώμενα",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-ellinondromena-640x360.jpg"
     },
     {
       "id": "greek_tv:ert:b923680d",
@@ -1015,10 +1015,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/prasines-istories/prasines-istories-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:70ab22be",
+      "id": "greek_tv:ert:fb99ab2a",
       "type": "series",
-      "name": "Ελλήνων Δρώμενα",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-ellinondromena-640x360.jpg"
+      "name": "Τοπόσημα του 1821",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/toposima1821/toposima1821-img-cc.jpg"
     },
     {
       "id": "greek_tv:ert:d162ac97",
