@@ -47,6 +47,13 @@
         "season": 1,
         "episode": 6,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/volleyleague-women-26-27/20261209-volley-league-gynaikon-zaon-olympiakos.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c745e384:volley-league-gunaikon-2026-12",
+        "title": "Π.Α.Ο.Κ. F&U - Ολυμπιακός Σ.Φ.Π. | 10η Αγωνιστική | 13.12.26",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/volleyleague-women-26-27/20261213-volley-league-gynaikon-paok-olympiakos.jpg"
       }
     ]
   }

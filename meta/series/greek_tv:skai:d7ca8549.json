@@ -8,9 +8,9 @@
     "videos": [
       {
         "id": "greek_tv:skai:d7ca8549:2026-11-26-15",
-        "title": "Επεισόδιο 64",
+        "title": "Studio στις 3 | Β' Κύκλος 26/11/2026",
         "season": 1,
-        "episode": 64,
+        "episode": 3,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_64.jpg"
       },
       {
@@ -88,7 +88,14 @@
         "title": "Επεισόδιο 75",
         "season": 1,
         "episode": 75,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_stis3_landscape2.jpg"
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_75.jpg"
+      },
+      {
+        "id": "greek_tv:skai:d7ca8549:2026-12-14-15",
+        "title": "Επεισόδιο 76",
+        "season": 1,
+        "episode": 76,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_76.jpg"
       }
     ]
   }

@@ -7,18 +7,18 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/live-now-sk/live-now-sabbatokyriako-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:a32816d1:live-now-sk-27",
+        "title": "Κυριακή 13 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now-sk/20261213-live-now-sk.jpg"
+      },
+      {
         "id": "greek_tv:ert:a32816d1:live-now-sk-26",
         "title": "Σάββατο 12 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now-sk/live-now-sabbatokyriako-hbbtv-bg.jpg"
-      },
-      {
-        "id": "greek_tv:ert:a32816d1:live-now-sk-25",
-        "title": "Κυριακή 06 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 2,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now-sk/20261206-live-now-sk.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now-sk/20261212-live-now-sk.jpg"
       }
     ]
   }

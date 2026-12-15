@@ -397,6 +397,13 @@
         "season": 5,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/stigmiotupo-othones-2026-11-27-122120.jpg"
+      },
+      {
+        "id": "greek_tv:ert:bcd782d7:agria-ellada-50",
+        "title": "Ροδόπη",
+        "season": 5,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/photo00067.jpg"
       }
     ]
   }

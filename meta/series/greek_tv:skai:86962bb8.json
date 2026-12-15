@@ -7,17 +7,10 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/liveyou_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:86962bb8:2026-12-10-11",
-        "title": "Επεισόδιο 79",
+        "id": "greek_tv:skai:86962bb8:2026-12-14-11",
+        "title": "Επεισόδιο 81",
         "season": 1,
-        "episode": 79,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:86962bb8:2026-12-11-11",
-        "title": "Επεισόδιο 80",
-        "season": 1,
-        "episode": 80,
+        "episode": 81,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
       }
     ]

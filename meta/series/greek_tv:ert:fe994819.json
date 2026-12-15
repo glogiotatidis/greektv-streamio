@@ -607,6 +607,13 @@
         "season": 9,
         "episode": 39,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/auto-moto-ert/ps055057-0016.jpg"
+      },
+      {
+        "id": "greek_tv:ert:fe994819:auto-moto-60",
+        "title": "Auto Moto",
+        "season": 9,
+        "episode": 40,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/auto-moto-ert/auto-moto-ep17.jpg"
       }
     ]
   }

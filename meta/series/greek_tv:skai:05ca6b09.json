@@ -8,16 +8,30 @@
     "videos": [
       {
         "id": "greek_tv:skai:05ca6b09:2026-12-10-06",
-        "title": "Επεισόδιο 79",
+        "title": "10/12/2026",
         "season": 1,
-        "episode": 79,
+        "episode": 10,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/simera_landscape_1.jpg"
       },
       {
         "id": "greek_tv:skai:05ca6b09:2026-12-11-06",
-        "title": "Επεισόδιο 80",
+        "title": "11/12/2026",
         "season": 1,
-        "episode": 80,
+        "episode": 11,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/simera_landscape_1.jpg"
+      },
+      {
+        "id": "greek_tv:skai:05ca6b09:2026-12-14-06",
+        "title": "Επεισόδιο 81",
+        "season": 1,
+        "episode": 81,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/simera_landscape_1.jpg"
+      },
+      {
+        "id": "greek_tv:skai:05ca6b09:2026-12-15-06",
+        "title": "Επεισόδιο 82",
+        "season": 1,
+        "episode": 82,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/simera_landscape_1.jpg"
       }
     ]

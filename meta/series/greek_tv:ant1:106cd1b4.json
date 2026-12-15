@@ -7,73 +7,80 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:g7abdjiqoo44n3zlm0yky20b",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 14/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:csao0duqvd6iefpazsul8640",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 11/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:uajk3045mdwt7l7voibgj2hv",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 10/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:ivgm2a09fw95lnmsd901um57",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 08/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:xsdq8q74xhz8brwfvhqtflel",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 07/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:fwk213okszedr9lxpby13zwb",
-        "title": "Αποκλειστικό: Στις Αποκαλύψεις μιλάει ο αδερφός της 53χρονης που δολοφονήθηκε από τον πρώην σύζυγο της στη Ζάκυνθο",
+        "id": "greek_tv:ant1:106cd1b4:qvwnfpywhoqhnbyt1yur4ahz",
+        "title": "2ος Χριστουγεννιάτικος Τηλεμαραθώνιος του ΑΝΤ1: 4.471.911 ευρώ – νέο ρεκόρ προσφοράς για τα παιδιά",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:vxprfq6k7jjyorez8xqvh9os",
-        "title": "Διπλό φονικό στο κάμπινγκ της Φοινικούντας: Ο Απόστολος Λύτρας, δικηγόρος 22χρονου, μιλάει στις Αποκαλύψεις Απόστολος Λύτρας: «Ο εντολέας μου δεν μπορεί να συνεννοηθεί με εμάς τους δικηγόρους του».",
+        "id": "greek_tv:ant1:106cd1b4:zw4gri15jr5lp8bqemorxeeg",
+        "title": "Ο Στάθης Αγγελόπουλος στις Αποκαλύψεις – τι λέει για το σοβαρό επεισόδιο με την πρώην του και τον σύντροφο της Στάθης Αγγελόπουλος: «Με δάγκωσε η μητέρα της κόρης μου».",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:a8vflhjyn55wkomwup9hc99a",
-        "title": "Εκρηκτικό το κλίμα στη Βουλή με αφορμή τις υποκλοπές και εν όψει της ψήφισης του προϋπολογισμού",
+        "id": "greek_tv:ant1:106cd1b4:xkkgthhor6g8a3cbl5p96jec",
+        "title": "Ευελπίδων: Κρατούμενος επιχείρησε να το «σκάσει» από τα δικαστήρια",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:fua9zaw9yz1fimiqkiaroqwk",
-        "title": "Διπλό φονικό στο κάμπινγκ της Φοινικούντας: Μεγάλη ανατροπή στην έναρξη της δίκης Τι είπαν για τις κατηγορίες οι δύο 22χρονοι και ο ανιψιός του ιδιοκτήτη.",
+        "id": "greek_tv:ant1:106cd1b4:g4x2h4il9f7ahpu2w92dhq50",
+        "title": "Καταιγιστικές εξελίξεις μετά τις αποκαλύψεις Ντίλιαν για το Predator Ο Π. Δουδωνής, βουλευτής ΠΑΣΟΚ, και ο Μαρίνος Σκανδάμης, τομεάρχης Προστασίας του Πολίτη ΕΛ. ΑΣ,...",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:o5vq4zu4t499xtxs9dn7aq8b",
-        "title": "Διπλό φονικό στο κάμπινγκ της Φοινικούντας: Ο αδελφός του δολοφονημένου επιστάτη στις Αποκαλύψεις Αδελφός δολοφονημένου επιστάτη: «Θέλουμε να μάθουμε την αλήθεια και ποιος πυροβόλησε».",
+        "id": "greek_tv:ant1:106cd1b4:p0vrc87b0nttlibuppvpndvk",
+        "title": "Διπλό φονικό στο κάμπινγκ της Φοινικούντας : Ο κατηγορούμενος ανιψιός μιλάει στις «Αποκαλύψεις» Κατηγορούμενος ανιψιός: «Στοχοποιούμαι αδίκως από τον συγκατηγορούμενο μου»",
         "season": 1,
         "episode": 9,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:d9w54gkexrf2ecjooocxk5fv",
+        "title": "Ανατροπή στο διπλό φονικό στο κάμπινγκ της Φοινικούντας Ο Δ. Γκαβέλας, δικηγόρος του φερόμενου συνεργού, μιλάει στις Αποκαλύψεις",
+        "season": 1,
+        "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:d885xic1blfmfch53iadtqzk",
         "title": "Αποκαλύψεις - Καθημερινά στις 14:00",
         "season": 1,
-        "episode": 10,
+        "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       }
     ]

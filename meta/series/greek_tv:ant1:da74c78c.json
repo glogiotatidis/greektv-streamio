@@ -7,29 +7,29 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Site_GFX_HEADER_c02b9d3ae4.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:da74c78c:tif0j6a3nlbwjumi0zi6mmqe",
+        "title": "SUPER BALL SHOW - 12/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Site_GFX_HEADER_c02b9d3ae4.jpg"
+      },
+      {
         "id": "greek_tv:ant1:da74c78c:sqfbx6uvownxml862cwfitt0",
         "title": "SUPER BALL SHOW - 11/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Site_GFX_HEADER_c02b9d3ae4.jpg"
       },
       {
         "id": "greek_tv:ant1:da74c78c:izla8aqdju57ijgyr0r516m3",
         "title": "SUPER BALL SHOW - 05/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Site_GFX_HEADER_c02b9d3ae4.jpg"
       },
       {
         "id": "greek_tv:ant1:da74c78c:nl1j2hhjb2b6mmn3poq6gnwd",
         "title": "SUPER BALL SHOW - 04/12/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Site_GFX_HEADER_c02b9d3ae4.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:da74c78c:wbctuiv3piqu3al3aao8awcx",
-        "title": "SUPER BALL SHOW - 28/11/2026",
         "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Site_GFX_HEADER_c02b9d3ae4.jpg"

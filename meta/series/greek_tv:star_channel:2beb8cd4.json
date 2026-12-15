@@ -7,43 +7,43 @@
     "background": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg",
     "videos": [
       {
-        "id": "greek_tv:star_channel:2beb8cd4:singing-my-dream",
-        "title": "15/11/2026",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:2beb8cd4:hellow-yellow-ball",
-        "title": "15/11/2026",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
-      },
-      {
         "id": "greek_tv:star_channel:2beb8cd4:the-return-of-the-abyssal-princess",
         "title": "22/11/2026",
         "season": 1,
-        "episode": 3,
+        "episode": 1,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:2beb8cd4:saving-the-secret-guardians",
         "title": "22/11/2026",
         "season": 1,
-        "episode": 4,
+        "episode": 2,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:2beb8cd4:starry-night-camping",
         "title": "29/11/2026",
         "season": 1,
-        "episode": 5,
+        "episode": 3,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:2beb8cd4:everyone-is-a-star",
         "title": "29/11/2026",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:2beb8cd4:my-very-own-princess-diary",
+        "title": "13/12/2026",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:2beb8cd4:back-to-school",
+        "title": "13/12/2026",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"

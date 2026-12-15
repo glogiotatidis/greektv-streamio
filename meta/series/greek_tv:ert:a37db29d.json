@@ -96,6 +96,13 @@
         "season": 1,
         "episode": 13,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/eutheos/20261207-eutheos.jpg"
+      },
+      {
+        "id": "greek_tv:ert:a37db29d:eutheos-14",
+        "title": "Δευτέρα 14 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/eutheos/20261214-eftheos.jpg"
       }
     ]
   }

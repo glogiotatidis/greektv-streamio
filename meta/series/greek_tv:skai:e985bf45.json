@@ -26,6 +26,13 @@
         "season": 1,
         "episode": 11,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/gbl/aris_vikos_gbl_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:e985bf45:2026-12-13-13",
+        "title": "Επεισόδιο 12",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/gbl/olympiakos_paok_gbl_landscape.jpg"
       }
     ]
   }

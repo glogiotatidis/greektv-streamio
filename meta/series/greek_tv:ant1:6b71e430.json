@@ -28,24 +28,38 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
-        "id": "greek_tv:ant1:6b71e430:lkxg6orxxkqn393hexcszb1x",
-        "title": "ΝΤΕΡΤΙ – SNEAK PREVIEW 01 – ΕΠΕΙΣΟΔΙΟ 36",
+        "id": "greek_tv:ant1:6b71e430:ogpy6b6u3wxwcou4g049nae3",
+        "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 37",
         "season": 1,
         "episode": 37,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
-        "id": "greek_tv:ant1:6b71e430:h1avqix6qc9br0wpqvdatko5",
-        "title": "ΝΤΕΡΤΙ – SNEAK PREVIEW 02 – ΕΠΕΙΣΟΔΙΟ 36",
+        "id": "greek_tv:ant1:6b71e430:jplh26xy0xprex9xtocslorj",
+        "title": "ΝΤΕΡΤΙ – SNEAK PREVIEW 01 – ΕΠΕΙΣΟΔΙΟ 37",
         "season": 1,
         "episode": 38,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
-        "id": "greek_tv:ant1:6b71e430:tlvwocv2wypkre9bz5y2qch8",
-        "title": "Ντέρτι – Δευτέρα έως Τετάρτη στις 22:30",
+        "id": "greek_tv:ant1:6b71e430:hv6ettd500r9jt6z4birlkn8",
+        "title": "ΝΤΕΡΤΙ – SNEAK PREVIEW 02 – ΕΠΕΙΣΟΔΙΟ 37",
         "season": 1,
         "episode": 39,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+      },
+      {
+        "id": "greek_tv:ant1:6b71e430:tk4g6f5fzlyuuusyxw8rvyu2",
+        "title": "Ντέρτι - Τρίτη στις 22:30",
+        "season": 1,
+        "episode": 40,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+      },
+      {
+        "id": "greek_tv:ant1:6b71e430:nx6evm69djpkfwggeysjlvnd",
+        "title": "Ντέρτι - Δευτέρα έως Τετάρτη στις 22:30",
+        "season": 1,
+        "episode": 41,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       }
     ]

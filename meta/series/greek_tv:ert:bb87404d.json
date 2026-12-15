@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:ert:bb87404d",
+    "type": "series",
+    "name": "Χάντμπολ Κύπελλο Ελλάδας 2026-27",
+    "poster": "https://files2.app.ertflix.gr/files/sports/handball-kypello-elladas-2026-27/cup-men-handball-26-27-ertflix-img.jpg",
+    "background": "https://files2.app.ertflix.gr/files/sports/handball-kypello-elladas-2026-27/cup-men-handball-26-27-hbbtv-bg.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ert:bb87404d:khantmpol-kupello-elladas-2026-1",
+        "title": "ΑΕΚ - Ολυμπιακός | 14.12.26",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/handball-kypello-elladas-2026-27/ghc26ep01-aek-olympiakos.jpg"
+      }
+    ]
+  }
+}
