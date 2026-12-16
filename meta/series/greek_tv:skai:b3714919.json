@@ -7,27 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:b3714919:2026-11-24-18",
-        "title": "Επεισόδιο 44",
-        "season": 1,
-        "episode": 44,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:b3714919:2026-11-25-18",
-        "title": "Επεισόδιο 45",
-        "season": 1,
-        "episode": 45,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:b3714919:2026-11-26-18",
-        "title": "Επεισόδιο 46",
-        "season": 1,
-        "episode": 46,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:b3714919:2026-11-27-18",
         "title": "Επεισόδιο 47",
         "season": 1,
@@ -88,6 +67,27 @@
         "title": "Επεισόδιο 55",
         "season": 1,
         "episode": 55,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:b3714919:2026-12-14-18",
+        "title": "Επεισόδιο 56",
+        "season": 1,
+        "episode": 56,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:b3714919:2026-12-15-18",
+        "title": "Επεισόδιο 57",
+        "season": 1,
+        "episode": 57,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:b3714919:2026-12-16-18",
+        "title": "Επεισόδιο 58",
+        "season": 1,
+        "episode": 58,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
       }
     ]

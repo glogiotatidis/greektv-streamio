@@ -7,80 +7,101 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:pv4ru4sg6tcbna9r91ra8jj9",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 16/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:q25ra9eh9032gc8z123ltyve",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 15/12/2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:g7abdjiqoo44n3zlm0yky20b",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 14/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:csao0duqvd6iefpazsul8640",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 11/12/2026",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:uajk3045mdwt7l7voibgj2hv",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 10/12/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:ivgm2a09fw95lnmsd901um57",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 08/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:qvwnfpywhoqhnbyt1yur4ahz",
-        "title": "2ος Χριστουγεννιάτικος Τηλεμαραθώνιος του ΑΝΤ1: 4.471.911 ευρώ – νέο ρεκόρ προσφοράς για τα παιδιά",
+        "id": "greek_tv:ant1:106cd1b4:f793tw1zvkhupcm8zfdnoh61",
+        "title": "Ο δήμαρχος Αγίων Αναργύρων – Καματερού, Σταύρος Τσίρμπας, μιλάει στις Αποκαλύψεις Μια και μοναδική προσφορά, έκπτωση μόλις 0,26% και σοβαρά ερωτήματα για τις προδιαγραφές και την...",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:zw4gri15jr5lp8bqemorxeeg",
-        "title": "Ο Στάθης Αγγελόπουλος στις Αποκαλύψεις – τι λέει για το σοβαρό επεισόδιο με την πρώην του και τον σύντροφο της Στάθης Αγγελόπουλος: «Με δάγκωσε η μητέρα της κόρης μου».",
+        "id": "greek_tv:ant1:106cd1b4:lomfseywvn1ewvyculaw5dqn",
+        "title": "Ο εκπρόσωπος Τύπου του υπ. Υγείας, Σταμάτης Πουλής, μιλάει στις Αποκαλύψεις Αποκαλυπτικά στοιχεία για τη δράση του κυκλώματος που εξαπατούσε τον ΕΟΠΥΥ.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:xkkgthhor6g8a3cbl5p96jec",
-        "title": "Ευελπίδων: Κρατούμενος επιχείρησε να το «σκάσει» από τα δικαστήρια",
+        "id": "greek_tv:ant1:106cd1b4:o86xpis3oadjdaq8klqawkds",
+        "title": "2ος Χριστουγεννιάτικος Τηλεμαραθώνιος ΑΝΤ1: 4.471.911 ευρώ για τα παιδιά – ρεκόρ προσφοράς",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:g4x2h4il9f7ahpu2w92dhq50",
-        "title": "Καταιγιστικές εξελίξεις μετά τις αποκαλύψεις Ντίλιαν για το Predator Ο Π. Δουδωνής, βουλευτής ΠΑΣΟΚ, και ο Μαρίνος Σκανδάμης, τομεάρχης Προστασίας του Πολίτη ΕΛ. ΑΣ,...",
+        "id": "greek_tv:ant1:106cd1b4:is7tqy58kaaugcw7f6kgy4hq",
+        "title": "Στις Αποκαλύψεις μιλάει η γυναίκα που έγραψε αρνητική κριτική για τον «σάτυρο» γιατρό",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:p0vrc87b0nttlibuppvpndvk",
-        "title": "Διπλό φονικό στο κάμπινγκ της Φοινικούντας : Ο κατηγορούμενος ανιψιός μιλάει στις «Αποκαλύψεις» Κατηγορούμενος ανιψιός: «Στοχοποιούμαι αδίκως από τον συγκατηγορούμενο μου»",
+        "id": "greek_tv:ant1:106cd1b4:t0ky73glg7riuke3htl6uu2e",
+        "title": "Στις Αποκαλύψεις η μητέρα της κοπέλας που είχε καταγγείλει τον «σάτυρο» γιατρό το 2020 Μητέρα καταγγέλλουσας: «Πήγαμε για μια τυπική εξέταση και καταλήξαμε στο τμήμα».",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:d9w54gkexrf2ecjooocxk5fv",
-        "title": "Ανατροπή στο διπλό φονικό στο κάμπινγκ της Φοινικούντας Ο Δ. Γκαβέλας, δικηγόρος του φερόμενου συνεργού, μιλάει στις Αποκαλύψεις",
+        "id": "greek_tv:ant1:106cd1b4:bn7w81yul37akflr4by2l1ly",
+        "title": "Η Ιωάννα Κωστοπούλου, influencer – πρώτο θύμα αλλαντίασης στην Ελλάδα το 2024, στις Αποκαλύψεις Κλειστό το ιατρείο στο οποίο έκανε θεραπεία botox το πρώτο θύμα αλλαντίασης στην Ελλάδα το 2024.",
         "season": 1,
         "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:o4wtkwhj11e2jqmm7mm0rap4",
+        "title": "Αποκλειστικό: Μαρτυρία-φωτιά για τον «σάτυρο» γιατρό των βορείων προαστίων",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:xe08ti5tm583l8pzzdxnxekx",
+        "title": "Οι σοκαριστικές καταγγελίες που οδήγησαν στη σύλληψη του «σάτυρου» γιατρού των βορείων προαστίων",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:hrlataq11qw1fdrhphh87jyz",
+        "title": "Απολογείται o 25χρονος που παρέσυρε και εγκατέλειψε τον πατέρα τριών παιδιών στην Παιανία",
+        "season": 1,
+        "episode": 13,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:d885xic1blfmfch53iadtqzk",
         "title": "Αποκαλύψεις - Καθημερινά στις 14:00",
         "season": 1,
-        "episode": 11,
+        "episode": 14,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       }
     ]

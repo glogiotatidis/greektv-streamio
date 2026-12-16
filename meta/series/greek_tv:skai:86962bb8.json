@@ -12,6 +12,20 @@
         "season": 1,
         "episode": 81,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:86962bb8:2026-12-15-11",
+        "title": "Επεισόδιο 82",
+        "season": 1,
+        "episode": 82,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:86962bb8:2026-12-16-11",
+        "title": "Επεισόδιο 83",
+        "season": 1,
+        "episode": 83,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
       }
     ]
   }

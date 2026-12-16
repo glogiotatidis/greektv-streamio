@@ -7,24 +7,24 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:279bb5b0:2026-12-12-19",
-        "title": "Επεισόδιο 112",
-        "season": 1,
-        "episode": 112,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/vidou_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:279bb5b0:2026-12-13-19",
-        "title": "Επεισόδιο 113",
-        "season": 1,
-        "episode": 113,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/vidou_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:279bb5b0:2026-12-14-19",
         "title": "Επεισόδιο 114",
         "season": 1,
         "episode": 114,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:279bb5b0:2026-12-15-19",
+        "title": "Επεισόδιο 115",
+        "season": 1,
+        "episode": 115,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:279bb5b0:2026-12-16-19",
+        "title": "Επεισόδιο 116",
+        "season": 1,
+        "episode": 116,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
       }
     ]

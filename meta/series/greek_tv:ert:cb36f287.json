@@ -7,18 +7,18 @@
     "background": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/martyries-hbbtv-bg.jpg",
     "videos": [
       {
-        "id": "greek_tv:ert:cb36f287:marturies-kollegio-athenon-ena-skholeio-sta-khronia-tou-mesopolemou",
-        "title": "Κολλέγιο Αθηνών - Ένα Σχολείο Στα Χρόνια Του Μεσοπολέμου",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/kollegio-athenon-ena-skholeio-sta-khronia-tou-mesopolemou.jpg"
-      },
-      {
         "id": "greek_tv:ert:cb36f287:marturies-1",
         "title": "Τα Ελληνικά Νιάτα Πολεμούν Το Ναζισμό",
         "season": 1,
-        "episode": 2,
+        "episode": 1,
         "thumbnail": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/ta-ellenika-niata-polemoun-to-nazismo.jpg"
+      },
+      {
+        "id": "greek_tv:ert:cb36f287:marturies-kollegio-athenon-ena-skholeio-sta-khronia-tou-mesopolemou",
+        "title": "Κολλέγιο Αθηνών - Ένα Σχολείο Στα Χρόνια Του Μεσοπολέμου",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/kollegio-athenon-ena-skholeio-sta-khronia-tou-mesopolemou.jpg"
       },
       {
         "id": "greek_tv:ert:cb36f287:marturies-2",

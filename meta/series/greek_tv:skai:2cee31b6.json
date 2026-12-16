@@ -33,6 +33,13 @@
         "season": 1,
         "episode": 4,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/docs/protagonistes/2026_2027/protagonistes_4_remos.jpg"
+      },
+      {
+        "id": "greek_tv:skai:2cee31b6:2026-12-15-23",
+        "title": "Επεισόδιο 5",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/docs/protagonistes/2026_2027/protagonistes_5_evros.jpg"
       }
     ]
   }

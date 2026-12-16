@@ -7,101 +7,94 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:fa9db4c2:otx3jndj1ltfs2vxzbtv9au4",
+        "title": "ΤΟ ΠΡΩΙΝΟ - 15/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
         "id": "greek_tv:ant1:fa9db4c2:n2yhckt1yymtzcn1zwm0fsid",
         "title": "ΤΟ ΠΡΩΙΝΟ - 14/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:jjg1oksatutmawbe3abzw2mz",
         "title": "ΤΟ ΠΡΩΙΝΟ - 11/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:acdjdv4kdn73aba5wp6z855v",
         "title": "ΤΟ ΠΡΩΙΝΟ - 10/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:qzv6tbp0u5gw5usd5e9hu79s",
-        "title": "ΤΟ ΠΡΩΙΝΟ - 09/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:uz40muwj54k9h4zh8zo5ntd5",
-        "title": "Τραγωδία στη Θεσσαλονίκη: Νεκροί σε τροχαίο ένας 14χρονος και ένας 15χρονος - Το Πρωινό - 15/12/2026 Σε κρίσιμη κατάσταση ο 15χρονος που οδηγούσε.",
+        "id": "greek_tv:ant1:fa9db4c2:c96gepjiqqmnbj7ijk2gx9dk",
+        "title": "Απάτη με φάρμακα: Δωροδοκίες γιατρών, δώρα χιλιάδων ευρώ, πολυτελή αυτοκίνητα και απάτη εκατομμυρίων - Το Πρωινό - 16/12/2026 Δωροδοκίες γιατρών. Δώρα χιλιάδων ευρώ, πολυτελή αυτοκίνητα και απάτη εκατομμυρίων εις βάρος του...",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:dfh4su01gcmjbur4o58oefru",
-        "title": "Χαλάνδρι: Έβγαλε τα μάτια της αδερφής του με τα χέρια του - Το Πρωινό - 15/12/2026 Στο Πρωινό μιλούν το θύμα της επίθεσης και ο δικηγόρος της.",
+        "id": "greek_tv:ant1:fa9db4c2:mi868cqwf722mr9ar0zrbes9",
+        "title": "Συνελήφθη οφθαλμίατρος στην Κηφισιά -Το Πρωινό - 16/12/2026 Ο διάσημος γιατρός είχε έξι παντελόνια με τρύπες στο επίμαχο σημείο.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:taa0s40fxc4z02spiyvd3qwg",
-        "title": "Trannos: \"Ήρθε στην οικογένεια ο Trannos junior\" - Το Πρωινό - 15/12/2026 Ο Trannos μιλάει στο Πρωινό.",
+        "id": "greek_tv:ant1:fa9db4c2:bmggl1lawkgdjhnefgv6flgt",
+        "title": "Τριαντάφυλλος: \"Η σύντροφός μου είναι γιατρός\" - Το Πρωινό - 16/12/2026 Τριαντάφυλλος: \"Η σύντροφός μου είναι γιατρός. Δεν θα μπορούσα να κάνω κάτι με κάποια από το χώρο...",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:kg5zdqugtyji7l5kfma42qwz",
-        "title": "Πρόεδρος του Ομίλου ΑΝΤΕΝΝΑ, Θοδωρής Κυριακού: «Ο στόχος είναι κανένα παιδί να μην είναι μόνο» – Το Πρωινό – 14/12/2026 Ο 2ος Χριστουγεννιάτικος Τηλεμαραθώνιος του ΑΝΤ1 συγκέντρωσε 4.471.911 ευρώ και έκανε ρεκόρ...",
+        "id": "greek_tv:ant1:fa9db4c2:oa4ma4gihl251i9ny3s8hpc5",
+        "title": "Ο Θοδωρής Φέρρης μιλάει στο Πρωινό - 16/12/2026 Θ. Φέρρης: \"Η μητέρα μου το μόνο που μου έχει πει είναι να είμαι καλό παιδί με όλους τους...",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:hvtblb1bglh47bpng4fq0ts3",
-        "title": "ΑΝΤΕΝΝΑ ΕΙΜΑΣΤΕ ΕΝΑ: Ο 2ος Χριστουγεννιάτικος Τηλεμαραθώνιος του ΑΝΤ1 συγκέντρωσε 4.471.911 ευρώ– Το Πρωινό – 14/12/2026 Έκανε ρεκόρ προσφοράς για τα παιδιά",
+        "id": "greek_tv:ant1:fa9db4c2:islhzbq8g32t7nqsa6habcvf",
+        "title": "Κ. Κόκοτα: \"Η κόρη μου έχει κάποια ξεσπάσματα αλλά θα βρεί τρόπους να εκτονωθεί\" - Το Πρωινό - 16/12/2026 Κ. Κόκοτα: \"Η κόρη μου έχει κάποια ξεσπάσματα αλλά θα βρεί τρόπους να εκτονωθεί. Είναι δύσκολο για...",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:ivwfa0yteynechuyvh4urpbl",
-        "title": "Οι δηλώσεις του Γρ. Αρναούτογλου και της Ζ. Μακρυπούλια μετά το τέλος του 2ου Χριστουγεννιάτικου Τηλεμαραθωνίου του ΑΝΤ1 – Το Πρωινό – 14/12/2026",
-        "season": 1,
-        "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:luaz6ytvhptu71l5yi1q44gq",
         "title": "Ο Πέτρος Γαϊτάνος καλεσμένος στο Πρωινό - 09/12/2026 Ο Πέτρος Γαϊτάνος σε μια εφ' όλης της ύλης συνέντευξη στο Πρωινό.",
         "season": 1,
-        "episode": 11,
+        "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:zadiz365s4glbie76i0o5ya5",
-        "title": "Μόδα – Το Πρωινό – 14/12/2026",
+        "id": "greek_tv:ant1:fa9db4c2:twukhew6697qy16u2exphhza",
+        "title": "Μόδα – Το Πρωινό – 16/12/2026 Προτάσεις μόδας από το Πρωινό.",
         "season": 1,
-        "episode": 12,
+        "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:c6pda2uz9df32fcd9n5qpemc",
         "title": "Χριστουγεννιάτικο κέικ με cranberries, μαύρες σταφίδες και λευκή σοκολάτα – Το Πρωινό – 14/12/2026 Ο Αλέξανδρος Παπανδρέου ετοιμάζει χριστουγεννιάτικο κέικ με cranberries, μαύρες σταφίδες, λευκή...",
         "season": 1,
-        "episode": 13,
+        "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:acs1k3eua53psahjgja2h04z",
         "title": "Το Πρωινό - Καθημερινά στις 09:50",
         "season": 1,
-        "episode": 14,
+        "episode": 13,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       }
     ]

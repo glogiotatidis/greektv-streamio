@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:ert:57e87091",
+    "type": "series",
+    "name": "Βόλεϊ | Novibet League Cup «Νίκος Σαμαράς» 2026–27",
+    "poster": "https://files2.app.ertflix.gr/files/sports/volley-league-cup-nikos-samaras-2026-2027/novibet-league-cup-andron-nikos-samaras-2026-27-ertflix-img.jpg",
+    "background": "https://files2.app.ertflix.gr/files/sports/volley-league-cup-nikos-samaras-2026-2027/novibet-league-cup-andron-nikos-samaras-2026-27-hbbtv-bg.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ert:57e87091:bolei-novibet-league-cup-nikos-samaras-2026-1",
+        "title": "Παναθηναϊκός - Ολυμπιακός | 1ος Τελικός | 16.12.26",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/volley-league-cup-nikos-samaras-2026-2027/vnlcns26ep01-panathinaikos-olympiakos.jpg"
+      }
+    ]
+  }
+}

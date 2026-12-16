@@ -35,24 +35,17 @@
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
       },
       {
-        "id": "greek_tv:mega_tv:02de66cf:epeisodio-4-101",
-        "title": "Επεισόδιο 4 | Season II - 2ος Κύκλος",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
-      },
-      {
         "id": "greek_tv:mega_tv:02de66cf:epeisodio-5-97",
         "title": "Επεισόδιο 5 | Season II - 2ος Κύκλος",
         "season": 1,
-        "episode": 6,
+        "episode": 5,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:02de66cf:epeisodio-6-103",
         "title": "Επεισόδιο 6 | Season II - 2ος Κύκλος",
         "season": 1,
-        "episode": 7,
+        "episode": 6,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2022/08/Image_MAESTRO_960X600-1.jpg"
       }
     ]

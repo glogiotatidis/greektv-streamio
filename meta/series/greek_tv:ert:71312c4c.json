@@ -21,10 +21,17 @@
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/20261206-kalimera.jpg"
       },
       {
+        "id": "greek_tv:ert:71312c4c:kalemera-eipame-196",
+        "title": "Σάββατο 12 Δεκεμβρίου 2026",
+        "season": 3,
+        "episode": 3,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/ls029107-0026-kalimera-eipame.jpg"
+      },
+      {
         "id": "greek_tv:ert:71312c4c:kalemera-eipame-194",
         "title": "Σάββατο 05 Δεκεμβρίου 2026",
         "season": 3,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/kalimera-2026-27/20261205-kalimera.jpg"
       }
     ]

@@ -175,6 +175,12 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
     },
     {
+      "id": "greek_tv:star_channel:77be04b3",
+      "type": "series",
+      "name": "BING",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/bing-1920x1080.jpg"
+    },
+    {
       "id": "greek_tv:star_channel:3bce9aa6",
       "type": "series",
       "name": "ODDBODS",
@@ -221,12 +227,6 @@
       "type": "series",
       "name": "STAR ΚΑΙΡΟΣ",
       "poster": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
-    },
-    {
-      "id": "greek_tv:star_channel:77be04b3",
-      "type": "series",
-      "name": "BING",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/bing-1920x1080.jpg"
     }
   ]
 }
