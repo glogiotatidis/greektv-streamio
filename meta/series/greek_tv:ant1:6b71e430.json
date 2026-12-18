@@ -7,13 +7,6 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png",
     "videos": [
       {
-        "id": "greek_tv:ant1:6b71e430:howfiuo5y5n6wb43yir87lka",
-        "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 35",
-        "season": 1,
-        "episode": 35,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
-      },
-      {
         "id": "greek_tv:ant1:6b71e430:fik2o6viweyk4pwxj81wrmc0",
         "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 36",
         "season": 1,
@@ -35,24 +28,31 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
+        "id": "greek_tv:ant1:6b71e430:dzk7a1r9iql69zgej7k02f29",
+        "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 39",
+        "season": 1,
+        "episode": 39,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+      },
+      {
         "id": "greek_tv:ant1:6b71e430:mah8u53nh7trozedizm7ysbk",
         "title": "ΝΤΕΡΤΙ- SNEAK PREVIEW 01 - ΕΠΕΙΣΟΔΙΟ 39",
         "season": 1,
-        "episode": 39,
+        "episode": 40,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
         "id": "greek_tv:ant1:6b71e430:toluzbnbslrpwu2fccty50cj",
         "title": "ΝΤΕΡΤΙ- SNEAK PREVIEW 02 - ΕΠΕΙΣΟΔΙΟ 39",
         "season": 1,
-        "episode": 40,
+        "episode": 41,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       },
       {
-        "id": "greek_tv:ant1:6b71e430:qpa8n4nj0zx80c60mn1xi94i",
-        "title": "Ντέρτι - Τετάρτη στις 22:30",
+        "id": "greek_tv:ant1:6b71e430:dv4zowgv4wvr8gtx2n385bwv",
+        "title": "Ντέρτι - Νέα επεισόδια τον Ιανουάριο",
         "season": 1,
-        "episode": 41,
+        "episode": 42,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
       }
     ]

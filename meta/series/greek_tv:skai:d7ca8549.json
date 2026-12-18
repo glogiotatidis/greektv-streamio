@@ -7,13 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/studio_stis_3/2026_2027/studio_stis3_landscape2.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:d7ca8549:2026-12-01-15",
-        "title": "Επεισόδιο 67",
-        "season": 1,
-        "episode": 67,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_67.jpg"
-      },
-      {
         "id": "greek_tv:skai:d7ca8549:2026-12-02-15",
         "title": "Επεισόδιο 68",
         "season": 1,
@@ -88,6 +81,13 @@
         "title": "Επεισόδιο 78",
         "season": 1,
         "episode": 78,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_78.jpg"
+      },
+      {
+        "id": "greek_tv:skai:d7ca8549:2026-12-17-15",
+        "title": "Επεισόδιο 79",
+        "season": 1,
+        "episode": 79,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_stis3_landscape2.jpg"
       }
     ]

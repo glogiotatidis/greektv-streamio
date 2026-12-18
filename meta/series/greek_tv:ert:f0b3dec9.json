@@ -7,46 +7,39 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/live-now/live-now-new/live-now-logo-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:f0b3dec9:live-now-310",
+        "title": "Πέμπτη 17 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261217-livenow.jpg"
+      },
+      {
         "id": "greek_tv:ert:f0b3dec9:live-now-309",
         "title": "Τετάρτη 16 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/live-now-new/live-now-logo-hbbtv-bg.jpg"
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261216-livenow.jpg"
       },
       {
         "id": "greek_tv:ert:f0b3dec9:live-now-308",
         "title": "Τρίτη 15 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261215-livenow.jpg"
       },
       {
         "id": "greek_tv:ert:f0b3dec9:live-now-307",
         "title": "Δευτέρα 14 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261214-livenow.jpg"
       },
       {
         "id": "greek_tv:ert:f0b3dec9:live-now-306",
         "title": "Παρασκευή 11 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261211-livenow.jpg"
-      },
-      {
-        "id": "greek_tv:ert:f0b3dec9:live-now-305",
-        "title": "Πέμπτη 10 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261210-livenow.jpg"
-      },
-      {
-        "id": "greek_tv:ert:f0b3dec9:live-now-304",
-        "title": "Τετάρτη 09 Δεκεμβρίου 2026",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261209-livenow.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261211-livenow.jpg"
       }
     ]
   }

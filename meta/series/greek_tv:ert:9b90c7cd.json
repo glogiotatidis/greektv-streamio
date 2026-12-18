@@ -1083,6 +1083,13 @@
         "season": 5,
         "episode": 13,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/sto-kentro/ps058523-0014-20261209-sto-kentro.jpg"
+      },
+      {
+        "id": "greek_tv:ert:9b90c7cd:sto-kentro-222",
+        "title": "Τετάρτη 16 Δεκεμβρίου 2026",
+        "season": 5,
+        "episode": 14,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/sto-kentro/ps058523-0015-20261216-sto-kentro.jpg"
       }
     ]
   }

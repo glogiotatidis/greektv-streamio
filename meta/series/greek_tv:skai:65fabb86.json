@@ -8,9 +8,9 @@
     "videos": [
       {
         "id": "greek_tv:skai:65fabb86:2026-12-14-13",
-        "title": "Επεισόδιο 113",
+        "title": "14/12/2026",
         "season": 1,
-        "episode": 113,
+        "episode": 14,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
       },
       {
@@ -25,6 +25,13 @@
         "title": "Επεισόδιο 115",
         "season": 1,
         "episode": 115,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:65fabb86:2026-12-17-13",
+        "title": "Επεισόδιο 116",
+        "season": 1,
+        "episode": 116,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
       }
     ]

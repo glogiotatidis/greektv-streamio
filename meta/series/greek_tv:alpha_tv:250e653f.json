@@ -145,6 +145,20 @@
         "season": 1,
         "episode": 20,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-mia-gineka-cover-horizontal-1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:250e653f:807797-s1-epeisodio-21-2",
+        "title": "Σ1 – ΕΠΕΙΣΟΔΙΟ 21",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-mia-gineka-cover-horizontal-1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:250e653f:808935-s1-epeisodio-22-2",
+        "title": "Σ1 – ΕΠΕΙΣΟΔΙΟ 22",
+        "season": 1,
+        "episode": 22,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/07/alphatv-series-mia-gineka-cover-horizontal-1.jpg"
       }
     ]
   }

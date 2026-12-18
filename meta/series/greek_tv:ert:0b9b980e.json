@@ -530,6 +530,41 @@
         "season": 2,
         "episode": 15,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/istorima/ds022732-0015-istorima.jpg"
+      },
+      {
+        "id": "greek_tv:ert:0b9b980e:istorima-118",
+        "title": "Τα Οστά που «Βλέπουν» το Μέλλον",
+        "season": 2,
+        "episode": 16,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/istorima/ds022732-0016-istorima.jpg"
+      },
+      {
+        "id": "greek_tv:ert:0b9b980e:istorima-119",
+        "title": "Ο Μαχαιροποιός των Χανίων",
+        "season": 2,
+        "episode": 17,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/istorima/ds022732-0017-istorima.jpg"
+      },
+      {
+        "id": "greek_tv:ert:0b9b980e:istorima-120",
+        "title": "Τα Όπλα της Κρήτης",
+        "season": 2,
+        "episode": 18,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/istorima/ds022732-0018-istorima.jpg"
+      },
+      {
+        "id": "greek_tv:ert:0b9b980e:istorima-121",
+        "title": "Οι Αναβιωτές του Ρεθύμνου",
+        "season": 2,
+        "episode": 19,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/istorima/ds022732-0019-istorima.jpg"
+      },
+      {
+        "id": "greek_tv:ert:0b9b980e:istorima-122",
+        "title": "Το Χωριό του Κάρβουνου",
+        "season": 2,
+        "episode": 20,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/istorima/ds022732-0020-istorima.jpg"
       }
     ]
   }

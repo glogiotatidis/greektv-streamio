@@ -35,66 +35,73 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
-        "id": "greek_tv:ant1:f60aef3a:x27gcfg2gaiotl14olu8c2j0",
-        "title": "Στα παρασκήνια του special «Εκατομμυριούχου» - For You - 13/12/2026 Με παρουσιαστή τον Νίκο Χατζηνικολάου και παίκτες τον Γρηγόρη Αρναούτογλου και τη Ζέτα Μακρυπούλια.",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:f60aef3a:gillrisajq4ak6eihgkdjc39",
-        "title": "Ο δεύτερος Χριστουγεννιάτικος τηλεμαραθώνιος για τα παιδιά, απόψε το βράδυ στις 21:00 - For You - 13/12/2026 Η Ζέτα Μακρυπούλια στο For You.",
-        "season": 1,
-        "episode": 6,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:f60aef3a:jr8kwosygqorkr1m50tboo3h",
-        "title": "Η έκπληξη που ετοίμασαν η Φαίη και η Lila - For You - 13/12/2026 Η έκπληξη που ετοίμασαν η Φαίη και η Lila και θα μεταδοθεί στον δεύτερο Χριστουγεννιάτικο...",
-        "season": 1,
-        "episode": 7,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:f60aef3a:bhmxi8iwsr65qziv2wzre5zy",
-        "title": "Χριστουγεννιάτικος τηλεμαραθώνιος: \"ΕΛΕΠΑΠ Θεσσαλονίκης\" - For You - 13/12/2026 \"ΕΛΕΠΑΠ Θεσσαλονίκης\": Τα πιο μεγάλα όνερια ξεκινούν με μικρά βήματα.",
-        "season": 1,
-        "episode": 8,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:f60aef3a:rxckeh3fl12zuepvvk8c1a7v",
-        "title": "Χριστουγεννιάτικος τηλεμαραθώνιος: \"Make A Wish Ελλάδος\" - For You - 13/12/2026 \"Make A Wish Ελλάδος\": Πίσω από κάθε ευχή, μια μεγάλη αγκαλιά αγάπης.",
-        "season": 1,
-        "episode": 9,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-      },
-      {
         "id": "greek_tv:ant1:f60aef3a:kg0lutd4jrippffidbt846yq",
         "title": "Ο πρόεδρος της Βουλής των Ελλήνων, Νικήτας Κακλαμάνης στο For You - 13/12/2026",
         "season": 1,
-        "episode": 10,
+        "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
         "id": "greek_tv:ant1:f60aef3a:an1uomgn9btutyd4s0q0el8a",
         "title": "Ο Γιάννης Τσιμιτσέλης στο For You - 13/12/2026 Ο Γιάννης Τσιμιτσέλης σε μια συνέντευξη εφ' όλης της ύλης στο For You.",
         "season": 1,
-        "episode": 11,
+        "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
         "id": "greek_tv:ant1:f60aef3a:fhwp345awgyhlwyuq09qdxj8",
         "title": "Η υπουργός Κοινωνικής Συνοχής και Οικογένειας, Δόμνα Μιχαηλίδου, στο For You – 13/12/2026",
         "season": 1,
-        "episode": 12,
+        "episode": 7,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:gillrisajq4ak6eihgkdjc39",
+        "title": "Ο δεύτερος Χριστουγεννιάτικος τηλεμαραθώνιος για τα παιδιά, απόψε το βράδυ στις 21:00 - For You - 13/12/2026 Η Ζέτα Μακρυπούλια στο For You.",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:jr8kwosygqorkr1m50tboo3h",
+        "title": "Η έκπληξη που ετοίμασαν η Φαίη και η Lila - For You - 13/12/2026 Η έκπληξη που ετοίμασαν η Φαίη και η Lila και θα μεταδοθεί στον δεύτερο Χριστουγεννιάτικο...",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:bhmxi8iwsr65qziv2wzre5zy",
+        "title": "Χριστουγεννιάτικος τηλεμαραθώνιος: \"ΕΛΕΠΑΠ Θεσσαλονίκης\" - For You - 13/12/2026 \"ΕΛΕΠΑΠ Θεσσαλονίκης\": Τα πιο μεγάλα όνερια ξεκινούν με μικρά βήματα.",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:rxckeh3fl12zuepvvk8c1a7v",
+        "title": "Χριστουγεννιάτικος τηλεμαραθώνιος: \"Make A Wish Ελλάδος\" - For You - 13/12/2026 \"Make A Wish Ελλάδος\": Πίσω από κάθε ευχή, μια μεγάλη αγκαλιά αγάπης.",
+        "season": 1,
+        "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       },
       {
         "id": "greek_tv:ant1:f60aef3a:v4bpjijqovfm8vm1x3hqvcq3",
         "title": "Κουραμπιέδες - For You - 13/12/2026 Ο chef Γιώργος Τσούλης ετοιμάζει κουραμπιέδες.",
         "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:qad7iynhrzx45sgvrrb6ghj5",
+        "title": "For You - Σάββατο και Κυριακή στις 09:50",
+        "season": 1,
         "episode": 13,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:mvgnkg2zo8fzrmnwgcbnmfqm",
+        "title": "For You - Σάββατο στις 09:50",
+        "season": 1,
+        "episode": 14,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
       }
     ]
