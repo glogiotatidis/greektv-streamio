@@ -1,10 +1,10 @@
 {
   "metas": [
     {
-      "id": "greek_tv:skai:fe1f7d2c",
+      "id": "greek_tv:skai:53191723",
       "type": "series",
-      "name": "Μπλε Ώρες",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
+      "name": "8 Λέξεις",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/seires/1920x1080_8lexeis-b_1.jpg"
     },
     {
       "id": "greek_tv:skai:09d30e99",
@@ -49,10 +49,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/bahar/logos/bl_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:53191723",
+      "id": "greek_tv:skai:fe1f7d2c",
       "type": "series",
-      "name": "8 Λέξεις",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/seires/1920x1080_8lexeis-b_1.jpg"
+      "name": "Μπλε Ώρες",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
     },
     {
       "id": "greek_tv:skai:44d8b4ff",
@@ -61,10 +61,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/voice/2026_2027/voice_new_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:04d929c3",
+      "id": "greek_tv:skai:d7ca8549",
       "type": "series",
-      "name": "The Voice of Greece | Αφιέρωμα στον Γιώργο Μαζωνάκη",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/voice/2025_2026/logos/voice_landscape.jpg"
+      "name": "Studio στις 3",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/studio_stis_3/2026_2027/studio_stis3_landscape2.jpg"
     },
     {
       "id": "greek_tv:skai:b3714919",
@@ -115,10 +115,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/mellon_ena/2026_2027/mellon_ena_ad_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:d7ca8549",
+      "id": "greek_tv:skai:04d929c3",
       "type": "series",
-      "name": "Studio στις 3",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/studio_stis_3/2026_2027/studio_stis3_landscape2.jpg"
+      "name": "The Voice of Greece | Αφιέρωμα στον Γιώργο Μαζωνάκη",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/voice/2025_2026/logos/voice_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:d00746fb",
@@ -163,16 +163,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/psyxagwgia_2/oragiafagito2.jpg"
     },
     {
-      "id": "greek_tv:skai:d6a89f47",
-      "type": "series",
-      "name": "Σαββόπουλος \"Long Play\"",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/savvopoulos/savvopoulos1_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:2cee31b6",
       "type": "series",
       "name": "Πρωταγωνιστές",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/protagonistes/2026_2027/prwtagwnistes1_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:d1def1ef",
+      "type": "series",
+      "name": "Prime Time",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/prime_time/2026_2027/prime_time_s3_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:161b6c19",
@@ -217,10 +217,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/imia/imia_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:d1def1ef",
+      "id": "greek_tv:skai:d6a89f47",
       "type": "series",
-      "name": "Prime Time",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/prime_time/2026_2027/prime_time_s3_landscape.jpg"
+      "name": "Σαββόπουλος \"Long Play\"",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/savvopoulos/savvopoulos1_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:8b16f2d3",
@@ -325,12 +325,6 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:b368edc1",
-      "type": "series",
-      "name": "Όπου Υπάρχει Ελλάδα",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/opou_yparxei_ellada/2024_2025/logos/ellada_new_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:619b4323",
       "type": "series",
       "name": "Ζω Καλά",
@@ -365,6 +359,12 @@
       "type": "series",
       "name": "Συμβουλές Ενέργειας από το ΔΕΗ My Energy Coach",
       "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/emporiko/dei_land1.jpg"
+    },
+    {
+      "id": "greek_tv:skai:b368edc1",
+      "type": "series",
+      "name": "Όπου Υπάρχει Ελλάδα",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/opou_yparxei_ellada/2024_2025/logos/ellada_new_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:36874385",

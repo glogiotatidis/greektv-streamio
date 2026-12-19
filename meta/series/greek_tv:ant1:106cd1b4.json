@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "id": "greek_tv:ant1:106cd1b4",
+    "type": "series",
+    "name": "ΑΠΟΚΑΛΥΨΕΙΣ",
+    "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
+    "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ant1:106cd1b4:qutqh9aeu0h64uru025z8buz",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 17/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:pv4ru4sg6tcbna9r91ra8jj9",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 16/12/2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:q25ra9eh9032gc8z123ltyve",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 15/12/2026",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:g7abdjiqoo44n3zlm0yky20b",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 14/12/2026",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:me09cnsfwqmudf6h4khbfqyt",
+        "title": "Ρ. Τσουκαλά: «Οι συγγενείς του γιατρού κοιτούσαν με φθονερό βλέμμα» Ρ. Τσουκαλά, δικηγόρος καταγγέλλουσας 2020: «Οι συγγενείς του γιατρού κοιτούσαν με φθονερό βλέμμα τη...",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:zp3ixslf1ylnity57ymvoq02",
+        "title": "Ο Ιωάννης Λύρας, μέλος του Πειθαρχικού Συμβουλίου ΙΣΑ, μιλάει στις Αποκαλύψεις Ο ΙΣΑ περίμενε την τελεσιδικία για 6 χρόνια αλλά κινήθηκε υπό τον φόβο της παραγραφής του 2028",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:bz2qo5rhpiwd3c9ii9bgz1fe",
+        "title": "Στις Αποκαλύψεις μιλάει η δικηγόρος της κοπέλας που κατήγγειλε τον «σάτυρο» γιατρό για παρενόχληση την ώρα της εξέτασης το 2020 Η Ρούσσα Τσουκαλά, δικηγόρος καταγγέλουσας 2020, στις Αποκαλύψεις",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:jjtzdgre8csxd5kiop9k9vr7",
+        "title": "Αποκλειστικό: Στις Αποκαλύψεις γυναίκα που επισκέφθηκε τον «σάτυρο» γιατρό και αναγκάστηκε να φύγει όταν την «πλησίασε»",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:zjwvds4rp31zciahp171wwvt",
+        "title": "Ο δικηγόρος της αδερφής του ιδιοκτήτη κάμπινγκ, Α. Κατσάς, στις Αποκαλύψεις Α. Κατσάς: «Η αδελφή του ιδιοκτήτη δεν έχει καμία σχέση με αυτήν την υπόθεση».",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:vyt64a9xo5qea33ru9e8pf0s",
+        "title": "Στις Αποκαλύψεις η γυναίκα που επισκέφθηκε τον «σάτυρο» γιατρό και αναγκάστηκε να φύγει όταν την «πλησίασε»",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:ao80hmiav63vo388gytloj2r",
+        "title": "Στις Αποκαλύψεις ο Χ.Τ. που φέρεται ως φυσικός αυτουργός του διπλού φονικού στο κάμπινγκ της Φοινικούντας Αποκλειστικό: «Ο ανιψιός μου είπε ότι είχε κακοποιηθεί».",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:d885xic1blfmfch53iadtqzk",
+        "title": "Αποκαλύψεις - Καθημερινά στις 14:00",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      }
+    ]
+  }
+}

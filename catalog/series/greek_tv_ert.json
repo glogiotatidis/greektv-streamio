@@ -31,10 +31,10 @@
       "poster": "https://files2.app.ertflix.gr/2026/shows/perimetros-26-27/perimetros-ertflix-img-2026-2027.jpg"
     },
     {
-      "id": "greek_tv:ert:e536dbd8",
+      "id": "greek_tv:ert:b6a3ed60",
       "type": "series",
-      "name": "Μέρα με Χρώμα",
-      "poster": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/2026-2027-gfx/meramexrwma-ertflix-img.jpg"
+      "name": "Ποδόσφαιρο Σάλας | Α' Εθνική 2026-27",
+      "poster": "https://files2.app.ertflix.gr/files/sports/soccer-sallas-2026-27/futsalsuperleague26-27-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:d8c3b682",
@@ -85,16 +85,16 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/force/2026-2027/force-2026-27-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:b6a3ed60",
-      "type": "series",
-      "name": "Ποδόσφαιρο Σάλας | Α' Εθνική 2026-27",
-      "poster": "https://files2.app.ertflix.gr/files/sports/soccer-sallas-2026-27/futsalsuperleague26-27-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:a37db29d",
       "type": "series",
       "name": "Ευθέως",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/eutheos/eythews-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:e536dbd8",
+      "type": "series",
+      "name": "Μέρα με Χρώμα",
+      "poster": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/2026-2027-gfx/meramexrwma-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:42e26a37",
@@ -103,16 +103,16 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/basket-elite-league/elite-league-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:71312c4c",
-      "type": "series",
-      "name": "Καλημέρα Είπαμε;",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:bb87404d",
       "type": "series",
       "name": "Χάντμπολ Κύπελλο Ελλάδας 2026-27",
       "poster": "https://files2.app.ertflix.gr/files/sports/handball-kypello-elladas-2026-27/cup-men-handball-26-27-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:2af966c8",
+      "type": "series",
+      "name": "TV Land",
+      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/tv-land/cc/tv-land-new-cc-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:c745e384",
@@ -157,10 +157,10 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/10-me-tono-2026-27/10metono-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:2af966c8",
+      "id": "greek_tv:ert:71312c4c",
       "type": "series",
-      "name": "TV Land",
-      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/tv-land/cc/tv-land-new-cc-ertflix-img.jpg"
+      "name": "Καλημέρα Είπαμε;",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:3dd8b92c",
@@ -277,16 +277,16 @@
       "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/cc/thalassesmaschorisan-cc-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:f2b3036d",
-      "type": "series",
-      "name": "Αθήνα - Θεσσαλονίκη",
-      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/athina-thessaloniki/athina-thessaloniki-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:84f08fa8",
       "type": "series",
       "name": "(AD, CC) Θάλασσες μας Χώρισαν",
       "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/ad-cc/thalassesmaschorisan-ad-cc-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:4b176f45",
+      "type": "series",
+      "name": "Δεύτερη Πατρίδα",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/defteri-patrida/deyteripatrida-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:fb2dca86",
@@ -331,10 +331,10 @@
       "poster": "https://files2.app.ertflix.gr/2026/shows/mousika-toposima/mousikatoposima-horizontalposter.jpg"
     },
     {
-      "id": "greek_tv:ert:4b176f45",
+      "id": "greek_tv:ert:f2b3036d",
       "type": "series",
-      "name": "Δεύτερη Πατρίδα",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/defteri-patrida/deyteripatrida-ertflix-img.jpg"
+      "name": "Αθήνα - Θεσσαλονίκη",
+      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/athina-thessaloniki/athina-thessaloniki-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:77e856dc",
@@ -619,10 +619,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-epoxes-syggrafeis-640x360.jpg"
     },
     {
-      "id": "greek_tv:ert:84bd65a2",
+      "id": "greek_tv:ert:15a49147",
       "type": "series",
-      "name": "Μεσόγειος",
-      "poster": "https://files2.app.ertflix.gr/files/mousiki/mesogeios/mediterranea-ertflix-img.jpg"
+      "name": "Βίλατζ Γιουνάιτεντ",
+      "poster": "https://files2.app.ertflix.gr/2025/imgs/village-united-ertflix-img-new.jpg"
     },
     {
       "id": "greek_tv:ert:cf184797",
@@ -673,16 +673,16 @@
       "poster": "https://files2.app.ertflix.gr/files/mousiki/tamystikatismousikis/ta-mystika-ths-mousikhs-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:84bd65a2",
+      "type": "series",
+      "name": "Μεσόγειος",
+      "poster": "https://files2.app.ertflix.gr/files/mousiki/mesogeios/mediterranea-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:002c1bc7",
       "type": "series",
       "name": "Στους Δρόμους των Ελλήνων",
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/stous-dromous-twn-ellhnwn/stous-dromous-twn-ellhnwn-tsoklh-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:15a49147",
-      "type": "series",
-      "name": "Βίλατζ Γιουνάιτεντ",
-      "poster": "https://files2.app.ertflix.gr/2025/imgs/village-united-ertflix-img-new.jpg"
     },
     {
       "id": "greek_tv:ert:be4be020",
@@ -691,10 +691,10 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/365stigmes/2026-2027-new/365-stigmes-2026-2027-new-ertflix-img-new.jpg"
     },
     {
-      "id": "greek_tv:ert:a3e0c5be",
+      "id": "greek_tv:ert:17a41927",
       "type": "series",
-      "name": "Πρόσωπα",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/prosopa/prosopa-vasilopoulos-ertflix-img.jpg"
+      "name": "Φάσμα",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/fasma/2026-2027/fasma-kv-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:ec7196be",
@@ -745,16 +745,16 @@
       "poster": "https://files2.app.ertflix.gr/2023/ert3/ellinika-doc/45mastoroi-60mathitades/new-graphics-24/45-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:a3e0c5be",
+      "type": "series",
+      "name": "Πρόσωπα",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/prosopa/prosopa-vasilopoulos-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:31b3c5d1",
       "type": "series",
       "name": "Η Λέσχη του Βιβλίου",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/e-leskhe-tou-bibliou/lesxivivliou-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:17a41927",
-      "type": "series",
-      "name": "Φάσμα",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/fasma/2026-2027/fasma-kv-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:fe994819",
@@ -991,16 +991,16 @@
       "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-sta-akra-flessa-640x360.jpg"
     },
     {
-      "id": "greek_tv:ert:3ba9c1a2",
-      "type": "series",
-      "name": "Σύγχρονη Παραδοσιακή Μουσική",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-sixroni-paradosiaki-mousiki-640x360.jpg"
-    },
-    {
       "id": "greek_tv:ert:7a9af0f5",
       "type": "series",
       "name": "Μονόγραμμα",
       "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-poster-monogramma-500x750.jpg"
+    },
+    {
+      "id": "greek_tv:ert:bd4f50cf",
+      "type": "series",
+      "name": "Αυτός και ο Άλλος",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-aytos-kai-o-allos-640x360.jpg"
     },
     {
       "id": "greek_tv:ert:8bf0f3a4",
@@ -1045,10 +1045,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-poster-apo-petra-kai-xrono-500x750.jpg"
     },
     {
-      "id": "greek_tv:ert:bd4f50cf",
+      "id": "greek_tv:ert:3ba9c1a2",
       "type": "series",
-      "name": "Αυτός και ο Άλλος",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-aytos-kai-o-allos-640x360.jpg"
+      "name": "Σύγχρονη Παραδοσιακή Μουσική",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-sixroni-paradosiaki-mousiki-640x360.jpg"
     }
   ]
 }

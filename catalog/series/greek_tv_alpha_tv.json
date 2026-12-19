@@ -55,10 +55,10 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2024/07/alphatv-series-agios-erotas-cover-horizontal-1.jpg"
     },
     {
-      "id": "greek_tv:alpha_tv:0b21b2b8",
+      "id": "greek_tv:alpha_tv:432608b9",
       "type": "series",
-      "name": "Σασμός",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2021/07/alphatv-series-sasmos-cover-horizontal.jpg"
+      "name": "Να Μ’ αγαπάς",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/07/alphatv-series-na-magapas-cover-horizontal1.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:91f84ee5",
@@ -97,16 +97,16 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-i-lejh-pou-den-les-cover-horizontal.jpg"
     },
     {
+      "id": "greek_tv:alpha_tv:0b21b2b8",
+      "type": "series",
+      "name": "Σασμός",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2021/07/alphatv-series-sasmos-cover-horizontal.jpg"
+    },
+    {
       "id": "greek_tv:alpha_tv:550ba75e",
       "type": "series",
       "name": "Το Τατουάζ",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/to_tatouaz1-scaled.jpg"
-    },
-    {
-      "id": "greek_tv:alpha_tv:432608b9",
-      "type": "series",
-      "name": "Να Μ’ αγαπάς",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2025/07/alphatv-series-na-magapas-cover-horizontal1.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:fb3a659f",
