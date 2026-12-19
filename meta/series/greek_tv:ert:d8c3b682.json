@@ -7,39 +7,39 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/news-room-new-photo/newsroom-siadimas-hbbtv-bg-new.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:d8c3b682:news-room-1194",
+        "title": "Παρασκευή 18 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261218-newsroom.jpg"
+      },
+      {
         "id": "greek_tv:ert:d8c3b682:news-room-1193",
         "title": "Πέμπτη 17 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261217-newsroom.jpg"
       },
       {
         "id": "greek_tv:ert:d8c3b682:news-room-1192",
         "title": "Τετάρτη 16 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261216-newsroom.jpg"
       },
       {
         "id": "greek_tv:ert:d8c3b682:news-room-1191",
         "title": "Τρίτη 15 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261215-newsroom.jpg"
       },
       {
         "id": "greek_tv:ert:d8c3b682:news-room-1190",
         "title": "Δευτέρα 14 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261214-newsroom.jpg"
-      },
-      {
-        "id": "greek_tv:ert:d8c3b682:news-room-1189",
-        "title": "Παρασκευή 11 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261211-newsroom.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261214-newsroom.jpg"
       }
     ]
   }

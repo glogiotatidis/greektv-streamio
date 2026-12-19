@@ -151,16 +151,16 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ninja_express-1920x1080b.jpg"
     },
     {
-      "id": "greek_tv:star_channel:923c28e6",
-      "type": "series",
-      "name": "ΜΕΣΗΜΕΡΙΑΝΟ ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ",
-      "poster": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
-    },
-    {
       "id": "greek_tv:star_channel:5bcfe350",
       "type": "series",
       "name": "MINIBODS",
       "poster": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+    },
+    {
+      "id": "greek_tv:star_channel:2beb8cd4",
+      "type": "series",
+      "name": "RAINBOW BUBBLEGEM",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
     },
     {
       "id": "greek_tv:star_channel:7b2fe6a7",
@@ -205,10 +205,10 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/%CE%B5%CE%BD%CE%B7%CE%BC%CE%B5%CF%81%CF%89%CF%83%CE%B7_2025-26/parousiastes/1920x1080_zaxarea.jpg"
     },
     {
-      "id": "greek_tv:star_channel:2beb8cd4",
+      "id": "greek_tv:star_channel:923c28e6",
       "type": "series",
-      "name": "RAINBOW BUBBLEGEM",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
+      "name": "ΜΕΣΗΜΕΡΙΑΝΟ ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ",
+      "poster": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
     },
     {
       "id": "greek_tv:star_channel:80e7ac5d",

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:ert:56b14120",
+    "type": "series",
+    "name": "Μπάσκετ με Αμαξίδιο",
+    "poster": "https://files2.app.ertflix.gr/files/sports/basket-me-amaxidio/oseka-ertflix-img.jpg",
+    "background": "https://files2.app.ertflix.gr/files/sports/basket-me-amaxidio/oseka-hbbtv-bg.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ert:56b14120:mpasket-me-amaxidio-1",
+        "title": "Παναθηναϊκός - Δωδεκάνησος | 1η Αγωνιστική | 19.12.26",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/basket-me-amaxidio/20261219-basket-amax-pao-dwdekanisos.jpg"
+      }
+    ]
+  }
+}

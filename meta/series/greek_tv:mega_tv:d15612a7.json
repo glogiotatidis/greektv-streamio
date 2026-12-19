@@ -7,13 +7,6 @@
     "background": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg",
     "videos": [
       {
-        "id": "greek_tv:mega_tv:d15612a7:epeisodio-46-15",
-        "title": "Επεισόδιο 46 -",
-        "season": 1,
-        "episode": 46,
-        "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
-      },
-      {
         "id": "greek_tv:mega_tv:d15612a7:epeisodio-47-15",
         "title": "Επεισόδιο 47 -",
         "season": 1,
@@ -158,6 +151,13 @@
         "title": "Επεισόδιο 67 -",
         "season": 1,
         "episode": 67,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:d15612a7:epeisodio-68-11",
+        "title": "Επεισόδιο 68 -",
+        "season": 1,
+        "episode": 68,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2024/09/Image_theChase_960X600.jpg"
       }
     ]

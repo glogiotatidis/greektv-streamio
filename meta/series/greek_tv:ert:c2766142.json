@@ -68,6 +68,13 @@
         "season": 1,
         "episode": 9,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0003-mageirikidz-ep09-manwlakou.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c2766142:mageirikidz-10",
+        "title": "Παναγιώτης Πετράκης",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/ps058563-0020-mageirikidz-ep09-petrakis.jpg"
       }
     ]
   }

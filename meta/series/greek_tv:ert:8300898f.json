@@ -530,6 +530,13 @@
         "season": 2,
         "episode": 13,
         "thumbnail": "https://files2.app.ertflix.gr/2026/shows/mindzet/20261212-mindz.jpg"
+      },
+      {
+        "id": "greek_tv:ert:8300898f:mindzet-78",
+        "title": "Χοροί Ευφραίνουν Καρδίαν | 19.12.26",
+        "season": 2,
+        "episode": 14,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261219-mindzet.jpg"
       }
     ]
   }

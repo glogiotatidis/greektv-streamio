@@ -70,24 +70,45 @@
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
+        "id": "greek_tv:star_channel:d344ae8e:circus",
+        "title": "19/12/2026",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:d344ae8e:ellys-new-doll",
+        "title": "19/12/2026",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:d344ae8e:cinema",
+        "title": "19/12/2026",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+      },
+      {
         "id": "greek_tv:star_channel:d344ae8e:up-down",
         "title": "Up Down",
         "season": 1,
-        "episode": 10,
+        "episode": 13,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:pocoyos-puppet-theatre",
         "title": "Pocoyos Puppet Theatre",
         "season": 1,
-        "episode": 11,
+        "episode": 14,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:ellys-playhouse",
         "title": "Ellys Playhouse",
         "season": 1,
-        "episode": 12,
+        "episode": 15,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       }
     ]

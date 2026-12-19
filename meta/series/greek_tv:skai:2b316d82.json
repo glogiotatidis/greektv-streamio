@@ -8,9 +8,16 @@
     "videos": [
       {
         "id": "greek_tv:skai:2b316d82:2026-12-17-09",
-        "title": "Επεισόδιο 108",
+        "title": "17/12/2026",
         "season": 1,
-        "episode": 108,
+        "episode": 17,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/kairos_new_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:2b316d82:2026-12-19-09",
+        "title": "Επεισόδιο 110",
+        "season": 1,
+        "episode": 110,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/kairos_new_landscape.jpg"
       }
     ]

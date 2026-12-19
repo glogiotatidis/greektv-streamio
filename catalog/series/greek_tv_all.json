@@ -175,10 +175,10 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2026/02/ΠΕΙΡΑΙΑΣ-ΤΟ-ΛΙΜΑΝΙ-ΤΗΣ-ΨΥΧΗΣ-ΜΑΣ-1_Image_960X600.jpg"
     },
     {
-      "id": "greek_tv:skai:53191723",
+      "id": "greek_tv:skai:fe1f7d2c",
       "type": "series",
-      "name": "8 Λέξεις",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/seires/1920x1080_8lexeis-b_1.jpg"
+      "name": "Μπλε Ώρες",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
     },
     {
       "id": "greek_tv:skai:09d30e99",
@@ -223,10 +223,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/bahar/logos/bl_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:fe1f7d2c",
+      "id": "greek_tv:skai:53191723",
       "type": "series",
-      "name": "Μπλε Ώρες",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
+      "name": "8 Λέξεις",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/seires/1920x1080_8lexeis-b_1.jpg"
     },
     {
       "id": "greek_tv:skai:44d8b4ff",
@@ -379,12 +379,6 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
     },
     {
-      "id": "greek_tv:skai:f26d1a38",
-      "type": "series",
-      "name": "Takis.",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:fa309bea",
       "type": "series",
       "name": "Ίμια: 30 Χρόνια Μετά",
@@ -433,6 +427,12 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/1821_2.jpg"
     },
     {
+      "id": "greek_tv:skai:f26d1a38",
+      "type": "series",
+      "name": "Takis.",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
+    },
+    {
       "id": "greek_tv:skai:a71869e0",
       "type": "series",
       "name": "Το Μέλλον του Στέμματος",
@@ -448,7 +448,7 @@
       "id": "greek_tv:skai:279bb5b0",
       "type": "series",
       "name": "Ειδήσεις Ι Βραδινό Δελτίο",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
+      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/vidou_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:65fabb86",
@@ -497,6 +497,12 @@
       "type": "series",
       "name": "Live You",
       "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:5ddd967f",
+      "type": "series",
+      "name": "Καλημέρα",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/kalimera_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:619b4323",
@@ -751,16 +757,16 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ninja_express-1920x1080b.jpg"
     },
     {
-      "id": "greek_tv:star_channel:923c28e6",
-      "type": "series",
-      "name": "ΜΕΣΗΜΕΡΙΑΝΟ ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ",
-      "poster": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
-    },
-    {
       "id": "greek_tv:star_channel:5bcfe350",
       "type": "series",
       "name": "MINIBODS",
       "poster": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+    },
+    {
+      "id": "greek_tv:star_channel:2beb8cd4",
+      "type": "series",
+      "name": "RAINBOW BUBBLEGEM",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
     },
     {
       "id": "greek_tv:star_channel:7b2fe6a7",
@@ -805,10 +811,10 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/%CE%B5%CE%BD%CE%B7%CE%BC%CE%B5%CF%81%CF%89%CF%83%CE%B7_2025-26/parousiastes/1920x1080_zaxarea.jpg"
     },
     {
-      "id": "greek_tv:star_channel:2beb8cd4",
+      "id": "greek_tv:star_channel:923c28e6",
       "type": "series",
-      "name": "RAINBOW BUBBLEGEM",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
+      "name": "ΜΕΣΗΜΕΡΙΑΝΟ ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ",
+      "poster": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
     },
     {
       "id": "greek_tv:star_channel:80e7ac5d",
@@ -1123,16 +1129,16 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2021/10/alphatv-shows-protagonistes-cover-horizontal-1.jpg"
     },
     {
-      "id": "greek_tv:ert:94aa7a3b",
-      "type": "series",
-      "name": "Στον Καθρέφτη της Ιστορίας",
-      "poster": "https://files2.app.ertflix.gr/2026/shows/ston-kathrefti-tis-istorias/3rd-new/ston-kathrefti-tis-storias-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:8de9addd",
       "type": "series",
       "name": "Κουτσουπιές",
       "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/koutsoupies/cc/koutsoupies-cc-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:1966f29c",
+      "type": "series",
+      "name": "Volley League Ανδρών 2026-27",
+      "poster": "https://files2.app.ertflix.gr/files/sports/volley-league-adron-2026-27/novibet-volley-league-andron-2026-27-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:fe84da86",
@@ -1153,10 +1159,10 @@
       "poster": "https://files2.app.ertflix.gr/2026/shows/perimetros-26-27/perimetros-ertflix-img-2026-2027.jpg"
     },
     {
-      "id": "greek_tv:ert:b6a3ed60",
+      "id": "greek_tv:ert:e536dbd8",
       "type": "series",
-      "name": "Ποδόσφαιρο Σάλας | Α' Εθνική 2026-27",
-      "poster": "https://files2.app.ertflix.gr/files/sports/soccer-sallas-2026-27/futsalsuperleague26-27-ertflix-img.jpg"
+      "name": "Μέρα με Χρώμα",
+      "poster": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/2026-2027-gfx/meramexrwma-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:d8c3b682",
@@ -1183,16 +1189,28 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/off-the-record-ertflix-poster.jpg"
     },
     {
-      "id": "greek_tv:ert:9b90c7cd",
+      "id": "greek_tv:ert:ae484152",
       "type": "series",
-      "name": "Στο Κέντρο",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-kentro/sto-kentro-ertflix-img.jpg"
+      "name": "Στο Δια Ταύτα",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-dia-tauta/sto-dia-tauta-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:3b128a1a",
       "type": "series",
       "name": "Μετά τις Ειδήσεις",
       "poster": "https://files2.app.ertflix.gr/2026/news24/meta-tis-eideseis/meta-tis-eidhseis-horizontalposter.jpg"
+    },
+    {
+      "id": "greek_tv:ert:94aa7a3b",
+      "type": "series",
+      "name": "Στον Καθρέφτη της Ιστορίας",
+      "poster": "https://files2.app.ertflix.gr/2026/shows/ston-kathrefti-tis-istorias/3rd-new/ston-kathrefti-tis-storias-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:9b90c7cd",
+      "type": "series",
+      "name": "Στο Κέντρο",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-kentro/sto-kentro-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:57e87091",
@@ -1207,16 +1225,16 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/force/2026-2027/force-2026-27-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:b6a3ed60",
+      "type": "series",
+      "name": "Ποδόσφαιρο Σάλας | Α' Εθνική 2026-27",
+      "poster": "https://files2.app.ertflix.gr/files/sports/soccer-sallas-2026-27/futsalsuperleague26-27-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:a37db29d",
       "type": "series",
       "name": "Ευθέως",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/eutheos/eythews-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:e536dbd8",
-      "type": "series",
-      "name": "Μέρα με Χρώμα",
-      "poster": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/2026-2027-gfx/meramexrwma-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:42e26a37",
@@ -1349,18 +1367,6 @@
       "type": "series",
       "name": "Ένας κι Ένας",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/enas-ki-enas/2026-2027/2026-2027-enas-ki-enas-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:1966f29c",
-      "type": "series",
-      "name": "Volley League Ανδρών 2026-27",
-      "poster": "https://files2.app.ertflix.gr/files/sports/volley-league-adron-2026-27/novibet-volley-league-andron-2026-27-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:ae484152",
-      "type": "series",
-      "name": "Στο Δια Ταύτα",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-dia-tauta/sto-dia-tauta-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:99ff75da",
@@ -2173,136 +2179,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-sixroni-paradosiaki-mousiki-640x360.jpg"
     },
     {
-      "id": "greek_tv:ant1:4c6ac268",
+      "id": "greek_tv:ert:56b14120",
       "type": "series",
-      "name": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:6b71e430",
-      "type": "series",
-      "name": "ΝΤΕΡΤΙ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
-    },
-    {
-      "id": "greek_tv:ant1:a6015cac",
-      "type": "series",
-      "name": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_Full_Cast_V2_8ddf3e6d3b.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:3fd4340e",
-      "type": "series",
-      "name": "ANT1 NEWS",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_ANT_1_NEWS_03_a05a83d976.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:fa9db4c2",
-      "type": "series",
-      "name": "ΤΟ ΠΡΩΙΝΟ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:84d3e000",
-      "type": "series",
-      "name": "ΠΟΙΟΣ ΘΕΛΕΙ ΝΑ ΓΙΝΕΙ ΕΚΑΤΟΜΜΥΡΙΟΥΧΟΣ;",
-      "poster": "https://www.antenna.gr/imgHandler/1920/cea0f55e-d6b4-4fe9-b23d-e7ff567fc69f.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:f60aef3a",
-      "type": "series",
-      "name": "FOR YOU",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:880223c8",
-      "type": "series",
-      "name": "ΣΠΙΛΙΑΔΕΣ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Spiliades_1920x780_5f0b81ffdd.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:570c2277",
-      "type": "series",
-      "name": "ΣΟΥΠΕΡ ΗΡΩΕΣ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_SUPER_HEROES_efabdfebd8.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:96adda6b",
-      "type": "series",
-      "name": "THE 2NIGHT SHOW",
-      "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_The_2_Night_Show_65c7d1d29c.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:106cd1b4",
-      "type": "series",
-      "name": "ΑΠΟΚΑΛΥΨΕΙΣ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:a9b22b95",
-      "type": "series",
-      "name": "THE ROADSHOW",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_The_Roadshow_3_1920x780_a3024e7003.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:059b1645",
-      "type": "series",
-      "name": "ΕΝΩΠΙΟΣ ΕΝΩΠΙΩ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/7027ab07-570d-4ee0-9071-500da4a822f8.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:4638e85a",
-      "type": "series",
-      "name": "ΝΥΧΤΑ ΑΠΟΚΑΛΥΨΕΩΝ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Antenna_gr_1920x780_Nixta_Apokalipseon_a83726da94.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:c38ff60c",
-      "type": "series",
-      "name": "ΠΡΟΣΩΠΟ ΜΕ ΠΡΟΣΩΠΟ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/3e3c7eed-2432-43b3-ad58-24ced417b757.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:ae69d93a",
-      "type": "series",
-      "name": "ΥΓΕΙΑ ΠΑΝΩ ΑΠ’ ΟΛΑ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Ygeia_Panp_Ap_Ola_1920x780_8d6243d4aa.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:f81c6aae",
-      "type": "series",
-      "name": "MOMENTS",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Antenna_gr_Moments_1920x780_51da673a54.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:797e177b",
-      "type": "series",
-      "name": "YOUR FACE SOUNDS FAMILIAR",
-      "poster": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_YFSF_PRESENTER_3c838a07cb.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:02d9b2dd",
-      "type": "series",
-      "name": "ROUK ZOUK",
-      "poster": "https://www.antenna.gr/imgHandler/1920/64facc74-1633-4fdc-a547-e80ca477527d.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:da74c78c",
-      "type": "series",
-      "name": "SUPER BALL SHOW",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Site_GFX_HEADER_c02b9d3ae4.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:82eb81c2",
-      "type": "series",
-      "name": "ANT1 SPORTS",
-      "poster": "https://www.antenna.gr/imgHandler/1920/ANT_1_Sports_Telekom_F_1920_00ec843a34.jpg"
-    },
-    {
-      "id": "greek_tv:ant1:78c38c13",
-      "type": "series",
-      "name": "BRAVE NEW GREECE",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_BRAVE_NEW_GREECE_fc0f52f075.jpg"
+      "name": "Μπάσκετ με Αμαξίδιο",
+      "poster": "https://files2.app.ertflix.gr/files/sports/basket-me-amaxidio/oseka-ertflix-img.jpg"
     }
   ]
 }

@@ -348,6 +348,13 @@
         "season": 2,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/2026/news24/me-apofasistikotita/photo00055.jpg"
+      },
+      {
+        "id": "greek_tv:ert:82a92b18:me-apophasistikoteta-50",
+        "title": "Αγγελίνα Μόσχου και Εύα Μαυρουδή",
+        "season": 2,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/me-apofasistikothta-s02-ep13-aggelina-mosxoy-eya-mayroydh-4mbpsmp4-2026-12-17-15h37m48s153.jpg"
       }
     ]
   }

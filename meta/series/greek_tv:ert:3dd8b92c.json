@@ -7,17 +7,24 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/savvatokyriako-apo-tis-pente-5/new-2026-27/savvatokuriako-26-27-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:3dd8b92c:sabbatokuriako-apo-tis-447",
+        "title": "Σάββατο 12 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/savvatokyriako-apo-tis-pente-5/20261219-sk-apo-tris-5.jpg"
+      },
+      {
         "id": "greek_tv:ert:3dd8b92c:sabbatokuriako-apo-tis-446",
         "title": "Κυριακή 13 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/savvatokyriako-apo-tis-pente-5/20261213-savvatokyriako-apo-tis-5.jpg"
       },
       {
         "id": "greek_tv:ert:3dd8b92c:sabbatokuriako-apo-tis-445",
         "title": "Σάββατο 12 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/savvatokyriako-apo-tis-pente-5/20261212-savvatokyriako-apo-tis-5.jpg"
       }
     ]

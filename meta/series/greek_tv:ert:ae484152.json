@@ -7,10 +7,17 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/sto-dia-tauta/sto-dia-tauta-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:ae484152:sto-dia-tauta-56",
+        "title": "Πέμπτη 17 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/sto-dia-tauta/ps058454-0014-20261210-sto-dia-tauta.jpg"
+      },
+      {
         "id": "greek_tv:ert:ae484152:sto-dia-tauta-55",
         "title": "Πέμπτη 10 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/sto-dia-tauta/ps058454-0013-20261210-sto-dia-tauta.jpg"
       }
     ]

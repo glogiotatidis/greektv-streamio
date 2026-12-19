@@ -89,6 +89,13 @@
         "season": 1,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262746-panionios-ellas-syrou.jpg"
+      },
+      {
+        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-48",
+        "title": "Ολυμπιακός Β' - ΠΑΟΚ Β' | 16η Αγωνιστική | 19.12.26",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261219-sl2-osfpb-paokb.jpg"
       }
     ]
   }
