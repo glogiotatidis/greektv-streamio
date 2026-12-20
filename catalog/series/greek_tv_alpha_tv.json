@@ -103,6 +103,12 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2021/07/alphatv-series-sasmos-cover-horizontal.jpg"
     },
     {
+      "id": "greek_tv:alpha_tv:f5fba049",
+      "type": "series",
+      "name": "10η Εντολή",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-dekati-entoli-cover-horizontal.jpg"
+    },
+    {
       "id": "greek_tv:alpha_tv:550ba75e",
       "type": "series",
       "name": "Το Τατουάζ",
@@ -149,12 +155,6 @@
       "type": "series",
       "name": "Αμφιβολίες",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2022/07/alphatv-series-amfivolies-cover-horizontal.jpg"
-    },
-    {
-      "id": "greek_tv:alpha_tv:f5fba049",
-      "type": "series",
-      "name": "10η Εντολή",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-dekati-entoli-cover-horizontal.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:935e36dc",

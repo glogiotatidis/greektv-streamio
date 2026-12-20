@@ -7,6 +7,18 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
     },
     {
+      "id": "greek_tv:mega_tv:5e6158e2",
+      "type": "series",
+      "name": "ΣΤΟ ΠΑΡΑ ΠΕΝΤΕ – 20 ΧΡΟΝΙΑ ΜΕΤΑ",
+      "poster": "https://www.megatv.com/wp-content/uploads/2025/09/Image_para5_960X600_3.jpg"
+    },
+    {
+      "id": "greek_tv:mega_tv:b1d9fcd8",
+      "type": "series",
+      "name": "Πάμε μια Βόλτα;",
+      "poster": "https://www.megatv.com/wp-content/uploads/2026/02/Image_pame_mia_volta_960X600.jpg"
+    },
+    {
       "id": "greek_tv:mega_tv:de39529b",
       "type": "series",
       "name": "Χαμογέλα και Πάλι!",
@@ -35,18 +47,6 @@
       "type": "series",
       "name": "Markos by Night",
       "poster": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg"
-    },
-    {
-      "id": "greek_tv:mega_tv:5e6158e2",
-      "type": "series",
-      "name": "ΣΤΟ ΠΑΡΑ ΠΕΝΤΕ – 20 ΧΡΟΝΙΑ ΜΕΤΑ",
-      "poster": "https://www.megatv.com/wp-content/uploads/2025/09/Image_para5_960X600_3.jpg"
-    },
-    {
-      "id": "greek_tv:mega_tv:b1d9fcd8",
-      "type": "series",
-      "name": "Πάμε μια Βόλτα;",
-      "poster": "https://www.megatv.com/wp-content/uploads/2026/02/Image_pame_mia_volta_960X600.jpg"
     },
     {
       "id": "greek_tv:mega_tv:f8ebfab5",
@@ -175,12 +175,6 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2026/02/ΠΕΙΡΑΙΑΣ-ΤΟ-ΛΙΜΑΝΙ-ΤΗΣ-ΨΥΧΗΣ-ΜΑΣ-1_Image_960X600.jpg"
     },
     {
-      "id": "greek_tv:skai:fe1f7d2c",
-      "type": "series",
-      "name": "Μπλε Ώρες",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
-    },
-    {
       "id": "greek_tv:skai:09d30e99",
       "type": "series",
       "name": "Αντώνιος & Κλεοπάτρα",
@@ -227,6 +221,12 @@
       "type": "series",
       "name": "8 Λέξεις",
       "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/seires/1920x1080_8lexeis-b_1.jpg"
+    },
+    {
+      "id": "greek_tv:skai:fe1f7d2c",
+      "type": "series",
+      "name": "Μπλε Ώρες",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
     },
     {
       "id": "greek_tv:skai:44d8b4ff",
@@ -379,6 +379,12 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
     },
     {
+      "id": "greek_tv:skai:f26d1a38",
+      "type": "series",
+      "name": "Takis.",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
+    },
+    {
       "id": "greek_tv:skai:fa309bea",
       "type": "series",
       "name": "Ίμια: 30 Χρόνια Μετά",
@@ -421,16 +427,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/prosfyges_land.jpg"
     },
     {
+      "id": "greek_tv:skai:2b316d82",
+      "type": "series",
+      "name": "ΣΚΑΪ Καιρός",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/logos/2025_2026/kairos_new_landscape.jpg"
+    },
+    {
       "id": "greek_tv:skai:98d56255",
       "type": "series",
       "name": "1821: Οι Ήρωες",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/1821_2.jpg"
-    },
-    {
-      "id": "greek_tv:skai:f26d1a38",
-      "type": "series",
-      "name": "Takis.",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:a71869e0",
@@ -461,12 +467,6 @@
       "type": "series",
       "name": "Δελτίο στη Νοηματική",
       "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:2b316d82",
-      "type": "series",
-      "name": "ΣΚΑΪ Καιρός",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/logos/2025_2026/kairos_new_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:f2a3f820",
@@ -937,6 +937,12 @@
       "poster": "https://www.alphatv.gr/wp-content/uploads/2021/07/alphatv-series-sasmos-cover-horizontal.jpg"
     },
     {
+      "id": "greek_tv:alpha_tv:f5fba049",
+      "type": "series",
+      "name": "10η Εντολή",
+      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-dekati-entoli-cover-horizontal.jpg"
+    },
+    {
       "id": "greek_tv:alpha_tv:550ba75e",
       "type": "series",
       "name": "Το Τατουάζ",
@@ -983,12 +989,6 @@
       "type": "series",
       "name": "Αμφιβολίες",
       "poster": "https://www.alphatv.gr/wp-content/uploads/2022/07/alphatv-series-amfivolies-cover-horizontal.jpg"
-    },
-    {
-      "id": "greek_tv:alpha_tv:f5fba049",
-      "type": "series",
-      "name": "10η Εντολή",
-      "poster": "https://www.alphatv.gr/wp-content/uploads/2018/10/alphatv-series-dekati-entoli-cover-horizontal.jpg"
     },
     {
       "id": "greek_tv:alpha_tv:935e36dc",
@@ -1303,10 +1303,10 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/kalimera-eipame/2026-27/2026-2027-kalimera-eipame-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:3dd8b92c",
+      "id": "greek_tv:ert:c2766142",
       "type": "series",
-      "name": "Σαββατοκύριακο από τις 5",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/savvatokyriako-apo-tis-pente-5/new-2026-27/savvatokuriako-26-27-ertflix-img.jpg"
+      "name": "ΜαγειριKidz",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:632d8eda",
@@ -1357,16 +1357,16 @@
       "poster": "https://files2.app.ertflix.gr/2026/shows/synora-26-27/sta-synora-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:c2766142",
-      "type": "series",
-      "name": "ΜαγειριKidz",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageirikidz/mageirikidz-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:b78206b9",
       "type": "series",
       "name": "Ένας κι Ένας",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/enas-ki-enas/2026-2027/2026-2027-enas-ki-enas-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:3dd8b92c",
+      "type": "series",
+      "name": "Σαββατοκύριακο από τις 5",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/savvatokyriako-apo-tis-pente-5/new-2026-27/savvatokuriako-26-27-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:99ff75da",
@@ -1603,10 +1603,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/mageiriki-proian-se-eidos/proian-se-eidon-mageirikh-2025-26-ertflix-img-new.jpg"
     },
     {
-      "id": "greek_tv:ert:19ed9384",
+      "id": "greek_tv:ert:1f39f72f",
       "type": "series",
-      "name": "Το Αιγαίο της Ζωής μας",
-      "poster": "https://files2.app.ertflix.gr/2025/series/to-aigaio-tes-zoes-mas/to-aigaio-tis-zois-mas-ertflix-img.jpg"
+      "name": "100 Χρόνια Ελληνική Δισκογραφία",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/100xroniaelldiskografia/100xroniaelldiskografia-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:d7517f57",
@@ -1657,12 +1657,6 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/rantevou-stin-evropi-me-tin-epistimi/rantevou-stin-europi-me-tin-epistimi-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:1f39f72f",
-      "type": "series",
-      "name": "100 Χρόνια Ελληνική Δισκογραφία",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/100xroniaelldiskografia/100xroniaelldiskografia-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:ae64ad1f",
       "type": "series",
       "name": "Η Ζωή και το Έργο του Γέροντα Παΐσιου",
@@ -1673,6 +1667,12 @@
       "type": "series",
       "name": "Musikology",
       "poster": "https://files2.app.ertflix.gr/2025/series/musikology/musikology-ertflix-img-new.jpg"
+    },
+    {
+      "id": "greek_tv:ert:19ed9384",
+      "type": "series",
+      "name": "Το Αιγαίο της Ζωής μας",
+      "poster": "https://files2.app.ertflix.gr/2025/series/to-aigaio-tes-zoes-mas/to-aigaio-tis-zois-mas-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:80074e5c",
@@ -1747,10 +1747,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-epoxes-syggrafeis-640x360.jpg"
     },
     {
-      "id": "greek_tv:ert:15a49147",
+      "id": "greek_tv:ert:84bd65a2",
       "type": "series",
-      "name": "Βίλατζ Γιουνάιτεντ",
-      "poster": "https://files2.app.ertflix.gr/2025/imgs/village-united-ertflix-img-new.jpg"
+      "name": "Μεσόγειος",
+      "poster": "https://files2.app.ertflix.gr/files/mousiki/mesogeios/mediterranea-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:cf184797",
@@ -1801,12 +1801,6 @@
       "poster": "https://files2.app.ertflix.gr/files/mousiki/tamystikatismousikis/ta-mystika-ths-mousikhs-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:84bd65a2",
-      "type": "series",
-      "name": "Μεσόγειος",
-      "poster": "https://files2.app.ertflix.gr/files/mousiki/mesogeios/mediterranea-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:002c1bc7",
       "type": "series",
       "name": "Στους Δρόμους των Ελλήνων",
@@ -1817,6 +1811,12 @@
       "type": "series",
       "name": "365 Στιγμές",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/365stigmes/2026-2027-new/365-stigmes-2026-2027-new-ertflix-img-new.jpg"
+    },
+    {
+      "id": "greek_tv:ert:15a49147",
+      "type": "series",
+      "name": "Βίλατζ Γιουνάιτεντ",
+      "poster": "https://files2.app.ertflix.gr/2025/imgs/village-united-ertflix-img-new.jpg"
     },
     {
       "id": "greek_tv:ert:17a41927",
@@ -2041,10 +2041,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/h-genia-twn-17/genia17-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:625e07c1",
+      "id": "greek_tv:ert:141c6d14",
       "type": "series",
-      "name": "Πρόσωπα και Ιστορίες",
-      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/prosopa-kai-istories/prosopa-kai-istories-ertflix-img-n.jpg"
+      "name": "Κείμενα του '21",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-keimena21-640x360.jpg"
     },
     {
       "id": "greek_tv:ert:660472a1",
@@ -2095,16 +2095,16 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/axones-anaptixis/axonesanaptixis-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:141c6d14",
-      "type": "series",
-      "name": "Κείμενα του '21",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-keimena21-640x360.jpg"
-    },
-    {
       "id": "greek_tv:ert:70ab22be",
       "type": "series",
       "name": "Ελλήνων Δρώμενα",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-ellinondromena-640x360.jpg"
+    },
+    {
+      "id": "greek_tv:ert:625e07c1",
+      "type": "series",
+      "name": "Πρόσωπα και Ιστορίες",
+      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/prosopa-kai-istories/prosopa-kai-istories-ertflix-img-n.jpg"
     },
     {
       "id": "greek_tv:ert:b923680d",
