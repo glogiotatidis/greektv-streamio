@@ -96,6 +96,20 @@
         "season": 1,
         "episode": 13,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261219-sl2-osfpb-paokb.jpg"
+      },
+      {
+        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-49",
+        "title": "Αναγέννηση Καρδίτσας - ΑΕΛ Novibet | 16η Αγωνιστική | 19.12.26",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261219-sl2-asa-ael.jpg"
+      },
+      {
+        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-50",
+        "title": "Πανσερραϊκός - Μαρκό | 16η Αγωνιστική | 20.12.26",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2261220-panserraikos-marko.jpg"
       }
     ]
   }

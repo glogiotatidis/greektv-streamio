@@ -40,6 +40,13 @@
         "season": 1,
         "episode": 13,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/gbl/marousi_paok_gbl_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:e985bf45:2026-12-20-13",
+        "title": "Επεισόδιο 14",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/gbl/aek_olympiakos_gbl_landscape.jpg"
       }
     ]
   }

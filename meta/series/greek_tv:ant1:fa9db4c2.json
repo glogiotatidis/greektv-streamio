@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "id": "greek_tv:ant1:fa9db4c2",
+    "type": "series",
+    "name": "ΤΟ ΠΡΩΙΝΟ",
+    "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg",
+    "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ant1:fa9db4c2:u8o603nl9qxejw9t531j9aqo",
+        "title": "ΤΟ ΠΡΩΙΝΟ - 18/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:ko3cvdinbk40uusuy4755rqd",
+        "title": "ΤΟ ΠΡΩΙΝΟ - 17/12/2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:imfq2bwl77qh8kb2knbx3983",
+        "title": "ΤΟ ΠΡΩΙΝΟ - 16/12/2026",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:otx3jndj1ltfs2vxzbtv9au4",
+        "title": "ΤΟ ΠΡΩΙΝΟ - 15/12/2026",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:pawtry9xc2hfo68rhmt551oz",
+        "title": "Τραγούδι \"Θέλημα Θεού\": Απορρίφθηκε το αίτημα για προσωρινή διαταγή που είχε καταθέσει η οικογένεια του Γ. Μαζωνάκη - Το Πρωινό - 18/12/2026 Απορρίφθηκε το αίτημα για προσωρινή διαταγή που είχε καταθέσει η οικογένεια του Γ. Μαζωνάκη κατά του...",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:ioyxfx0bwo6jf6xrc5svzxns",
+        "title": "Στην Θεσσαλονίκη κυκλοφορεί αυτοκίνητο με 10.000 λαμπάκια πάνω του - Το Πρωινό - 18/12/2026",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:wh921srcrgca3map52jxugbp",
+        "title": "Ο \"Ηλίας Ψινάκης\" σχολιάζει την επικαιρότητα από την βίλα του στο Ν. Βουτζά - Το Πρωινό - 18/12/2026",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:uxbgrjc88oj6mowc29jx0lgr",
+        "title": "Π. Κουσουλός: \"Ισχύει ότι ουδείς αναντικατάστατος στη τηλεόραση\" - Το Πρωινό - 18/12/2026 Π. Κουσουλός: \"Ισχύει ότι ουδείς αναντικατάστατος στη τηλεόραση, είμαστε αναλώσιμοι δεν πρέπει να...",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:q7t25i8nwgdf4ylldb07of3x",
+        "title": "Η Δ. Κατσαφάδου πλήρωσε τα πρόστιμα του 70χρονου μικροπωλητή με τις πατάτες στις Σέρρες - Το Πρωινό - 18/12/2026 Ο Νίκος Μαλακοδήμος μιλάει στο Πρωινό.",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:bug685c4g85jds1hh0ccqcd6",
+        "title": "Ο Αλέξανδρος Τσουβέλας καλεσμένος στο Πρωινό - 17/12/2026 Ο Αλέξανδρος Τσουβέλας σε μια εφ' όλης της ύλης συνέντευξη στο Πρωινό.",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:kjfd0564d5y0on3b28i07z0x",
+        "title": "Μόδα – Το Πρωινό – 18/12/2026 Προτάσεις μόδας από το Πρωινό.",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:kb7dptkkq9fe4xoqw0xvmbt1",
+        "title": "Κρέμα λευκής σοκολάτας με γιαούρτι μέσα σε φύλλο κρούστας με κόκκινα φρούτα - Το Πρωινό - 18/12/2026 Ο Αλέξανδρος Παπανδρέου μας ετοιμάζει κρέμα λευκής σοκολάτας με γιαούρτι μέσα σε φύλλο κρούστας με...",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:acs1k3eua53psahjgja2h04z",
+        "title": "Το Πρωινό - Καθημερινά στις 09:50",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      }
+    ]
+  }
+}

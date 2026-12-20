@@ -7,13 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/eco_green_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:5675e8cd:2026-11-21-20",
-        "title": "Επεισόδιο 36",
-        "season": 1,
-        "episode": 36,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/eco_green_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:5675e8cd:2026-11-24-20",
         "title": "Επεισόδιο 37",
         "season": 1,
@@ -88,6 +81,13 @@
         "title": "Επεισόδιο 47",
         "season": 1,
         "episode": 47,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/eco_green_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:5675e8cd:2026-12-19-20",
+        "title": "Επεισόδιο 48",
+        "season": 1,
+        "episode": 48,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/eco_green_landscape.jpg"
       },
       {

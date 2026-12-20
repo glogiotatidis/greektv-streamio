@@ -1,0 +1,102 @@
+{
+  "meta": {
+    "id": "greek_tv:ant1:4c6ac268",
+    "type": "series",
+    "name": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ",
+    "poster": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg",
+    "background": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ant1:4c6ac268:trzrlftgrge5yybpjwaqjmoo",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 18/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:f54iopvjpnk2fa4wkwmhn022",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 17/12/2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:g4rxinqbr1azftw2g4gd6urb",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 16/12/2026",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:kdiu6jwcmisw3003fb8w83cy",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 15/12/2026",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:b4fcog6fm9fgbvpdn7ff8quq",
+        "title": "Η Σία Κοσιώνη και ο Θωμάς Γεράκης για τη μεγάλη δημοσκόπηση του ANT1 - Καλημέρα Ελλάδα - 18/12/2026",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:s22otzg4m0518cxu3uz380n1",
+        "title": "Θεσσαλονίκη: Έσπασε αγωγός ύδρευσης και φούσκωσε η άσφαλτος - Καλημέρα Ελλάδα - 18/12/2026",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:wetpymfayzuydgbuqrqiddee",
+        "title": "Μεγάλη επιχείρηση της αστυνομίας - Υποψήφιος βουλευτής πίσω από τα «συμβόλαια θανάτου» - Καλημέρα Ελλάδα - 18/12/2026 Γιώργος Καλλιακμάνης: «Είχε στήσει τρεις αγώνες».",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:wcw1i4ppzs79aalo4rreqbnu",
+        "title": "1,91 δισ. ευρώ πρόστιμο από την Κομισιόν στο Τικ τοκ για εθισμό - Καλημέρα Ελλάδα - 18/12/2026",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:ymr2hby9cqha1dscuqzz6frd",
+        "title": "Μείωση τιμών για χιλιάδες προϊόντα - Πρεμιέρα για τη δράση «γιορτές για όλους» - Καλημέρα Ελλάδα - 18/12/2026 Ο Βασίλης Σπανάκης μιλάει στο Καλημέρα Ελλάδα.",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:sef586tehh5geizyc0qcchvt",
+        "title": "Ο Μάκης Βορίδης στο Καλημέρα Ελλάδα - 18/12/2026 Οσμή σκανδάλων, υποκλοπές και δημοσκοπήσεις.",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:ccc26xtivac85mrfakpj6e78",
+        "title": "Ποιος κερδίζει και ποιος χάνει - Τι καταγράφει η δημοσκόπηση του ΑΝΤ1 - Καλημέρα Ελλάδα - 18/12/2026 Ο Γ. Λοβέρδος και ο Α. Σαουλίδης στο Καλημέρα Ελλάδα.",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:qtgk7e9q05dq5qbmlrkplvwr",
+        "title": "Καιρός - Καλημέρα Ελλάδα - 17/12/2026 Η Χαρά Μάλεση μας ενημερώνει για τον καιρό.",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:4c6ac268:flnbaw0rrkyafdsybg2vwhd4",
+        "title": "Καλημέρα Ελλάδα - Καθημερινά στις 06:00",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      }
+    ]
+  }
+}

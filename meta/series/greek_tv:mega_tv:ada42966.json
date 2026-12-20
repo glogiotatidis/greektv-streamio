@@ -7,24 +7,31 @@
     "background": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg",
     "videos": [
       {
+        "id": "greek_tv:mega_tv:ada42966:ziteitai-sef-tis-komodias",
+        "title": "Ζητείται Σεφ της Κωμωδίας -",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg"
+      },
+      {
         "id": "greek_tv:mega_tv:ada42966:allos-gia-survivor",
         "title": "Άλλος για Survivor -",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg"
       },
       {
         "id": "greek_tv:mega_tv:ada42966:allou-fun-mark",
         "title": "Allou Fun Mark -",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg"
       },
       {
         "id": "greek_tv:mega_tv:ada42966:o-magos-tou-roz",
         "title": "Ο Μάγος του Ροζ -",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg"
       }
     ]

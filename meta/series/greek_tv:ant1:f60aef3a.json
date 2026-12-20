@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "id": "greek_tv:ant1:f60aef3a",
+    "type": "series",
+    "name": "FOR YOU",
+    "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg",
+    "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ant1:f60aef3a:ytxwri8afpkca9ae0ddcwhxc",
+        "title": "FOR YOU – 20/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:fbefzsuq0il56wi854uuhh8o",
+        "title": "FOR YOU – 19/12/2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:at3y5n88tvgijxlr4clsxccn",
+        "title": "FOR YOU – 13/12/2026",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:f5n9rl1ccfodj4msv0q98kiu",
+        "title": "FOR YOU – 12/12/2026",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:pqr9tfnon2781y8a76wqbfxt",
+        "title": "Ο Δημήτρης Λάλος και η Μαριλίτα Λαμπροπούλου στο For You - 20/12/2026 Ο Δημήτρης Λάλος και η Μαριλίτα Λαμπροπούλου σε μια συνέντευξη εφ' όλης της ύλης στο For You.",
+        "season": 1,
+        "episode": 5,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:r2s7aaf93etyljnc7en89dvx",
+        "title": "Η Άννα Καραμανλή στο For You - 20/12/2026 Οι δυσκολίες της μονογονεϊκότητας, η τεκνοθεσία από ομόφυλα ζευγάρια και οι αισθητικές παρεμβάσεις.",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:q0fmwcz3unosjrcfiaueriiy",
+        "title": "Η Σταματίνα Τσιμτσιλή στο For You - 20/12/2026",
+        "season": 1,
+        "episode": 7,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:nc195z9ahbslcjfcr7ncjpgj",
+        "title": "Ο Βασίλης Λέκκας στο For You - 20/12/2026 Ο Βασίλης Λέκκας παρουσιάζει το μουσικό αφιέρωμα «Στον αστερισμό του Τόλη» κάθε Σάββατο στο STAGE7.",
+        "season": 1,
+        "episode": 8,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:kf85kmqpxb636t01f6gk2gih",
+        "title": "Ο Σταύρος Σβήγκος στο For You - 20/12/2026 Ο Σταύρος Σβήγκος πρωταγωνιστεί στην παράσταση «Ιστορίες του Χόρχε».",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:flt4nn7axkenwguzuilmbkzt",
+        "title": "Η Ζέτα Μακρυπούλια υποδέχεται στο Ρουκ Ζουκ τους πρωταγωνιστές της σειράς «Ντέρτι» - For You - 20/12/2026",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:j5kncsxnnnpfzg8wf88pgfbb",
+        "title": "O Μιχάλης Σαμόλης στο For You - 20/12/2026 Βρέθηκε μέσα σε μία νύχτα στο δρόμο. Ο άστεγος που παραδίδει μαθήματα ανθρωπιάς σε όλους.",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:i8m9z1n1gi6ax43ns96xcmha",
+        "title": "Μοσχαρίσιος σιδηρόδρομος - For You - 20/12/2026 Ο chef Γιώργος Τσούλης μας ετοιμάζει μοσχαρίσιο σιδηρόδρομο.",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:qad7iynhrzx45sgvrrb6ghj5",
+        "title": "For You - Σάββατο και Κυριακή στις 09:50",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:f60aef3a:s4iymhrcn76y59k5c0x5qgbk",
+        "title": "For You - Κυριακή στις 09:50",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+      }
+    ]
+  }
+}

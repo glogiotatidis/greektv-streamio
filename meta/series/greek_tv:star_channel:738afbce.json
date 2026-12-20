@@ -7,17 +7,10 @@
     "background": "https://www.star.gr/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg",
     "videos": [
       {
-        "id": "greek_tv:star_channel:738afbce:aquabots-botographer",
-        "title": "12/12/2026",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg"
-      },
-      {
         "id": "greek_tv:star_channel:738afbce:backstage-bots-super-bots",
         "title": "19/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 1,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg"
       }
     ]

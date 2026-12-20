@@ -19,6 +19,20 @@
         "season": 1,
         "episode": 2,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ki___hi-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:7b2fe6a7:hi-against-the-world",
+        "title": "20/12/2026",
+        "season": 1,
+        "episode": 3,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ki___hi-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:7b2fe6a7:the-cleaning-brigade",
+        "title": "20/12/2026",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ki___hi-1920x1080.jpg"
       }
     ]
   }

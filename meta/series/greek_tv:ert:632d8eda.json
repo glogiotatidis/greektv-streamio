@@ -89,6 +89,13 @@
         "season": 1,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/epis12-viewing-ertmp4-2026-12-09-14h42m33s170.jpg"
+      },
+      {
+        "id": "greek_tv:ert:632d8eda:ekhos-tou-borra-13",
+        "title": "Όταν η Πόλη Είχε Γιορτή",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/ds015026-hxostouvorra-ep13-otanhpolieixegiortimxf-2026-12-16-13h33m53s281.jpg"
       }
     ]
   }

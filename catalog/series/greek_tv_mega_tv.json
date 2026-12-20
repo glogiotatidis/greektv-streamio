@@ -7,18 +7,6 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
     },
     {
-      "id": "greek_tv:mega_tv:5e6158e2",
-      "type": "series",
-      "name": "ΣΤΟ ΠΑΡΑ ΠΕΝΤΕ – 20 ΧΡΟΝΙΑ ΜΕΤΑ",
-      "poster": "https://www.megatv.com/wp-content/uploads/2025/09/Image_para5_960X600_3.jpg"
-    },
-    {
-      "id": "greek_tv:mega_tv:b1d9fcd8",
-      "type": "series",
-      "name": "Πάμε μια Βόλτα;",
-      "poster": "https://www.megatv.com/wp-content/uploads/2026/02/Image_pame_mia_volta_960X600.jpg"
-    },
-    {
       "id": "greek_tv:mega_tv:de39529b",
       "type": "series",
       "name": "Χαμογέλα και Πάλι!",
@@ -47,6 +35,18 @@
       "type": "series",
       "name": "Markos by Night",
       "poster": "https://www.megatv.com/wp-content/uploads/2026/03/MARKOS-BY-NIGHT_Image_960x600.jpg"
+    },
+    {
+      "id": "greek_tv:mega_tv:5e6158e2",
+      "type": "series",
+      "name": "ΣΤΟ ΠΑΡΑ ΠΕΝΤΕ – 20 ΧΡΟΝΙΑ ΜΕΤΑ",
+      "poster": "https://www.megatv.com/wp-content/uploads/2025/09/Image_para5_960X600_3.jpg"
+    },
+    {
+      "id": "greek_tv:mega_tv:b1d9fcd8",
+      "type": "series",
+      "name": "Πάμε μια Βόλτα;",
+      "poster": "https://www.megatv.com/wp-content/uploads/2026/02/Image_pame_mia_volta_960X600.jpg"
     },
     {
       "id": "greek_tv:mega_tv:f8ebfab5",
@@ -127,6 +127,12 @@
       "poster": "https://www.megatv.com/wp-content/uploads/2025/10/27-1024x576.jpg"
     },
     {
+      "id": "greek_tv:mega_tv:5291cf2e",
+      "type": "series",
+      "name": "Άγιος Παΐσιος | O ασυρματιστής του Θεού",
+      "poster": "https://www.megatv.com/wp-content/uploads/2025/11/Άγιος-Παΐσιος_Image_960X600.jpg"
+    },
+    {
       "id": "greek_tv:mega_tv:4664701c",
       "type": "series",
       "name": "Οι Εικόνες Μιλούν",
@@ -137,12 +143,6 @@
       "type": "series",
       "name": "Τα Μοναστήρια της Ορθοδοξίας",
       "poster": "https://www.megatv.com/wp-content/uploads/2026/02/monastiria-orthodoxias_Image_960X600.jpg"
-    },
-    {
-      "id": "greek_tv:mega_tv:5291cf2e",
-      "type": "series",
-      "name": "Άγιος Παΐσιος | O ασυρματιστής του Θεού",
-      "poster": "https://www.megatv.com/wp-content/uploads/2025/11/Άγιος-Παΐσιος_Image_960X600.jpg"
     },
     {
       "id": "greek_tv:mega_tv:57ca1cc6",
