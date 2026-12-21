@@ -1,12 +1,6 @@
 {
   "metas": [
     {
-      "id": "greek_tv:ant1:880223c8",
-      "type": "series",
-      "name": "ΣΠΙΛΙΑΔΕΣ",
-      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Spiliades_1920x780_5f0b81ffdd.jpg"
-    },
-    {
       "id": "greek_tv:ant1:4c6ac268",
       "type": "series",
       "name": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ",
@@ -47,6 +41,12 @@
       "type": "series",
       "name": "FOR YOU",
       "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_1920x780_FOR_YOU_5c2f3d2385.jpg"
+    },
+    {
+      "id": "greek_tv:ant1:880223c8",
+      "type": "series",
+      "name": "ΣΠΙΛΙΑΔΕΣ",
+      "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Spiliades_1920x780_5f0b81ffdd.jpg"
     },
     {
       "id": "greek_tv:ant1:570c2277",

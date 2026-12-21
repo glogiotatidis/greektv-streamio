@@ -7,6 +7,12 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/ble_ores/ble_wres_landscape1.jpg"
     },
     {
+      "id": "greek_tv:skai:09d30e99",
+      "type": "series",
+      "name": "Αντώνιος & Κλεοπάτρα",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg"
+    },
+    {
       "id": "greek_tv:skai:4a16248c",
       "type": "series",
       "name": "Τότε και Τώρα",
@@ -49,12 +55,6 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/seires/1920x1080_8lexeis-b_1.jpg"
     },
     {
-      "id": "greek_tv:skai:09d30e99",
-      "type": "series",
-      "name": "Αντώνιος & Κλεοπάτρα",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/ellinikes_seires/antonios__kleopatra/2026_2027/antonios_kleopatra_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:44d8b4ff",
       "type": "series",
       "name": "The Voice of Greece powered by Telekom",
@@ -79,16 +79,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/all_in/2026_2027/all_in_landscape1.jpg"
     },
     {
-      "id": "greek_tv:skai:1b429fbc",
-      "type": "series",
-      "name": "Ποιος Είσαι Τελικά;",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2025_2026/poios_eisai_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:5b34d49a",
       "type": "series",
       "name": "Dragons’ Den",
       "poster": "https://media.skaitv.gr/images/1280/0/files/dragons_den/2026_2027/dd_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:7fcc3c0c",
+      "type": "series",
+      "name": "Στην Αγκαλιά του Φάνη",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/stin_agkalia_tou_fani/2026_2027/fanis_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:e35b780e",
@@ -127,10 +127,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/pet_stories/logos/pet_landscapejpg.jpg"
     },
     {
-      "id": "greek_tv:skai:7fcc3c0c",
+      "id": "greek_tv:skai:1b429fbc",
       "type": "series",
-      "name": "Στην Αγκαλιά του Φάνη",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/stin_agkalia_tou_fani/2026_2027/fanis_landscape.jpg"
+      "name": "Ποιος Είσαι Τελικά;",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2025_2026/poios_eisai_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:404a758a",
@@ -151,16 +151,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/media_tv-editors/2022-fotos/202203/bbq_stories_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:bedc1e66",
-      "type": "series",
-      "name": "Φάκελος 17Ν",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
-    },
-    {
       "id": "greek_tv:skai:8fa5503b",
       "type": "series",
       "name": "Συνταγές Ψυχής",
       "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/psyxagwgia_2/psixouli_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:b2f9c4d9",
+      "type": "series",
+      "name": "Ώρα για Φαγητό με την Αργυρώ",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/psyxagwgia_2/oragiafagito2.jpg"
     },
     {
       "id": "greek_tv:skai:2cee31b6",
@@ -175,58 +175,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/prime_time/2026_2027/prime_time_s3_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:bb0dd0d2",
-      "type": "series",
-      "name": "Κύπρος: 50 Χρόνια μετά την Εισβολή του Αττίλα",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/new_kypros1.jpg"
-    },
-    {
       "id": "greek_tv:skai:161b6c19",
       "type": "series",
       "name": "Πρωταγωνιστές Μικρού Μήκους",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/protagonistes_mikrou_mikous/theodwrakis_movie1_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:3a0e23be",
-      "type": "series",
-      "name": "Με Λένε Γιώργο",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/mazw_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:383e7fb3",
-      "type": "series",
-      "name": "Στο Χιλιοστό",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/xiliosto/sto_xiliosto_new_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:98d56255",
-      "type": "series",
-      "name": "1821: Οι Ήρωες",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/1821_2.jpg"
-    },
-    {
-      "id": "greek_tv:skai:b2f9c4d9",
-      "type": "series",
-      "name": "Ώρα για Φαγητό με την Αργυρώ",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/psyxagwgia_2/oragiafagito2.jpg"
-    },
-    {
-      "id": "greek_tv:skai:fa309bea",
-      "type": "series",
-      "name": "Ίμια: 30 Χρόνια Μετά",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/imia/imia_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:d6a89f47",
-      "type": "series",
-      "name": "Σαββόπουλος \"Long Play\"",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/savvopoulos/savvopoulos1_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:8b16f2d3",
-      "type": "series",
-      "name": "Σκοτεινή Δεκαετία 1964-1974",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/skotini_dekaetia/skoteinh_dekaetia_1280x720.jpg"
     },
     {
       "id": "greek_tv:skai:a2c818b8",
@@ -235,16 +187,52 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/zoi_sou_oli/2026_2027/i_zwi_sou_oli_landscape.jpg"
     },
     {
+      "id": "greek_tv:skai:3a0e23be",
+      "type": "series",
+      "name": "Με Λένε Γιώργο",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/mazw_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:5742ed47",
+      "type": "series",
+      "name": "Πρόσφυγες 1922: Η Ζωή Μετά",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/prosfyges_land.jpg"
+    },
+    {
+      "id": "greek_tv:skai:383e7fb3",
+      "type": "series",
+      "name": "Στο Χιλιοστό",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/xiliosto/sto_xiliosto_new_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:fa309bea",
+      "type": "series",
+      "name": "Ίμια: 30 Χρόνια Μετά",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/imia/imia_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:f26d1a38",
+      "type": "series",
+      "name": "Takis.",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:8b16f2d3",
+      "type": "series",
+      "name": "Σκοτεινή Δεκαετία 1964-1974",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/skotini_dekaetia/skoteinh_dekaetia_1280x720.jpg"
+    },
+    {
+      "id": "greek_tv:skai:bb0dd0d2",
+      "type": "series",
+      "name": "Κύπρος: 50 Χρόνια μετά την Εισβολή του Αττίλα",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/new_kypros1.jpg"
+    },
+    {
       "id": "greek_tv:skai:7f261c6c",
       "type": "series",
       "name": "Καταστροφές και Θρίαμβοι",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/new_katastrofes_land.jpg"
-    },
-    {
-      "id": "greek_tv:skai:65fabb86",
-      "type": "series",
-      "name": "Ειδήσεις Ι Μεσημβρινό Δελτίο",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/iwannidis_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:8ff8641b",
@@ -253,10 +241,22 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/mikrasia.jpg"
     },
     {
-      "id": "greek_tv:skai:f26d1a38",
+      "id": "greek_tv:skai:bedc1e66",
       "type": "series",
-      "name": "Takis.",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
+      "name": "Φάκελος 17Ν",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
+    },
+    {
+      "id": "greek_tv:skai:98d56255",
+      "type": "series",
+      "name": "1821: Οι Ήρωες",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/1821_2.jpg"
+    },
+    {
+      "id": "greek_tv:skai:d6a89f47",
+      "type": "series",
+      "name": "Σαββόπουλος \"Long Play\"",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/savvopoulos/savvopoulos1_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:a71869e0",
@@ -277,10 +277,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/vidou_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:5742ed47",
+      "id": "greek_tv:skai:65fabb86",
       "type": "series",
-      "name": "Πρόσφυγες 1922: Η Ζωή Μετά",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/prosfyges_land.jpg"
+      "name": "Ειδήσεις Ι Μεσημβρινό Δελτίο",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/iwannidis_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:cddaf72d",

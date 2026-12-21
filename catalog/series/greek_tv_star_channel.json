@@ -109,16 +109,16 @@
       "poster": "https://www.star.gr/tv/images/640x360/5/jpg/files/2022-01-11/traction_2021-22/traction_1920x1004a_21-22.jpg"
     },
     {
-      "id": "greek_tv:star_channel:7b2fe6a7",
-      "type": "series",
-      "name": "KI & HI",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ki___hi-1920x1080.jpg"
-    },
-    {
       "id": "greek_tv:star_channel:8e3a9be9",
       "type": "series",
       "name": "MasterChef 2026",
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/mc10-2026/final/masterchef2026-1920x1080-final.jpg"
+    },
+    {
+      "id": "greek_tv:star_channel:6474b95a",
+      "type": "series",
+      "name": "BREAKFAST@STAR",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/breakfast_2025-26/final/breakfast_star_2025-26-1920x1080-final.jpg"
     },
     {
       "id": "greek_tv:star_channel:12b6c6ca",
@@ -163,10 +163,10 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/rainbow_bubblegem-1920x1080.jpg"
     },
     {
-      "id": "greek_tv:star_channel:6474b95a",
+      "id": "greek_tv:star_channel:7b2fe6a7",
       "type": "series",
-      "name": "BREAKFAST@STAR",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/breakfast_2025-26/final/breakfast_star_2025-26-1920x1080-final.jpg"
+      "name": "KI & HI",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/ki___hi-1920x1080.jpg"
     },
     {
       "id": "greek_tv:star_channel:50c6da9f",
