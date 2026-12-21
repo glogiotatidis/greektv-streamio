@@ -635,6 +635,13 @@
         "season": 7,
         "episode": 6,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/keraia/keraia-s07-e-hpeirou-gh.jpg"
+      },
+      {
+        "id": "greek_tv:ert:f1990d9d:keraia-94",
+        "title": "Κόρες Μύθων | 20.12.26",
+        "season": 7,
+        "episode": 7,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/keraia/keraia-s07-kores-mython.JPG"
       }
     ]
   }

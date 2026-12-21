@@ -7,24 +7,17 @@
     "background": "https://files2.app.ertflix.gr/2026/news24/stash-ert3/2026-2027-gfx/stash-ert3-hbbtv-bg-2026-2027.jpg",
     "videos": [
       {
-        "id": "greek_tv:ert:98d742ed:stase-68",
-        "title": "Κυριακή 13 Δεκεμβρίου 2026",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/stash-ert3/20261213-stash.jpg"
-      },
-      {
         "id": "greek_tv:ert:98d742ed:stase-69",
         "title": "Σάββατο 19 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 1,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261219-stasi.jpg"
       },
       {
         "id": "greek_tv:ert:98d742ed:stase-70",
         "title": "Κυριακή 20 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261220-stasi.jpg"
       }
     ]

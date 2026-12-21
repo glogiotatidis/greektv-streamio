@@ -7,31 +7,17 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/liveyou_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:86962bb8:2026-12-15-11",
-        "title": "15/12/2026",
-        "season": 1,
-        "episode": 15,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:86962bb8:2026-12-16-11",
-        "title": "16/12/2026",
-        "season": 1,
-        "episode": 16,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:86962bb8:2026-12-17-11",
-        "title": "17/12/2026",
-        "season": 1,
-        "episode": 17,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:86962bb8:2026-12-18-11",
-        "title": "Επεισόδιο 85",
+        "title": "18/12/2026",
         "season": 1,
-        "episode": 85,
+        "episode": 18,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:86962bb8:2026-12-21-11",
+        "title": "Επεισόδιο 86",
+        "season": 1,
+        "episode": 86,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
       }
     ]

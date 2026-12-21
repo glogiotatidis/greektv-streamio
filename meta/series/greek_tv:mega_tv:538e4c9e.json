@@ -217,24 +217,17 @@
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
-        "id": "greek_tv:mega_tv:538e4c9e:breaking-god",
-        "title": "Breaking God -",
-        "season": 1,
-        "episode": 31,
-        "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
-      },
-      {
         "id": "greek_tv:mega_tv:538e4c9e:o-thanatos-kai-i-kori",
         "title": "Ο Θάνατος και η Κόρη -",
         "season": 1,
-        "episode": 32,
+        "episode": 31,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:theama",
         "title": "THEAMA -",
         "season": 1,
-        "episode": 33,
+        "episode": 32,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       }
     ]

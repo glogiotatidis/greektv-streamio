@@ -193,16 +193,22 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/mazw_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:5742ed47",
-      "type": "series",
-      "name": "Πρόσφυγες 1922: Η Ζωή Μετά",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/prosfyges_land.jpg"
-    },
-    {
       "id": "greek_tv:skai:383e7fb3",
       "type": "series",
       "name": "Στο Χιλιοστό",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/xiliosto/sto_xiliosto_new_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:bedc1e66",
+      "type": "series",
+      "name": "Φάκελος 17Ν",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
+    },
+    {
+      "id": "greek_tv:skai:f26d1a38",
+      "type": "series",
+      "name": "Takis.",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:fa309bea",
@@ -211,10 +217,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/imia/imia_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:f26d1a38",
+      "id": "greek_tv:skai:d6a89f47",
       "type": "series",
-      "name": "Takis.",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/takis_landscape.jpg"
+      "name": "Σαββόπουλος \"Long Play\"",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/savvopoulos/savvopoulos1_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:8b16f2d3",
@@ -241,22 +247,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/mikrasia.jpg"
     },
     {
-      "id": "greek_tv:skai:bedc1e66",
+      "id": "greek_tv:skai:5742ed47",
       "type": "series",
-      "name": "Φάκελος 17Ν",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
+      "name": "Πρόσφυγες 1922: Η Ζωή Μετά",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/prosfyges_land.jpg"
     },
     {
       "id": "greek_tv:skai:98d56255",
       "type": "series",
       "name": "1821: Οι Ήρωες",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/1821_2.jpg"
-    },
-    {
-      "id": "greek_tv:skai:d6a89f47",
-      "type": "series",
-      "name": "Σαββόπουλος \"Long Play\"",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/savvopoulos/savvopoulos1_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:a71869e0",
@@ -274,13 +274,13 @@
       "id": "greek_tv:skai:279bb5b0",
       "type": "series",
       "name": "Ειδήσεις Ι Βραδινό Δελτίο",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/vidou_landscape.jpg"
+      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:65fabb86",
       "type": "series",
       "name": "Ειδήσεις Ι Μεσημβρινό Δελτίο",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/iwannidis_landscape.jpg"
+      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:cddaf72d",

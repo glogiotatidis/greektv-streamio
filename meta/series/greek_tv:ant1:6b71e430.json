@@ -3,57 +3,64 @@
     "id": "greek_tv:ant1:6b71e430",
     "type": "series",
     "name": "ΝΤΕΡΤΙ",
-    "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png",
-    "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png",
+    "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg",
+    "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg",
     "videos": [
       {
         "id": "greek_tv:ant1:6b71e430:fik2o6viweyk4pwxj81wrmc0",
         "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 36",
         "season": 1,
         "episode": 36,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       },
       {
         "id": "greek_tv:ant1:6b71e430:ogpy6b6u3wxwcou4g049nae3",
         "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 37",
         "season": 1,
         "episode": 37,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       },
       {
         "id": "greek_tv:ant1:6b71e430:kcu0d41asy3hf0te0iylnto3",
         "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 38",
         "season": 1,
         "episode": 38,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       },
       {
         "id": "greek_tv:ant1:6b71e430:dzk7a1r9iql69zgej7k02f29",
         "title": "ΝΤΕΡΤΙ – ΕΠΕΙΣΟΔΙΟ 39",
         "season": 1,
         "episode": 39,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       },
       {
         "id": "greek_tv:ant1:6b71e430:mah8u53nh7trozedizm7ysbk",
         "title": "ΝΤΕΡΤΙ- SNEAK PREVIEW 01 - ΕΠΕΙΣΟΔΙΟ 39",
         "season": 1,
         "episode": 40,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       },
       {
         "id": "greek_tv:ant1:6b71e430:toluzbnbslrpwu2fccty50cj",
         "title": "ΝΤΕΡΤΙ- SNEAK PREVIEW 02 - ΕΠΕΙΣΟΔΙΟ 39",
         "season": 1,
         "episode": 41,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       },
       {
         "id": "greek_tv:ant1:6b71e430:dv4zowgv4wvr8gtx2n385bwv",
         "title": "Ντέρτι - Νέα επεισόδια τον Ιανουάριο",
         "season": 1,
         "episode": 42,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_76ed10278e.png"
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:6b71e430:fenus1gilbomjqazvwbggd7a",
+        "title": "Κρίνο και Αγκάθι – Ντέρτι: Όλα τα επεισόδια διαθέσιμα σε antenna.gr & ANT1 Hybrid Όλα τα επεισόδια της αγαπημένης σου σειράς, διαθέσιμα τώρα σε antenna.gr + ANT1 Hybrid",
+        "season": 1,
+        "episode": 43,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       }
     ]
   }

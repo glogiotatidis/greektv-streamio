@@ -404,6 +404,13 @@
         "season": 5,
         "episode": 13,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/photo00067.jpg"
+      },
+      {
+        "id": "greek_tv:ert:bcd782d7:agria-ellada-51",
+        "title": "Κεφαλονιά",
+        "season": 5,
+        "episode": 14,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/dsc00454.jpg"
       }
     ]
   }

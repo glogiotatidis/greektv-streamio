@@ -8,9 +8,9 @@
     "videos": [
       {
         "id": "greek_tv:skai:b3714919:2026-12-01-18",
-        "title": "Επεισόδιο 49",
+        "title": "Διαχωρίζω τη Θέση Μου 01/12/2026",
         "season": 1,
-        "episode": 49,
+        "episode": 1,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
       },
       {
@@ -88,6 +88,13 @@
         "title": "Επεισόδιο 60",
         "season": 1,
         "episode": 60,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:b3714919:2026-12-21-18",
+        "title": "Επεισόδιο 61",
+        "season": 1,
+        "episode": 61,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/diaxorizo_ti_thesi_mou/2026_2027/diaxwrizw_landscape.jpg"
       }
     ]

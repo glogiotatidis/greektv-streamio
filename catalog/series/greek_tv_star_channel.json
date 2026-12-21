@@ -121,12 +121,6 @@
       "poster": "https://www.star.gr/tv/images/640x360/jpg/files/breakfast_2025-26/final/breakfast_star_2025-26-1920x1080-final.jpg"
     },
     {
-      "id": "greek_tv:star_channel:12b6c6ca",
-      "type": "series",
-      "name": "ΦΑΡΜΑ",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/farma_2025/final/farma_2025-1920x1080.jpg"
-    },
-    {
       "id": "greek_tv:star_channel:d344ae8e",
       "type": "series",
       "name": "POCOYO",

@@ -7,108 +7,87 @@
     "background": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg",
     "videos": [
       {
-        "id": "greek_tv:star_channel:3bce9aa6:the-mermaids-tail",
-        "title": "21/11/2026",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:3bce9aa6:frankendoll",
-        "title": "21/11/2026",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:3bce9aa6:sugar-crash",
-        "title": "21/11/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
-      },
-      {
         "id": "greek_tv:star_channel:3bce9aa6:perfect-gift",
         "title": "28/11/2026",
         "season": 1,
-        "episode": 4,
+        "episode": 1,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:pumpkin-heads",
         "title": "28/11/2026",
         "season": 1,
-        "episode": 5,
+        "episode": 2,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:the-not-so-sweet-ride",
         "title": "28/11/2026",
         "season": 1,
-        "episode": 6,
+        "episode": 3,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:neighbourodd-watch",
         "title": "12/12/2026",
         "season": 1,
-        "episode": 7,
+        "episode": 4,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:pogo-the-powerfull",
         "title": "12/12/2026",
         "season": 1,
-        "episode": 8,
+        "episode": 5,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:gross-encounters-of-the-zee-kind",
         "title": "12/12/2026",
         "season": 1,
-        "episode": 9,
+        "episode": 6,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:dance-trance",
         "title": "19/12/2026",
         "season": 1,
-        "episode": 10,
+        "episode": 7,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:chickie-hyde",
         "title": "19/12/2026",
         "season": 1,
-        "episode": 11,
+        "episode": 8,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:a-not-so-quiet-night-in",
         "title": "19/12/2026",
         "season": 1,
-        "episode": 12,
+        "episode": 9,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:jeffs-wish",
         "title": "Jeffs Wish",
         "season": 1,
-        "episode": 13,
+        "episode": 10,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:superbod",
         "title": "Superbod",
         "season": 1,
-        "episode": 14,
+        "episode": 11,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:3bce9aa6:my-way-or-the-drive-way",
         "title": "My Way Or The Drive Way",
         "season": 1,
-        "episode": 15,
+        "episode": 12,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/oddbods-1920x1080.jpg"
       }
     ]
