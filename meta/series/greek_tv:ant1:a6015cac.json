@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "id": "greek_tv:ant1:a6015cac",
+    "type": "series",
+    "name": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ",
+    "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg",
+    "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ant1:a6015cac:tp38lmqxq6qkm8tsbwfh1m3x",
+        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ - ΕΠΕΙΣΟΔΙΟ 34",
+        "season": 1,
+        "episode": 34,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a6015cac:lt1ysu3tzh10srvs710af9jd",
+        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ - ΕΠΕΙΣΟΔΙΟ 35",
+        "season": 1,
+        "episode": 35,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a6015cac:l1qykmzt6e45c72omt0zedol",
+        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ - ΕΠΕΙΣΟΔΙΟ 36",
+        "season": 1,
+        "episode": 36,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a6015cac:qnvsvgs5vgybl2ttk96l18c1",
+        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ - ΕΠΕΙΣΟΔΙΟ 37",
+        "season": 1,
+        "episode": 37,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a6015cac:xctz9ismv202mj6qf21ge0dz",
+        "title": "ΚΡΙΝΟ ΚΑΙ ΑΓΚΑΘΙ - SNEAK PREVIEW - ΕΠΕΙΣΟΔΙΟ 37",
+        "season": 1,
+        "episode": 38,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a6015cac:indb7jzl8vlonh161ow81h4c",
+        "title": "Κρίνο και Αγκάθι - Νέα επεισόδια τον Ιανουάριο",
+        "season": 1,
+        "episode": 39,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:a6015cac:fenus1gilbomjqazvwbggd7a",
+        "title": "Κρίνο και Αγκάθι – Ντέρτι: Όλα τα επεισόδια διαθέσιμα σε antenna.gr & ANT1 Hybrid Όλα τα επεισόδια της αγαπημένης σου σειράς, διαθέσιμα τώρα σε antenna.gr + ANT1 Hybrid",
+        "season": 1,
+        "episode": 40,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Krino_and_Agathi_1920x780_JAN_27_EPS_8718db10aa.jpg"
+      }
+    ]
+  }
+}

@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "greek_tv:ert:858120ab",
+      "type": "series",
+      "name": "Γιορτινές Ιστορίες",
+      "poster": "https://files2.app.ertflix.gr/files/ert-thimatai/giortines-istoriea/giortines-istories-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:8de9addd",
       "type": "series",
       "name": "Κουτσουπιές",
@@ -379,16 +385,16 @@
       "poster": "https://files2.app.ertflix.gr/2026/shows/diaspora-26-27/diaspora-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:e88efbe6",
-      "type": "series",
-      "name": "Έφηβοι Χωρίς Φίλτρα",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/efivoi-xoris-filtra/efivoichorisfiltra-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:0da863e7",
       "type": "series",
       "name": "Από Ήλιο σε Ήλιο",
       "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/apo-hlio-se-hlio/apo-hlio-se-hlio-ertflix-img-cc.jpg"
+    },
+    {
+      "id": "greek_tv:ert:8300898f",
+      "type": "series",
+      "name": "mindZet",
+      "poster": "https://files2.app.ertflix.gr/2026/shows/mindzet/2026-2027-gfx/mindzet-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:82a92b18",
@@ -433,10 +439,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/to-skoteino-trigoni/to-skotino-trigoni-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:8300898f",
+      "id": "greek_tv:ert:e88efbe6",
       "type": "series",
-      "name": "mindZet",
-      "poster": "https://files2.app.ertflix.gr/2026/shows/mindzet/2026-2027-gfx/mindzet-ertflix-img.jpg"
+      "name": "Έφηβοι Χωρίς Φίλτρα",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/efivoi-xoris-filtra/efivoichorisfiltra-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:57890c5e",
@@ -475,10 +481,10 @@
       "poster": "https://files2.app.ertflix.gr/studio4-mageirikes-2025/nea-dimiourgika/2025-2026-mageiriki-stountio-4-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:24a6f915",
+      "id": "greek_tv:ert:73e3ab13",
       "type": "series",
-      "name": "#Παρέα",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/parea-26-ertflix-img.jpg"
+      "name": "Α.Π.Θ. Αποτυπώματα Ενός Αιώνα",
+      "poster": "https://files2.app.ertflix.gr/2025/docs/auth-fingerprints-of-a-century/graphics/apth-apotipomata1aiona-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:3f1cb225",
@@ -517,10 +523,10 @@
       "poster": "https://files2.app.ertflix.gr/files/paidika/anakalyptontas-ton-kosmo/anakalyptontastonkosmo-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:108a2e78",
+      "id": "greek_tv:ert:1e0e1ea8",
       "type": "series",
-      "name": "Φτάσαμε",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ftasame/dimiourgika/ftasame-ertflix-img-cc.jpg"
+      "name": "Είναι στο Χέρι σου",
+      "poster": "https://files2.app.ertflix.gr/2025/shows-25/einai-sto-xeri-sou-se03/einaistoxerisou-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:82dac0e0",
@@ -529,16 +535,16 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/ftasame/ftasame-ertflix-img-new.jpg"
     },
     {
+      "id": "greek_tv:ert:24a6f915",
+      "type": "series",
+      "name": "#Παρέα",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/parea-26-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:76f3b73d",
       "type": "series",
       "name": "Ραντεβού... στην Ευρώπη, με την Επιστήμη Μπινάζη",
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/rantevou-stin-evropi-me-tin-epistimi/rantevou-stin-europi-me-tin-epistimi-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:73e3ab13",
-      "type": "series",
-      "name": "Α.Π.Θ. Αποτυπώματα Ενός Αιώνα",
-      "poster": "https://files2.app.ertflix.gr/2025/docs/auth-fingerprints-of-a-century/graphics/apth-apotipomata1aiona-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:1f39f72f",
@@ -565,10 +571,16 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ethnikes-ekloges-1974-2019/ethnikes-ekloges-1974-2019-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:1e0e1ea8",
+      "id": "greek_tv:ert:2f2a2416",
       "type": "series",
-      "name": "Είναι στο Χέρι σου",
-      "poster": "https://files2.app.ertflix.gr/2025/shows-25/einai-sto-xeri-sou-se03/einaistoxerisou-ertflix-img.jpg"
+      "name": "Ανοιχτό Βιβλίο",
+      "poster": "https://files2.app.ertflix.gr/2024/series/vivlio-anoixto/anoixto-biblio-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:108a2e78",
+      "type": "series",
+      "name": "Φτάσαμε",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/ftasame/dimiourgika/ftasame-ertflix-img-cc.jpg"
     },
     {
       "id": "greek_tv:ert:6c224256",
@@ -611,12 +623,6 @@
       "type": "series",
       "name": "Αληθινή Ζωή",
       "poster": "https://files2.app.ertflix.gr/2024/series/true-life/alhthinh-zoh-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:2f2a2416",
-      "type": "series",
-      "name": "Ανοιχτό Βιβλίο",
-      "poster": "https://files2.app.ertflix.gr/2024/series/vivlio-anoixto/anoixto-biblio-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:12c8536c",
@@ -793,16 +799,16 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/istoria-tou-typou/ta-tragoudia-pou-egrapsan-istoria-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:2a9d1b49",
-      "type": "series",
-      "name": "Η Τέχνη του Δρόμου",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/texni-tou-dromou/h-texni-tou-dromou-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:77c2a192",
       "type": "series",
       "name": "Συναντήσεις με τη Μητέρα μου Λέλα Καραγιάννη",
       "poster": "https://files2.app.ertflix.gr/files/ert-thimatai/synantiseis-me-tin-lela-karagianni/synanthseis-me-th-mhtera-moy-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:cb36f287",
+      "type": "series",
+      "name": "Μαρτυρίες",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/martyries-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:7f6a3322",
@@ -847,10 +853,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/oi-thisauroi-tou-pontou/oi-thhsayroi-toy-pontoy-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:cb36f287",
+      "id": "greek_tv:ert:2a9d1b49",
       "type": "series",
-      "name": "Μαρτυρίες",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/martyries/martyries-ertflix-img.jpg"
+      "name": "Η Τέχνη του Δρόμου",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/texni-tou-dromou/h-texni-tou-dromou-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:e457f8ae",
