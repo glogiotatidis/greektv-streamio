@@ -7,108 +7,94 @@
     "background": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/superbet-league-2-2026-2027-hbbtv-bg.jpg",
     "videos": [
       {
-        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-36",
-        "title": "ΑΕΛ Novibet - Αστέρας AKTOR Β' | 12η Αγωνιστική | 21.11.26",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://files2.app.ertflix.gr/files/sports/super-league-2/20261121-ael-asteras-sl2.jpg"
-      },
-      {
-        "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-37",
-        "title": "Αναγέννηση Καρδίτσας - Athens Kallithea | 12η Αγωνιστική | 22.11.26",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261122-anagen-karditsas-kallithea.jpg"
-      },
-      {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-38",
         "title": "Πύργος - Μαρκό | 12η Αγωνιστική | 23.11.26",
         "season": 1,
-        "episode": 3,
+        "episode": 1,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262737-pyrgos-marko.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-40",
         "title": "Μαρκό - ΠΑΟΚ Β' | 13η Αγωνιστική | 28.11.26",
         "season": 1,
-        "episode": 4,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261128-marco-paok-hls.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-39",
         "title": "Ελλάς Σύρου - ΑΕΛ Novibet | 13η Αγωνιστική | 29.11.26",
         "season": 1,
-        "episode": 5,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/super-league-2/20261129-ellas-syrou-larisa-hls.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-41",
         "title": "Αναγέννηση Καρδίτσας - Ολυμπιακός Β' | 13η Αγωνιστική | 29.11.26",
         "season": 1,
-        "episode": 6,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261129-sl2-anag-karditsas-olympiakosb.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-42",
         "title": "Ελλάς Σύρου - Αστέρας AKTOR Β΄ | 14η Αγωνιστική | 05.12.26",
         "season": 1,
-        "episode": 7,
+        "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262741-ellas-syrou-asteras-aktor.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-43",
         "title": "Νίκη Βόλου - Μαρκό | 14η Αγωνιστική | 06.12.26",
         "season": 1,
-        "episode": 8,
+        "episode": 6,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262742-niki-volou-marko.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-44",
         "title": "ΑΕΛ Novibet - Πανιώνιος InDigital | 14η Αγωνιστική | 06.12.26",
         "season": 1,
-        "episode": 9,
+        "episode": 7,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262743-ael-panionios.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-45",
         "title": "Αστέρας Τρίπολης Β' - Μαρκό | 15η Αγωνιστική | 12.12.26",
         "season": 1,
-        "episode": 10,
+        "episode": 8,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/superlague2-highlights/20261212-asteras-marko-sl2-hls.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-46",
         "title": "Απόλλων Καλαμαριάς - ΑΕΛ Novibet | 15η Αγωνιστική | 13.12.26",
         "season": 1,
-        "episode": 11,
+        "episode": 9,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262745-apollon-kalamarias-ael.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-47",
         "title": "Πανιώνιος InDigital - Ελλάς Σύρου | 15η Αγωνιστική | 13.12.26",
         "season": 1,
-        "episode": 12,
+        "episode": 10,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2262746-panionios-ellas-syrou.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-48",
         "title": "Ολυμπιακός Β' - ΠΑΟΚ Β' | 16η Αγωνιστική | 19.12.26",
         "season": 1,
-        "episode": 13,
+        "episode": 11,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261219-sl2-osfpb-paokb.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-49",
         "title": "Αναγέννηση Καρδίτσας - ΑΕΛ Novibet | 16η Αγωνιστική | 19.12.26",
         "season": 1,
-        "episode": 14,
+        "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/20261219-sl2-asa-ael.jpg"
       },
       {
         "id": "greek_tv:ert:f6ed4d78:podosphairo-superbet-league-2-2026-50",
         "title": "Πανσερραϊκός - Μαρκό | 16η Αγωνιστική | 20.12.26",
         "season": 1,
-        "episode": 15,
+        "episode": 13,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/suplea2261220-panserraikos-marko.jpg"
       }
     ]

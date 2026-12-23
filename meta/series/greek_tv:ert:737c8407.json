@@ -7,60 +7,53 @@
     "background": "https://files2.app.ertflix.gr/2026/shows/perimetros-26-27/perimetros-hbbtv-bg-2026-2027.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:737c8407:perimetros-1592",
+        "title": "Τρίτη 22 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261222-perimetros.jpg"
+      },
+      {
         "id": "greek_tv:ert:737c8407:perimetros-1591",
         "title": "Δευτέρα 21 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261221-perimetros.jpg"
       },
       {
         "id": "greek_tv:ert:737c8407:perimetros-1590",
         "title": "Κυριακή 20 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261220-perimetros.jpg"
       },
       {
         "id": "greek_tv:ert:737c8407:perimetros-1589",
         "title": "Σάββατο 19 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261219-perimetros.jpg"
       },
       {
         "id": "greek_tv:ert:737c8407:perimetros-1588",
         "title": "Παρασκευή 18 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 4,
+        "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261218-perimetros.jpg"
       },
       {
         "id": "greek_tv:ert:737c8407:perimetros-1587",
         "title": "Πέμπτη 17 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 5,
+        "episode": 6,
         "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261217-perimetros.jpg"
       },
       {
         "id": "greek_tv:ert:737c8407:perimetros-1586",
         "title": "Τετάρτη 16 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 6,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261216-perimetros.jpg"
-      },
-      {
-        "id": "greek_tv:ert:737c8407:perimetros-1585",
-        "title": "Τρίτη 15 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 7,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261215-perimetros.jpg"
-      },
-      {
-        "id": "greek_tv:ert:737c8407:perimetros-1584",
-        "title": "Δευτέρα 14 Δεκεμβρίου 2026",
-        "season": 1,
-        "episode": 8,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261214-perimetros.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/perimetros/20261216-perimetros.jpg"
       }
     ]
   }

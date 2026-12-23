@@ -222,6 +222,20 @@
         "season": 1,
         "episode": 31,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/07/Image_Camping_960X600-c.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:e99ec70f:epeisodio-32-58",
+        "title": "Επεισόδιο 32 -",
+        "season": 1,
+        "episode": 32,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/07/Image_Camping_960X600-c.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:e99ec70f:epeisodio-33-53",
+        "title": "Επεισόδιο 33 -",
+        "season": 1,
+        "episode": 33,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/07/Image_Camping_960X600-c.jpg"
       }
     ]
   }

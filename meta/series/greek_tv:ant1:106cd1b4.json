@@ -7,80 +7,73 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:cyez9je6tev3nc732g7qlt9h",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 22/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:tir1nepcr03fmtzkzsk4xhny",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 21/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:nql53bmso6cs3j6aqrd2k83z",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 18/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:qutqh9aeu0h64uru025z8buz",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 17/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:pv4ru4sg6tcbna9r91ra8jj9",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 16/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:w1qwbgqsfalkg1yb0zw1pwz0",
-        "title": "Αποκλειστικό: Ο Νίκος Αλεξανδρής αναλαμβάνει την υπεράσπιση του Χ.Τ. που κατηγορείται ως φυσικός αυτουργός στο διπλό φονικό της Φοινικούντας",
+        "id": "greek_tv:ant1:106cd1b4:itnb43w46m9uek9yp1d3z65b",
+        "title": "Στις Αποκαλύψεις ο υπουργός Υγείας Άδωνις Γεωργιάδης Ο υπουργός Υγείας Άδωνις Γεωργιάδης, μιλάει στις Αποκαλύψεις, μετά τις «βόμβες» Ντίλιαν στη δίκη για...",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:xwn9susvsgebjj5pq1mil63e",
-        "title": "Δίκη για το σκάνδαλο των υποκλοπών: Επικαλείται το υπηρεσιακό απόρρητο ο Κοντολέων και δεν δίνει απαντήσεις",
+        "id": "greek_tv:ant1:106cd1b4:kmxdi8261gph1sgcgbd84s0y",
+        "title": "Δίκη για το σκάνδαλο των υποκλοπών: Όλοι ρωτούσαν και ο Κοντολέων έλεγε «δεν απαντώ» Όλοι ρωτούσαν και ο Κοντολέων έλεγε «δεν απαντώ» επικαλούμενος το απόρρητο.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:ke9uwz1wr4e5fbaol746g10x",
-        "title": "Νέα στοιχεία για το τροχαίο σοκ με τους δύο νεκρούς ανήλικους στην Κεφαλονιά Η λακκούβα και η μοιραία εκτροπή.",
+        "id": "greek_tv:ant1:106cd1b4:cf8lk9y9w8j8n5uu8idqmf2k",
+        "title": "ΑΝΤΕΝΝΑ ΕΙΜΑΣΤΕ ΕΝΑ: 4.808.986 ευρώ για τα παιδιά από τον 2ο Χριστουγεννιάτικο Τηλεμαραθώνιο του ΑΝΤ1 Η δύναμη της προσφοράς συνεχίζεται.",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:iaugpny826699hgv63iopc4d",
-        "title": "Στις Αποκαλύψεις μιλάει μάρτυρας της τραγωδίας με τους δύο ανηλίκους στην Κεφαλονιά",
+        "id": "greek_tv:ant1:106cd1b4:aao7i6fidgg3s8mrv5hvx8yv",
+        "title": "Στις Αποκαλύψεις μιλάει ο πατέρας της 28χρονης Σπυριδούλας που έχασε τη ζωή της στο νοσοκομείο Άρτας πριν από 15 μήνες Πατέρας της 28χρονης Σπυριδούλας: «Μας αποκαλύφθηκαν πράγματα που δεν τιμούν τους γιατρούς».",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:etio93mrbzo39g3hn7c984l5",
-        "title": "Συγκλονίζει ο παππούς του 11χρονου που έχασε τη ζωή του στο τροχαίο-σοκ στην Κεφαλονιά Παππούς του 11χρονου: «Πάει το παιδάκι μου».",
+        "id": "greek_tv:ant1:106cd1b4:xdxp1qulark8mx8pmgjbmj8n",
+        "title": "Η δικηγόρος του Χρ. Σπίρτζη, Αρτεμίσια Παπαδάκη, μιλάει στις Αποκαλύψεις Οι «βόμβες» Ντίλιαν για τη σύνδεση της ΕΥΠ με το predator..",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:ym1zuy8ptu4rhsd1d7bwdljp",
-        "title": "Συγκλονιστική περιγραφή για το τροχαίο-σοκ με τους δύο νεκρούς στην Κεφαλονιά",
+        "id": "greek_tv:ant1:106cd1b4:so61dmr64xfz4rtlzkrflbmz",
+        "title": "Τα στοιχεία που αναζητά ο νέος δικηγόρος του 23χρονου που φέρεται ως φυσικός αυτουργός της δολοφονίας Ο Νίκος Αλεξανδρής, δικηγόρος Χ.Τ., μιλάει στις Αποκαλύψεις.",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:qg760at19q9nyeyrup5ef6uu",
-        "title": "Έγγραφα, φωτογραφίες και ηχητικό μήνυμα προσκόμισε ο Ντίλιαν στη δίκη για τις υποκλοπές «Δεν απαντώ» λέει ο Κοντολέων.",
-        "season": 1,
-        "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       }
     ]

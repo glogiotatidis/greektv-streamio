@@ -8,10 +8,17 @@
     "videos": [
       {
         "id": "greek_tv:skai:d7ca8549:2026-12-04-15",
-        "title": "Επεισόδιο 70",
+        "title": "Studio στις 3 | Β' Κύκλος 04/12/2026",
         "season": 1,
-        "episode": 70,
+        "episode": 3,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_70.jpg"
+      },
+      {
+        "id": "greek_tv:skai:d7ca8549:2026-12-03-15",
+        "title": "Studio στις 3 | Β' Κύκλος 03/12/2026",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_69.jpg"
       },
       {
         "id": "greek_tv:skai:d7ca8549:2026-12-07-15",
@@ -88,6 +95,13 @@
         "title": "Επεισόδιο 81",
         "season": 1,
         "episode": 81,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_81.jpg"
+      },
+      {
+        "id": "greek_tv:skai:d7ca8549:2026-12-22-15",
+        "title": "Επεισόδιο 82",
+        "season": 1,
+        "episode": 82,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/studio_stis_3/2026_2027/studio_stis3_landscape2.jpg"
       }
     ]

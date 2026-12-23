@@ -15,9 +15,9 @@
       },
       {
         "id": "greek_tv:skai:279bb5b0:2026-12-19-19",
-        "title": "Επεισόδιο 119",
+        "title": "19/12/2026",
         "season": 1,
-        "episode": 119,
+        "episode": 19,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/vidou_landscape.jpg"
       },
       {
@@ -32,6 +32,13 @@
         "title": "Επεισόδιο 121",
         "season": 1,
         "episode": 121,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:279bb5b0:2026-12-22-19",
+        "title": "Επεισόδιο 122",
+        "season": 1,
+        "episode": 122,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
       }
     ]

@@ -8,10 +8,17 @@
     "videos": [
       {
         "id": "greek_tv:ert:57e87091:bolei-novibet-league-cup-nikos-samaras-2026-1",
-        "title": "Παναθηναϊκός - Ολυμπιακός | 1ος Τελικός | 16.12.26",
+        "title": "Παναθηναϊκός Α.Ο. - Ολυμπιακός ΣΦΠ ONEX | 1ος Τελικός | 16.12.26",
         "season": 1,
         "episode": 1,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/volley-league-cup-nikos-samaras-2026-2027/vnlcns26ep01-panathinaikos-olympiakos.jpg"
+      },
+      {
+        "id": "greek_tv:ert:57e87091:bolei-novibet-league-cup-nikos-samaras-2026-2",
+        "title": "Ολυμπιακός ΣΦΠ ONEX - Παναθηναϊκός Α.Ο. | 2ος Τελικός | 22.12.26",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/volley-league-cup-nikos-samaras-2026-2027/vnlcns26ep02-olympiacos-panathinaikos.jpg"
       }
     ]
   }

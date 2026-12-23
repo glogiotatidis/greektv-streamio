@@ -257,6 +257,13 @@
         "season": 2,
         "episode": 13,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/force/2026-2027/ls029110-0013-20261215-force.jpg"
+      },
+      {
+        "id": "greek_tv:ert:b4d43cbd:force-75",
+        "title": "Τρίτη 22 Δεκεμβρίου 2026",
+        "season": 2,
+        "episode": 14,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/force/2026-2027/ls029110-0014-20261222-force.jpg"
       }
     ]
   }

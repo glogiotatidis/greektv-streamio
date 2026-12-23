@@ -82,6 +82,20 @@
         "season": 1,
         "episode": 11,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/10/Image_Ntanta_ths_geitonias_960X600-1.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:bf96e796:epeisodio-12-116",
+        "title": "Επεισόδιο 12 -",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/10/Image_Ntanta_ths_geitonias_960X600-1.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:bf96e796:epeisodio-13-116",
+        "title": "Επεισόδιο 13 -",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/10/Image_Ntanta_ths_geitonias_960X600-1.jpg"
       }
     ]
   }

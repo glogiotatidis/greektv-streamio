@@ -7,45 +7,31 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:f2a3f820:2026-12-19-20",
-        "title": "ΣΚΑΪ Αθλητικά by SUPERBET 19/12/2026",
+        "id": "greek_tv:skai:f2a3f820:2026-12-22-20",
+        "title": "ΣΚΑΪ Αθλητικά by SUPERBET 22/12/2026",
         "season": 1,
-        "episode": 19,
+        "episode": 22,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:f2a3f820:2026-12-19-20",
+        "title": "Επεισόδιο 110",
+        "season": 1,
+        "episode": 110,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
       },
       {
         "id": "greek_tv:skai:f2a3f820:2026-12-20-20",
-        "title": "ΣΚΑΪ Αθλητικά by SUPERBET 20/12/2026",
+        "title": "Επεισόδιο 111",
         "season": 1,
-        "episode": 20,
+        "episode": 111,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
       },
       {
         "id": "greek_tv:skai:f2a3f820:2026-12-21-20",
-        "title": "ΣΚΑΪ Αθλητικά by SUPERBET 21/12/2026",
+        "title": "Επεισόδιο 112",
         "season": 1,
-        "episode": 21,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:f2a3f820:2026-12-16-20",
-        "title": "Επεισόδιο 107",
-        "season": 1,
-        "episode": 107,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:f2a3f820:2026-12-17-20",
-        "title": "Επεισόδιο 108",
-        "season": 1,
-        "episode": 108,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:f2a3f820:2026-12-18-20",
-        "title": "Επεισόδιο 109",
-        "season": 1,
-        "episode": 109,
+        "episode": 112,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
       }
     ]

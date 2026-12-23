@@ -26,20 +26,6 @@
         "season": 1,
         "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261216-newsroom.jpg"
-      },
-      {
-        "id": "greek_tv:ert:d8c3b682:news-room-1191",
-        "title": "Τρίτη 15 Δεκεμβρίου 2026",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261215-newsroom.jpg"
-      },
-      {
-        "id": "greek_tv:ert:d8c3b682:news-room-1190",
-        "title": "Δευτέρα 14 Δεκεμβρίου 2026",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/newsroom/20261214-newsroom.jpg"
       }
     ]
   }
