@@ -7,10 +7,17 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/politiki-kouzina/politiki-kouzina-2026-27-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:61453531:politike-kouzina-192",
+        "title": "Τετάρτη 23 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/politiki-kouzina/20261223-politiki-kouzina.jpg"
+      },
+      {
         "id": "greek_tv:ert:61453531:politike-kouzina-191",
         "title": "Τρίτη 22 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/politiki-kouzina/20261222-politiki-kouzina.jpg"
       }
     ]

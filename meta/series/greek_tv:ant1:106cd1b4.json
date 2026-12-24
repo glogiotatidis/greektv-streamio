@@ -7,71 +7,71 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:xgxyu4da2e0hfjk7w6qxlhym",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 23/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:cyez9je6tev3nc732g7qlt9h",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 22/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:tir1nepcr03fmtzkzsk4xhny",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 21/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:nql53bmso6cs3j6aqrd2k83z",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 18/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:qutqh9aeu0h64uru025z8buz",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 17/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:itnb43w46m9uek9yp1d3z65b",
-        "title": "Στις Αποκαλύψεις ο υπουργός Υγείας Άδωνις Γεωργιάδης Ο υπουργός Υγείας Άδωνις Γεωργιάδης, μιλάει στις Αποκαλύψεις, μετά τις «βόμβες» Ντίλιαν στη δίκη για...",
+        "id": "greek_tv:ant1:106cd1b4:cq72hnzaszp79li30k5cq0ij",
+        "title": "Η Ά. Παπαδοπούλου, αναπλ. εκπρόσωπος Τύπου ΕΛ.Α.Σ. και ο Κ. Καραγκούνης, υφ. Εργασίας & Κοινωνικής Ασφάλισης στις Αποκαλύψεις",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:kmxdi8261gph1sgcgbd84s0y",
-        "title": "Δίκη για το σκάνδαλο των υποκλοπών: Όλοι ρωτούσαν και ο Κοντολέων έλεγε «δεν απαντώ» Όλοι ρωτούσαν και ο Κοντολέων έλεγε «δεν απαντώ» επικαλούμενος το απόρρητο.",
+        "id": "greek_tv:ant1:106cd1b4:w10b9poui24x573bta7bd8ac",
+        "title": "Συνελήφθη ο Γρηγόρης Δημητριάδης επειδή αρνήθηκε να καταθέσει στη δίκη για το σκάνδαλο των υποκλοπών",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:cf8lk9y9w8j8n5uu8idqmf2k",
-        "title": "ΑΝΤΕΝΝΑ ΕΙΜΑΣΤΕ ΕΝΑ: 4.808.986 ευρώ για τα παιδιά από τον 2ο Χριστουγεννιάτικο Τηλεμαραθώνιο του ΑΝΤ1 Η δύναμη της προσφοράς συνεχίζεται.",
+        "id": "greek_tv:ant1:106cd1b4:vlezlqe5521c1tyxwjnmq2cc",
+        "title": "Δίκη για το σκάνδαλο των υποκλοπών: Τακτική Κοντολέοντα ακολούθησε και ο Γρηγόρης Δημητριάδης",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:aao7i6fidgg3s8mrv5hvx8yv",
-        "title": "Στις Αποκαλύψεις μιλάει ο πατέρας της 28χρονης Σπυριδούλας που έχασε τη ζωή της στο νοσοκομείο Άρτας πριν από 15 μήνες Πατέρας της 28χρονης Σπυριδούλας: «Μας αποκαλύφθηκαν πράγματα που δεν τιμούν τους γιατρούς».",
+        "id": "greek_tv:ant1:106cd1b4:msiqs6en5uftk4zqukpxvmdr",
+        "title": "Προσωρινό λουκέτο και πρόστιμο στον «σάτυρο» οφθαλμίατρο για αντιποίηση ειδικότητας Ο Χριστόφορος Τζερμιάς, αντιπρόεδρος πειθαρχικού ΙΣΑ – δερματολόγος, μιλάει στις Αποκαλύψεις",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:xdxp1qulark8mx8pmgjbmj8n",
-        "title": "Η δικηγόρος του Χρ. Σπίρτζη, Αρτεμίσια Παπαδάκη, μιλάει στις Αποκαλύψεις Οι «βόμβες» Ντίλιαν για τη σύνδεση της ΕΥΠ με το predator..",
+        "id": "greek_tv:ant1:106cd1b4:qjn4nlownllsegyb0orep8aq",
+        "title": "Για πρώτη φορά η 33χρονη δικηγόρος που κατήγγειλε τον «σάτυρο» οφθαλμίατρο των βορείων προαστίων",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:so61dmr64xfz4rtlzkrflbmz",
-        "title": "Τα στοιχεία που αναζητά ο νέος δικηγόρος του 23χρονου που φέρεται ως φυσικός αυτουργός της δολοφονίας Ο Νίκος Αλεξανδρής, δικηγόρος Χ.Τ., μιλάει στις Αποκαλύψεις.",
+        "id": "greek_tv:ant1:106cd1b4:jh0lnyxkjbl89fqg7z7alt95",
+        "title": "Νέα αναβολή στη δίκη: Παραμένει άφαντος ο «σάτυρος» οφθαλμίατρος των βορείων προαστίων",
         "season": 1,
         "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"

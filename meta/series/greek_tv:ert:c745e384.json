@@ -40,6 +40,13 @@
         "season": 1,
         "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/volleyleague-women-26-27/panionios-thira.jpg"
+      },
+      {
+        "id": "greek_tv:ert:c745e384:volley-league-gunaikon-2026-14",
+        "title": "Α.Ε.Κ. - Παναθηναϊκός Α.Ο. | 11η Αγωνιστική | 23.12.26",
+        "season": 1,
+        "episode": 6,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/volleyleague-women-26-27/20261223-volley-league-gynaikon-aek-pao.jpg"
       }
     ]
   }

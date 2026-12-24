@@ -7,31 +7,38 @@
     "background": "https://files2.app.ertflix.gr/files/sports/soccer-sallas-2026-27/futsalsuperleague26-27-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-12",
+        "title": "ΑΕΚ - ΠΑΟΚ PayspotLabraki | 13η Αγωνιστική | 22.12.26",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20261223-football-sallas-aek-paok.jpg"
+      },
+      {
         "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-11",
         "title": "ΠΑΟΚ PayspotLabraki - Α.Ο. Μινώταυρος | 12η Αγωνιστική | 15.12.26",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/soccersalas26ep11-futsal-paok-minotaros.jpg"
       },
       {
         "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-10",
         "title": "ΑΕΚ - Α.Σ.Ε. Δούκα | 10η Αγωνιστική | 01.12.26",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20261201-podosfairo-sallas-aek-ase-douka.jpg"
       },
       {
         "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-9",
         "title": "Α.Σ.Ε. Δούκα - ΠΑΟΚ PayspotLabraki | 10η Αγωνιστική | 24.11.26",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20261123-podosfairo-sallas-ase-douka-paok.jpg"
       },
       {
         "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-1",
         "title": "Α.Ο. Αθλητικού Οργανισμού Δήμου Κορυδαλλού - Ερμής Ζωγράφου | 1η Αγωνιστική | 22.09.26",
         "season": 1,
-        "episode": 4,
+        "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20260923-podosfairo-salas-koridallos-zografou.jpg"
       }
     ]

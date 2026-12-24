@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:skai:ae347638",
+    "type": "series",
+    "name": "Λευτέρης Παπαδόπουλος: Όλοι Σε Φωνάζαν Αρχηγό",
+    "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2024_2025/papadopoulos_landscape.jpg",
+    "background": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2024_2025/papadopoulos_landscape.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:skai:ae347638:2025-01-01-23",
+        "title": "Επεισόδιο 1",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/psichagogia/2024_2025/papadopoulos_landscape.jpg"
+      }
+    ]
+  }
+}
