@@ -7,39 +7,39 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/live-now/live-now-new/live-now-logo-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:f0b3dec9:live-now-315",
+        "title": "Πέμπτη 24 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261224-live-now.jpg"
+      },
+      {
         "id": "greek_tv:ert:f0b3dec9:live-now-314",
         "title": "Τετάρτη 23 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261223-livenow.jpg"
       },
       {
         "id": "greek_tv:ert:f0b3dec9:live-now-313",
         "title": "Τρίτη 22 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261222-livenow.jpg"
       },
       {
         "id": "greek_tv:ert:f0b3dec9:live-now-312",
         "title": "Δευτέρα 21 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261221-livenow.jpg"
       },
       {
         "id": "greek_tv:ert:f0b3dec9:live-now-311",
         "title": "Παρασκευή 18 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261218-livenow-n.jpg"
-      },
-      {
-        "id": "greek_tv:ert:f0b3dec9:live-now-310",
-        "title": "Πέμπτη 17 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261217-livenow.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/live-now/20261218-livenow-n.jpg"
       }
     ]
   }

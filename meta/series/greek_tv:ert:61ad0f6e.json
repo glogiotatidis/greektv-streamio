@@ -110,6 +110,13 @@
         "season": 1,
         "episode": 15,
         "thumbnail": "https://files2.app.ertflix.gr/files/ellinikes-seires/to-teleutaio-nisi/ps056147-0015-to-teleutaio-nisi-s01-ep15-anaxoriseis.jpg"
+      },
+      {
+        "id": "greek_tv:ert:61ad0f6e:to-teleutaio-nesi-17",
+        "title": "Το Φιλί",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://files2.app.ertflix.gr/files/ellinikes-seires/to-teleutaio-nisi/ps056147-0016-to-teleutaio-nisi-s01-ep16-to-fili.jpg"
       }
     ]
   }

@@ -6671,64 +6671,64 @@
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       },
       {
-        "id": "greek_tv:alpha_tv:c4903473:686993-15-04-26",
-        "title": "15/04/26",
-        "season": 1,
-        "episode": 953,
-        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
-      },
-      {
         "id": "greek_tv:alpha_tv:c4903473:688509-20-04-26",
         "title": "20/04/26",
         "season": 1,
-        "episode": 954,
+        "episode": 953,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       },
       {
         "id": "greek_tv:alpha_tv:c4903473:689025-21-04-26",
         "title": "21-04-26",
         "season": 1,
-        "episode": 955,
+        "episode": 954,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       },
       {
         "id": "greek_tv:alpha_tv:c4903473:689517-22-04-26",
         "title": "22/04/26",
         "season": 1,
-        "episode": 956,
+        "episode": 955,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       },
       {
         "id": "greek_tv:alpha_tv:c4903473:690793-24-04-26",
         "title": "24-04-26",
         "season": 1,
-        "episode": 957,
+        "episode": 956,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       },
       {
         "id": "greek_tv:alpha_tv:c4903473:692095-27-04-26",
         "title": "27-04-26",
         "season": 1,
-        "episode": 958,
+        "episode": 957,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       },
       {
         "id": "greek_tv:alpha_tv:c4903473:692667-28-04-26",
         "title": "28-04-26",
         "season": 1,
-        "episode": 959,
+        "episode": 958,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       },
       {
         "id": "greek_tv:alpha_tv:c4903473:693246-29-04-26",
         "title": "29-04-26",
         "season": 1,
-        "episode": 960,
+        "episode": 959,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       },
       {
         "id": "greek_tv:alpha_tv:c4903473:693799-30-04-26",
         "title": "30-04-26",
+        "season": 1,
+        "episode": 960,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:c4903473:697269-08-05-26",
+        "title": "08-05-26",
         "season": 1,
         "episode": 961,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
@@ -7564,6 +7564,13 @@
         "title": "22/12/26",
         "season": 1,
         "episode": 1080,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:c4903473:813065-24-12-26-3",
+        "title": "24/12/26",
+        "season": 1,
+        "episode": 1081,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2021/09/alphatv-show-super-katerina-2026-2027-cover-horizontal-1.jpg"
       }
     ]

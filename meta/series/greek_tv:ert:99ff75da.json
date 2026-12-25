@@ -208,6 +208,13 @@
         "season": 2,
         "episode": 9,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/praim/ls029113-0009-20261209-prime.jpg"
+      },
+      {
+        "id": "greek_tv:ert:99ff75da:praim-28",
+        "title": "Τετάρτη 23 Δεκεμβρίου 2026",
+        "season": 2,
+        "episode": 10,
+        "thumbnail": "https://files2.app.ertflix.gr/files/prime/20261223-praim.jpg"
       }
     ]
   }

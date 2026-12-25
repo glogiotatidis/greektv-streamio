@@ -8,16 +8,16 @@
     "videos": [
       {
         "id": "greek_tv:skai:e8d3cfe5:2026-12-21-09",
-        "title": "Επεισόδιο 86",
+        "title": "21/12/2026",
         "season": 1,
-        "episode": 86,
+        "episode": 21,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/atairiastoi_landscape_1.jpg"
       },
       {
         "id": "greek_tv:skai:e8d3cfe5:2026-12-22-09",
-        "title": "Επεισόδιο 87",
+        "title": "22/12/2026",
         "season": 1,
-        "episode": 87,
+        "episode": 22,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/atairiastoi_landscape_1.jpg"
       },
       {
@@ -25,6 +25,20 @@
         "title": "Επεισόδιο 88",
         "season": 1,
         "episode": 88,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/atairiastoi_landscape_1.jpg"
+      },
+      {
+        "id": "greek_tv:skai:e8d3cfe5:2026-12-24-09",
+        "title": "Επεισόδιο 89",
+        "season": 1,
+        "episode": 89,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/atairiastoi_landscape_1.jpg"
+      },
+      {
+        "id": "greek_tv:skai:e8d3cfe5:2026-12-25-09",
+        "title": "Επεισόδιο 90",
+        "season": 1,
+        "episode": 90,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/atairiastoi_landscape_1.jpg"
       }
     ]

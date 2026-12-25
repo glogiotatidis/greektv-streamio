@@ -7,25 +7,18 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:279bb5b0:2026-12-21-19",
-        "title": "Επεισόδιο 121",
-        "season": 1,
-        "episode": 121,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:279bb5b0:2026-12-22-19",
-        "title": "Επεισόδιο 122",
-        "season": 1,
-        "episode": 122,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:279bb5b0:2026-12-23-19",
         "title": "Επεισόδιο 123",
         "season": 1,
         "episode": 123,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:279bb5b0:2026-12-24-19",
+        "title": "Επεισόδιο 124",
+        "season": 1,
+        "episode": 124,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
       }
     ]
   }

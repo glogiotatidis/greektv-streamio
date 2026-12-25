@@ -7,101 +7,80 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:fa9db4c2:uhpb7y7v2zf9a6ehufwcj1d8",
+        "title": "ΤΟ ΠΡΩΙΝΟ - 24/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:zibjj3dkw2gybv4moqezbwez",
+        "title": "Μόδα – Το Πρωινό – 24/12/2026 Προτάσεις μόδας από το Πρωινό.",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
         "id": "greek_tv:ant1:fa9db4c2:g3kxt6inen8uocy44e18w6ol",
         "title": "ΤΟ ΠΡΩΙΝΟ - 23/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:dogpgguyl0ygdiultgnp2acv",
         "title": "ΤΟ ΠΡΩΙΝΟ - 22/12/2026",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:hru83sr72plzpua2jat6ussx",
-        "title": "ΤΟ ΠΡΩΙΝΟ - 21/12/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:u8o603nl9qxejw9t531j9aqo",
-        "title": "ΤΟ ΠΡΩΙΝΟ - 18/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:nu4ozzegae6v5112jkijed8u",
-        "title": "Υπόθεση Υποκλοπών: Ο Δημητριάδης επικαλείται εχεμύθεια και ο πρόεδρος αντιδρά - Το Πρωινό - 23/12/2026 Το δικαστήριο ζήτησε στον Δημητριάδη να μην απομακρυνθεί.",
+        "id": "greek_tv:ant1:fa9db4c2:rmyduhzofpv89encx6wq2nzp",
+        "title": "Ι. Καλλιμάνη: \"Ο Άγιος Βασίλης θέλω να μη μου πάρει τίποτα\" - Το Πρωινό - 24/12/2026 Ι. Καλλιμάνη: \"Ο Άγιος Βασίλης θέλω να μη μου πάρει τίποτα, ας μη μου φέρει κάτι\".",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:b2p6275pyj166zueg5lgbpr8",
-        "title": "Υπόθεση υποκλοπών: Ο Πάνος Καμμένος μιλάει στο Πρωινό - 23/12/2026 Π. Καμμένος: \"Όταν ήμουν υπουργός ζήτησα να με παρακολουθούν από την ΕΥΠ για την δική μου...",
+        "id": "greek_tv:ant1:fa9db4c2:sepwf6wa1uavyqehizw36p5e",
+        "title": "Μ. Μαγγίρα: \"Τα Χριστούγεννα δεν ήταν ποτέ η αγαπημένη μου γιορτή\" - Το Πρωινό - 24/12/2026 Η Ματθίλδη Μαγγίρα μιλάει στο Πρωινό.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:ft2aucl6e8dipj0uxj54qia3",
-        "title": "Tι καιρό θα κάνει τα Χριστούγεννα - Το Πρωινό - 23/12/2026",
+        "id": "greek_tv:ant1:fa9db4c2:k90svvr6wa9i246a1qqrv307",
+        "title": "Ελ. Χαραλαμπούδη: \"Θέλω να αφήσω πίσω μου την τοξικότητα\" - Το Πρωινό - 24/12/2026 Ελ. Χαραλαμπούδη: \"Θέλω να αφήσω πίσω μου την τοξικότητα. Υπάρχει παντού και τη δέχομαι και εγώ\".",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:boxm2h9dn4fvqouyk4t778ry",
-        "title": "Το τελευταίο αντίο στον Γιάννη Λοβέρδο - Το Πρωινό - 23/12/2026 Έφτασε η σορός στον Ιερό Ναό Ευαγγελίστριας στο Περιστέρι.",
+        "id": "greek_tv:ant1:fa9db4c2:tl158kpn4o6aaxmga1naf1ld",
+        "title": "Τ. Κανελλόπουλος: Γιατί όλο και περισσότερα παιδιά φοράνε γυαλιά - Το Πρωινό - 24/12/2026 Τι πρέπει να προσέξουν οι γονείς.",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:bya24eyazjdk5bddc21eibka",
-        "title": "Μ. Αντωνά: \"Δεν είχα χρόνο να προετοιμαστώ για την απώλεια της μαμάς μου\" - Το Πρωινό - 23/12/2026 Μ. Αντωνά: \"Δεν είχα χρόνο να προετοιμαστώ για την απώλεια της μαμάς μου, ήταν τόσο γρήγορο που δεν...",
+        "id": "greek_tv:ant1:fa9db4c2:p6kaqbz6mv7z52c6n36wz894",
+        "title": "Ο Αντύπας καλεσμένος στο Πρωινό - 24/12/2026 Ο Αντύπας σε μια εφ' όλης της ύλης συνέντευξη στο Πρωινό.",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:xhqfe34kpjufjmwqwvrsw4bp",
-        "title": "Κηδεία Γ. Λοβέρδου: Έφτασε η οικογένεια στον Ναό της Ευαγγελίστριας στο Περιστέρι - Το Πρωινό - 23/12/2026",
+        "id": "greek_tv:ant1:fa9db4c2:hqiwqk9fkk57b69xtddsomce",
+        "title": "Η Ματίνα Παγώνη στο Πρωινό - 24/12/2026 Η Ματίνα Παγώνη σε μια εφ' όλης της ύλης συνέντευξη στο Πρωινό.",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:ziyn3xchdklv56ocs2bryhv3",
-        "title": "Η Κατερίνα Παπουτσάκη καλεσμένη στο Πρωινό - 22/12/2026 Η Κατερίνα Παπουτσάκη σε μια εφ'όλης της ύλης συνέντευξη στο Πρωινό.",
-        "season": 1,
-        "episode": 11,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:poviqe004ilujg4v6wbyf6bc",
-        "title": "Μόδα – Το Πρωινό – 23/12/2026 Προτάσεις μόδας από το Πρωινό.",
-        "season": 1,
-        "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:hr4zg09z4iq95f3bdj7l3176",
         "title": "Chicken bbq pizza - Το Πρωινό - 22/12/2026 O Αλέξανδρος Παπανδρέου μας ετοιμάζει chicken bbq pizza.",
         "season": 1,
-        "episode": 13,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:xvs3vrdpr7dhcohplk1vr04p",
-        "title": "Το Πρωινό - Παραμονή Χριστουγέννων στις 09:50",
-        "season": 1,
-        "episode": 14,
+        "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       }
     ]

@@ -7,71 +7,71 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:4c6ac268:qvnsm2ov6ft9h1zv140ce8bv",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 24/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
         "id": "greek_tv:ant1:4c6ac268:q8dl93m6pamhro3j717dp4sd",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 23/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:uewa17337av3809hgdkms46q",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 22/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:d0y81cc0zrb2b6sru7vvgx5x",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 21/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:4c6ac268:trzrlftgrge5yybpjwaqjmoo",
-        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 18/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:s8pzrhg6x9l6gg2tnt7mj0h8",
-        "title": "Τι δήλωσε ο Γρηγόρης Δημητριάδης από την Ευελπίδων - Καλημέρα Ελλάδα - 23/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:kbtxkgxwe2b2di7q5dqkflos",
+        "title": "Υπόθεση υποκλοπών: Νέα στοιχεία για μία θυελλώδη δίκη - Καλημέρα Ελλάδα - 24/12/2026 Ο Σπύρος Καρανικόλας, νομικός-στέλεχος ΝΔ, ο Θεόδωρος Μαντάς, ποινικολόγος και ο Τάσος Τέλλογλου,...",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:xt606q8ve73h9sovrbnwgy94",
-        "title": "Υποκλοπές: Στην Ευελπίδων ο πρόεδρος του ΠΑΣΟΚ, Νίκος Ανδρουλάκης - Καλημέρα Ελλάδα - 23/12/2026 Ν. Ανδρουλάκης: \"Άλλοι μπάινουν από την πίσω πόρτα στα δικαστήρια\".",
+        "id": "greek_tv:ant1:4c6ac268:gf2y3rsdq4zp22rpo1vyvy5v",
+        "title": "Χριστούγεννα: Με τι καιρό θα γιορτάσουμε - Καλημέρα Ελλάδα - 24/12/2026",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:pm5xuw1l6099kjbjnavsieri",
-        "title": "Τι σημαίνει το 5% ως όριο εισόδου στη Βουλή - Καλημέρα Ελλάδα - 23/12/2026 Πόσες έδρες έχει κάθε κόμμα και τι θα αλλάξει με το 5%",
+        "id": "greek_tv:ant1:4c6ac268:rnx9xrkmgod9yechdpj4phdt",
+        "title": "Ξηροί καρποί: Τι πρέπει να προσέχουμε σε τιμή και ποιότητα - Καλημέρα Ελλάδα - 24/12/2026 Ο Κωνσταντίνος Μπαλαμούτσος, ιδιοκτήτης βιοτεχνίας ξηρών καρπών, μιλάει στο Καλημέρα Ελλάδα.",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:cgl2j2pdm507b56qfgcmo6ee",
-        "title": "Υπόθεση υποκλοπών: Ο Σάκης Κεχαγιόγλου, ποινικολόγος, μιλάει στο Καλημέρα Ελλάδα - 23/12/2026 Σ. Κεχαγιόγλου: \"Κανένας δεν είναι προδότης σε αυτόν τον τόπο.\"",
+        "id": "greek_tv:ant1:4c6ac268:j2kbfksojicn065rbvufve9u",
+        "title": "Τα κάλαντα των Χριστουγέννων στο πλατό του Καλημέρα Ελλάδα - 24/12/2026",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:l7kcsjeo1mjfv90fxc0e11f7",
-        "title": "Τι συμβαίνει με τα \"καρτέλ\" στις σχολικές εκδρομές - Πρόστιμα 3,18 εκατ. σε 11 πρακτορεία - Καλημέρα Ελλάδα - 23/12/2026 Ο Δ. Οικονόμου, ταξιδιωτικός πράκτορας, μιλάει στο Καλημέρα Ελλάδα.",
+        "id": "greek_tv:ant1:4c6ac268:mwsnuy8bugviqf59gnrh1unn",
+        "title": "Στις φλόγες το Κίεβο από νέο ρωσικό χτύπημα - Καλημέρα Ελλάδα - 24/12/2026 Λίγο πριν την εκεχειρία των Χριστουγέννων.",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:zqi5ra9ohs92otgqp8qhlzkd",
-        "title": "Μετά τα αλκοτέστ έρχονται... ναρκοτέστ - Καλημέρα Ελλάδα - 23/12/2026 Η Κωνσταντία Δημογλίδου, εκπρόσωπος Τύπου της ΕΛ.ΑΣ., μιλάει στο Καλημέρα Ελλάδα.",
+        "id": "greek_tv:ant1:4c6ac268:btrrsgwtdon2tul5q6d6td33",
+        "title": "Κάλαντα από το Μουσικό Σχολείο στο Ίλιον - Καλημέρα Ελλάδα - 24/12/2026 Χριστός γεννάται σήμερον, εν Βηθλεέμ τη πόλη.",
         "season": 1,
         "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"

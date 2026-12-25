@@ -49,17 +49,24 @@
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       },
       {
+        "id": "greek_tv:ant1:6b71e430:bmpeuzfy5b1sjb3k8ezsuke7",
+        "title": "Ντέρτι: Όλη η ιστορία σε 5 τηλεταινίες - Από Δευτέρα 11/01 στις 23:00",
+        "season": 1,
+        "episode": 42,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
+      },
+      {
         "id": "greek_tv:ant1:6b71e430:dv4zowgv4wvr8gtx2n385bwv",
         "title": "Ντέρτι - Νέα επεισόδια τον Ιανουάριο",
         "season": 1,
-        "episode": 42,
+        "episode": 43,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       },
       {
         "id": "greek_tv:ant1:6b71e430:fenus1gilbomjqazvwbggd7a",
         "title": "Κρίνο και Αγκάθι – Ντέρτι: Όλα τα επεισόδια διαθέσιμα σε antenna.gr & ANT1 Hybrid Όλα τα επεισόδια της αγαπημένης σου σειράς, διαθέσιμα τώρα σε antenna.gr + ANT1 Hybrid",
         "season": 1,
-        "episode": 43,
+        "episode": 44,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Nterti_1920x780_JAN_27_EPS_V2_9b67e9416f.jpg"
       }
     ]

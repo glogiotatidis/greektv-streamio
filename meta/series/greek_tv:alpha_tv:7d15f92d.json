@@ -600,6 +600,20 @@
         "season": 7,
         "episode": 14,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/03/alphaty-series-to-soi-sou-cover-horozontal-hp-3.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:7d15f92d:812370-s7-epeisodio-15",
+        "title": "Σ7 – ΕΠΕΙΣΟΔΙΟ 15",
+        "season": 7,
+        "episode": 15,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/03/alphaty-series-to-soi-sou-cover-horozontal-hp-3.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:7d15f92d:812373-s7-epeisodio-16",
+        "title": "Σ7 – ΕΠΕΙΣΟΔΙΟ 16",
+        "season": 7,
+        "episode": 16,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/03/alphaty-series-to-soi-sou-cover-horozontal-hp-3.jpg"
       }
     ]
   }

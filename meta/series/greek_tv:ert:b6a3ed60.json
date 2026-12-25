@@ -28,17 +28,10 @@
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20261201-podosfairo-sallas-aek-ase-douka.jpg"
       },
       {
-        "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-9",
-        "title": "Α.Σ.Ε. Δούκα - ΠΑΟΚ PayspotLabraki | 10η Αγωνιστική | 24.11.26",
-        "season": 1,
-        "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20261123-podosfairo-sallas-ase-douka-paok.jpg"
-      },
-      {
         "id": "greek_tv:ert:b6a3ed60:podosphairo-salas-a-ethnike-2026-1",
         "title": "Α.Ο. Αθλητικού Οργανισμού Δήμου Κορυδαλλού - Ερμής Ζωγράφου | 1η Αγωνιστική | 22.09.26",
         "season": 1,
-        "episode": 5,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/sports/podosfairo-salas/20260923-podosfairo-salas-koridallos-zografou.jpg"
       }
     ]

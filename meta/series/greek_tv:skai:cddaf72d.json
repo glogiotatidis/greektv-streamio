@@ -7,6 +7,20 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg",
     "videos": [
       {
+        "id": "greek_tv:skai:cddaf72d:2026-12-24-18",
+        "title": "24/12/2026",
+        "season": 1,
+        "episode": 24,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:cddaf72d:2026-12-25-18",
+        "title": "25/12/2026",
+        "season": 1,
+        "episode": 25,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/logos/2025_2026/noimatiki_new_landscape.jpg"
+      },
+      {
         "id": "greek_tv:skai:cddaf72d:2026-12-17-18",
         "title": "Επεισόδιο 116",
         "season": 1,

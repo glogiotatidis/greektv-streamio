@@ -7,39 +7,46 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/syndeseisnl-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:932eca03:sundeseis-1408",
+        "title": "Παρασκευή 25 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261225-syndeseis.jpg"
+      },
+      {
+        "id": "greek_tv:ert:932eca03:sundeseis-1407",
+        "title": "Πέμπτη 24 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 2,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/2026124-syndeseis.jpg"
+      },
+      {
         "id": "greek_tv:ert:932eca03:sundeseis-1406",
         "title": "Τετάρτη 23 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261223-syndeseis.jpg"
       },
       {
         "id": "greek_tv:ert:932eca03:sundeseis-1405",
         "title": "Τρίτη 22 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261222-syndeseis.jpg"
       },
       {
         "id": "greek_tv:ert:932eca03:sundeseis-1404",
         "title": "Δευτέρα 21 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 5,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261221-syndeseis.jpg"
       },
       {
         "id": "greek_tv:ert:932eca03:sundeseis-1403",
         "title": "Παρασκευή 18 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 4,
+        "episode": 6,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261218-syndeseis-n.jpg"
-      },
-      {
-        "id": "greek_tv:ert:932eca03:sundeseis-1402",
-        "title": "Πέμπτη 17 Δεκεμβρίου 2026",
-        "season": 1,
-        "episode": 5,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/syndeseis-2025-2026/20261217-syndeseis.jpg"
       }
     ]
   }

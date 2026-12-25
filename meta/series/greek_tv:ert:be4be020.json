@@ -558,6 +558,13 @@
         "season": 5,
         "episode": 4,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/365stigmes/season-05/ps058451-0004-365-stigmes-ta-narkotika-ton-parti.png"
+      },
+      {
+        "id": "greek_tv:ert:be4be020:365-stigmes-80",
+        "title": "Οι Έλληνες της Σωζόπολης στη Βουλγαρία | 24.12.26",
+        "season": 5,
+        "episode": 5,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/365stigmes/ps058451-0005-365-stigmes-oi-ellines-tis-swzopolis.jpg"
       }
     ]
   }

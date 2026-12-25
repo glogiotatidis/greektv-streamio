@@ -175,66 +175,80 @@
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
+        "id": "greek_tv:mega_tv:538e4c9e:deadlift",
+        "title": "Deadlift -",
+        "season": 1,
+        "episode": 25,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
+      },
+      {
+        "id": "greek_tv:mega_tv:538e4c9e:o-pinakas",
+        "title": "Ο Πίνακας -",
+        "season": 1,
+        "episode": 26,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
+      },
+      {
         "id": "greek_tv:mega_tv:538e4c9e:enoikiazetai",
         "title": "Ενοικιάζεται -",
         "season": 1,
-        "episode": 25,
+        "episode": 27,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:alla-aytoi-eiste",
         "title": "Αλλά Αυτοί Είστε -",
         "season": 1,
-        "episode": 26,
+        "episode": 28,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:romperto-tsouko",
         "title": "Ρομπέρτο Τσούκο -",
         "season": 1,
-        "episode": 27,
+        "episode": 29,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:o-emporos-tis-venetias",
         "title": "Ο ‘Εμπορος Της Βενετίας -",
         "season": 1,
-        "episode": 28,
+        "episode": 30,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:nox",
         "title": "NOX -",
         "season": 1,
-        "episode": 29,
+        "episode": 31,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:seksoualikes-neyroseis",
         "title": "Οι Σεξουαλικές Νευρώσεις των Γονιών Μας -",
         "season": 1,
-        "episode": 30,
+        "episode": 32,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:sosmenos",
         "title": "Σωσμένος -",
         "season": 1,
-        "episode": 31,
+        "episode": 33,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:o-thanatos-kai-i-kori",
         "title": "Ο Θάνατος και η Κόρη -",
         "season": 1,
-        "episode": 32,
+        "episode": 34,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       },
       {
         "id": "greek_tv:mega_tv:538e4c9e:theama",
         "title": "THEAMA -",
         "season": 1,
-        "episode": 33,
+        "episode": 35,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2019/06/megaZin-1.jpg"
       }
     ]
