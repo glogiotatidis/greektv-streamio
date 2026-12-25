@@ -1,10 +1,10 @@
 {
   "metas": [
     {
-      "id": "greek_tv:star_channel:b3791b03",
+      "id": "greek_tv:star_channel:0ed4c8f3",
       "type": "series",
-      "name": "ΤΟ ΜΠΕΡΔΕΜΑ",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/to_mperdema/to_mperdema-1903x650a.jpg"
+      "name": "ΤΑ ΦΑΝΤΑΣΜΑΤΑ",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/ta_fantasmata/final/fantasmata-1920x1080-final.jpg"
     },
     {
       "id": "greek_tv:star_channel:17bfa241",
@@ -43,16 +43,16 @@
       "poster": "https://www.star.gr/tv/images/640x360/2/jpg/files/Arena_1920x1004_logo_b.jpg"
     },
     {
-      "id": "greek_tv:star_channel:3f92c17e",
+      "id": "greek_tv:star_channel:b3791b03",
       "type": "series",
-      "name": "ΜΑΥΡΟΙ ΠΙΝΑΚΕΣ",
-      "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/mavroi_pinakes/temp/mavroi_pinakes-1920x1080-temp.png"
+      "name": "ΤΟ ΜΠΕΡΔΕΜΑ",
+      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/to_mperdema/to_mperdema-1903x650a.jpg"
     },
     {
-      "id": "greek_tv:star_channel:0ed4c8f3",
+      "id": "greek_tv:star_channel:4922bd32",
       "type": "series",
-      "name": "ΤΑ ΦΑΝΤΑΣΜΑΤΑ",
-      "poster": "https://www.star.gr/tv/images/640x360/jpg/files/seires/ta_fantasmata/final/fantasmata-1920x1080-final.jpg"
+      "name": "1% CLUB",
+      "poster": "https://www.star.gr/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png"
     },
     {
       "id": "greek_tv:star_channel:cc3be537",
@@ -91,10 +91,10 @@
       "poster": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
     },
     {
-      "id": "greek_tv:star_channel:4922bd32",
+      "id": "greek_tv:star_channel:3f92c17e",
       "type": "series",
-      "name": "1% CLUB",
-      "poster": "https://www.star.gr/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png"
+      "name": "ΜΑΥΡΟΙ ΠΙΝΑΚΕΣ",
+      "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/mavroi_pinakes/temp/mavroi_pinakes-1920x1080-temp.png"
     },
     {
       "id": "greek_tv:star_channel:d347ead7",

@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "greek_tv:skai:7bb6ae88",
+      "type": "series",
+      "name": "Οι Πανθέοι",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/seires/pantheoir-landscape-new.jpg"
+    },
+    {
       "id": "greek_tv:skai:fe1f7d2c",
       "type": "series",
       "name": "Μπλε Ώρες",
@@ -17,12 +23,6 @@
       "type": "series",
       "name": "Τότε και Τώρα",
       "poster": "https://media.skaitv.gr/images/1280/0/files/tote_vs_tora/2026_2027/tote_kai_twra_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:7bb6ae88",
-      "type": "series",
-      "name": "Οι Πανθέοι",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/seires/pantheoir-landscape-new.jpg"
     },
     {
       "id": "greek_tv:skai:0bf68800",
@@ -127,10 +127,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/pet_stories/logos/pet_landscapejpg.jpg"
     },
     {
-      "id": "greek_tv:skai:2cee31b6",
+      "id": "greek_tv:skai:1b429fbc",
       "type": "series",
-      "name": "Πρωταγωνιστές",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/protagonistes/2026_2027/prwtagwnistes1_landscape.jpg"
+      "name": "Ποιος Είσαι Τελικά;",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2025_2026/poios_eisai_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:404a758a",
@@ -169,16 +169,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/psyxagwgia_2/oragiafagito2.jpg"
     },
     {
+      "id": "greek_tv:skai:2cee31b6",
+      "type": "series",
+      "name": "Πρωταγωνιστές",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/protagonistes/2026_2027/prwtagwnistes1_landscape.jpg"
+    },
+    {
       "id": "greek_tv:skai:d1def1ef",
       "type": "series",
       "name": "Prime Time",
       "poster": "https://media.skaitv.gr/images/1280/0/files/prime_time/2026_2027/prime_time_s3_landscape.jpg"
-    },
-    {
-      "id": "greek_tv:skai:1b429fbc",
-      "type": "series",
-      "name": "Ποιος Είσαι Τελικά;",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2025_2026/poios_eisai_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:161b6c19",
@@ -199,16 +199,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/mazw_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:5742ed47",
-      "type": "series",
-      "name": "Πρόσφυγες 1922: Η Ζωή Μετά",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/prosfyges_land.jpg"
-    },
-    {
       "id": "greek_tv:skai:383e7fb3",
       "type": "series",
       "name": "Στο Χιλιοστό",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/xiliosto/sto_xiliosto_new_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:bedc1e66",
+      "type": "series",
+      "name": "Φάκελος 17Ν",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
     },
     {
       "id": "greek_tv:skai:f26d1a38",
@@ -241,22 +241,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/new_kypros1.jpg"
     },
     {
-      "id": "greek_tv:skai:7f261c6c",
-      "type": "series",
-      "name": "Καταστροφές και Θρίαμβοι",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/new_katastrofes_land.jpg"
-    },
-    {
       "id": "greek_tv:skai:8ff8641b",
       "type": "series",
       "name": "Μικρά Ασία",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/mikrasia.jpg"
     },
     {
-      "id": "greek_tv:skai:bedc1e66",
+      "id": "greek_tv:skai:5742ed47",
       "type": "series",
-      "name": "Φάκελος 17Ν",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/fakelos_17n/fakelos_17n_landscale.jpg"
+      "name": "Πρόσφυγες 1922: Η Ζωή Μετά",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/prosfyges_land.jpg"
     },
     {
       "id": "greek_tv:skai:98d56255",
@@ -275,6 +269,12 @@
       "type": "series",
       "name": "The Presidents",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/presidents/presidents_landscape.jpg"
+    },
+    {
+      "id": "greek_tv:skai:7f261c6c",
+      "type": "series",
+      "name": "Καταστροφές και Θρίαμβοι",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/new_katastrofes_land.jpg"
     },
     {
       "id": "greek_tv:skai:279bb5b0",
@@ -307,10 +307,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/logos/2025_2026/athlitika_sb_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:05ca6b09",
+      "id": "greek_tv:skai:303e1052",
       "type": "series",
-      "name": "Σήμερα",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/simera_landscape_1.jpg"
+      "name": "Δράσεις από το Ίδρυμα Vodafone",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2025_2026/vodafone.jpg"
     },
     {
       "id": "greek_tv:skai:e8d3cfe5",
@@ -355,16 +355,16 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2025_2026/extra_ekpompes/european_commission_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:303e1052",
-      "type": "series",
-      "name": "Δράσεις από το Ίδρυμα Vodafone",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2025_2026/vodafone.jpg"
-    },
-    {
       "id": "greek_tv:skai:582e1281",
       "type": "series",
       "name": "ALZHEIMER ΜΙΛΑΜΕ ΑΝΟΙΧΤΑ",
       "poster": "https://media.skaitv.gr/images/1280/0/files/1/TV%20%20Photo%20archive/tv_photos_980_400/enimerwsi/24-7_1080x1080_alzheimer2_1280x720.jpg"
+    },
+    {
+      "id": "greek_tv:skai:05ca6b09",
+      "type": "series",
+      "name": "Σήμερα",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/enimerosi/2026_2027/simera_landscape_1.jpg"
     },
     {
       "id": "greek_tv:skai:91f3bebb",

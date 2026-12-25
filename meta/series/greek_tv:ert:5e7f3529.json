@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:ert:5e7f3529",
+    "type": "series",
+    "name": "#Παρέα",
+    "poster": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/parea-26-ertflix-img.jpg",
+    "background": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/parea-26-hbbtv-bg.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ert:5e7f3529:parea-86",
+        "title": "Μια Μαγική, Γιορτινή Συνάντηση την Παραμονή των Χριστουγέννων",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/ps058530-0010-parea-eortastiko-xristougennon-2026.jpg"
+      }
+    ]
+  }
+}
