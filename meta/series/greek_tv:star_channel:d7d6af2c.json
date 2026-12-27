@@ -7,52 +7,31 @@
     "background": "https://www.star.gr/tv/images/640x360/1/jpg/files/Masa_and_the_Bear_1920x1004.jpg",
     "videos": [
       {
-        "id": "greek_tv:star_channel:d7d6af2c:treat-the-greed",
-        "title": "12/12/2026",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/1/jpg/files/Masa_and_the_Bear_1920x1004.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:d7d6af2c:rent-a-goat",
-        "title": "12/12/2026",
-        "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/1/jpg/files/Masa_and_the_Bear_1920x1004.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:d7d6af2c:bunny-sitters",
-        "title": "12/12/2026",
-        "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/1/jpg/files/Masa_and_the_Bear_1920x1004.jpg"
-      },
-      {
         "id": "greek_tv:star_channel:d7d6af2c:follow-the-white-rabbit",
         "title": "19/12/2026",
         "season": 1,
-        "episode": 4,
+        "episode": 1,
         "thumbnail": "https://www.star.gr/tv/images/640x360/1/jpg/files/Masa_and_the_Bear_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:d7d6af2c:wonder-oven",
         "title": "19/12/2026",
         "season": 1,
-        "episode": 5,
+        "episode": 2,
         "thumbnail": "https://www.star.gr/tv/images/640x360/1/jpg/files/Masa_and_the_Bear_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:d7d6af2c:fancy-meeting-you-here",
         "title": "19/12/2026",
         "season": 1,
-        "episode": 6,
+        "episode": 3,
         "thumbnail": "https://www.star.gr/tv/images/640x360/1/jpg/files/Masa_and_the_Bear_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:d7d6af2c:letter-to-santa",
         "title": "25/12/2026",
         "season": 1,
-        "episode": 7,
+        "episode": 4,
         "thumbnail": "https://www.star.gr/tv/images/640x360/1/jpg/files/Masa_and_the_Bear_1920x1004.jpg"
       }
     ]

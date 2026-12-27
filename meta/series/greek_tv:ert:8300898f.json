@@ -537,6 +537,13 @@
         "season": 2,
         "episode": 14,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261219-mindzet.jpg"
+      },
+      {
+        "id": "greek_tv:ert:8300898f:mindzet-79",
+        "title": "Xmas Edition | 26.12.26",
+        "season": 2,
+        "episode": 15,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/mindzet-xristoygenniatiko-26122026.jpg"
       }
     ]
   }
