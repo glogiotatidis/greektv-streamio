@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "greek_tv:ert:663b2d6f",
+      "type": "series",
+      "name": "Νωρίς - Νωρίς",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/noris-noris/2026-2027-noris-noris-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:8f5d2f8e",
       "type": "series",
       "name": "Προσωπικές Διαδρομές",
@@ -145,16 +151,10 @@
       "poster": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/2026-2027-gfx/meramexrwma-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:663b2d6f",
+      "id": "greek_tv:ert:858120ab",
       "type": "series",
-      "name": "Νωρίς - Νωρίς",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/noris-noris/2026-2027-noris-noris-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:3ab63262",
-      "type": "series",
-      "name": "Off the Record",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/off-the-record-ertflix-poster.jpg"
+      "name": "Γιορτινές Ιστορίες",
+      "poster": "https://files2.app.ertflix.gr/files/ert-thimatai/giortines-istoriea/giortines-istories-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:99ff75da",
@@ -205,16 +205,16 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/volley-league-cup-nikos-samaras-2026-2027/novibet-league-cup-andron-nikos-samaras-2026-27-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:858120ab",
-      "type": "series",
-      "name": "Γιορτινές Ιστορίες",
-      "poster": "https://files2.app.ertflix.gr/files/ert-thimatai/giortines-istoriea/giortines-istories-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:a37db29d",
       "type": "series",
       "name": "Ευθέως",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/eutheos/eythews-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:3ab63262",
+      "type": "series",
+      "name": "Off the Record",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/off-the-record-ertflix-poster.jpg"
     },
     {
       "id": "greek_tv:ert:890d264d",
