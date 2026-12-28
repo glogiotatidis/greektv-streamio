@@ -341,6 +341,13 @@
         "season": 3,
         "episode": 11,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/oti-axizei-new/ps058445-0010-oti-axizei-s03-ep11-thasos.jpg"
+      },
+      {
+        "id": "greek_tv:ert:4efcfc07:oti-axizei-50",
+        "title": "Χωριά Καβάλας",
+        "season": 3,
+        "episode": 12,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/oti-axizei-new/ps058445-0012-oti-axizei.jpg"
       }
     ]
   }

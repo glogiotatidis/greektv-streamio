@@ -7,6 +7,20 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg",
     "videos": [
       {
+        "id": "greek_tv:skai:65fabb86:2026-12-26-13",
+        "title": "26/12/2026",
+        "season": 1,
+        "episode": 26,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:65fabb86:2026-12-23-13",
+        "title": "Επεισόδιο 122",
+        "season": 1,
+        "episode": 122,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
+      },
+      {
         "id": "greek_tv:skai:65fabb86:2026-12-24-13",
         "title": "Επεισόδιο 123",
         "season": 1,
@@ -18,13 +32,6 @@
         "title": "Επεισόδιο 124",
         "season": 1,
         "episode": 124,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:65fabb86:2026-12-26-13",
-        "title": "Επεισόδιο 125",
-        "season": 1,
-        "episode": 125,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
       }
     ]

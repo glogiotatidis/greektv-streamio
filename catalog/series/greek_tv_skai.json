@@ -187,10 +187,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/protagonistes_mikrou_mikous/theodwrakis_movie1_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:bb0dd0d2",
+      "id": "greek_tv:skai:a2c818b8",
       "type": "series",
-      "name": "Κύπρος: 50 Χρόνια μετά την Εισβολή του Αττίλα",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/new_kypros1.jpg"
+      "name": "Η Ζωή σου Όλη",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/zoi_sou_oli/2026_2027/i_zwi_sou_oli_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:3a0e23be",
@@ -235,10 +235,10 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/skotini_dekaetia/skoteinh_dekaetia_1280x720.jpg"
     },
     {
-      "id": "greek_tv:skai:a2c818b8",
+      "id": "greek_tv:skai:bb0dd0d2",
       "type": "series",
-      "name": "Η Ζωή σου Όλη",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/zoi_sou_oli/2026_2027/i_zwi_sou_oli_landscape.jpg"
+      "name": "Κύπρος: 50 Χρόνια μετά την Εισβολή του Αττίλα",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/new_kypros1.jpg"
     },
     {
       "id": "greek_tv:skai:7f261c6c",
@@ -263,6 +263,12 @@
       "type": "series",
       "name": "1821: Οι Ήρωες",
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/1821_2.jpg"
+    },
+    {
+      "id": "greek_tv:skai:33a2bbe2",
+      "type": "series",
+      "name": "A Year on Planet Earth",
+      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/a_year_on_planet_earth/yearplanetearth_landscape1.jpg"
     },
     {
       "id": "greek_tv:skai:a71869e0",

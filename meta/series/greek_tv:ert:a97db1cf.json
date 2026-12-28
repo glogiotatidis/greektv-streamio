@@ -7,32 +7,32 @@
     "background": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/sk-mazi-hbbtv-bg.jpg",
     "videos": [
       {
-        "id": "greek_tv:ert:a97db1cf:sk-mazi-4",
-        "title": "Κυριακή 13 Δεκεμβρίου 2026",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/20261213-sk-mazi.jpg"
-      },
-      {
         "id": "greek_tv:ert:a97db1cf:sk-mazi-6",
         "title": "Σάββατο 19 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 1,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/20261219-sk-mazi.jpg"
       },
       {
         "id": "greek_tv:ert:a97db1cf:sk-mazi-5",
         "title": "Κυριακή 20 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 3,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/20261220-sk-mazi.jpg"
       },
       {
         "id": "greek_tv:ert:a97db1cf:sk-mazi-7",
         "title": "Σάββατο 26 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 4,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/ps058593-0007-sk-mazi.jpg"
+      },
+      {
+        "id": "greek_tv:ert:a97db1cf:sk-mazi-8",
+        "title": "Κυριακή 27 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 4,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/sk-mazi/vlcsnap-2026-12-27-20h18m52s670.jpg"
       }
     ]
   }

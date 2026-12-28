@@ -411,6 +411,13 @@
         "season": 5,
         "episode": 14,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/dsc00454.jpg"
+      },
+      {
+        "id": "greek_tv:ert:bcd782d7:agria-ellada-52",
+        "title": "Ιθάκη και η Οδύσσεια ενός Φρύνου",
+        "season": 5,
+        "episode": 15,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/ae5-ithaki-lowq2mp4-2026-12-23-15h10m35s678.jpg"
       }
     ]
   }

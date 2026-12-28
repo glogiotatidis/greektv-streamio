@@ -12,6 +12,13 @@
         "season": 1,
         "episode": 35,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/reportaz10_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:f793384c:2026-12-27-09",
+        "title": "Επεισόδιο 36",
+        "season": 1,
+        "episode": 36,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/reportaz10_landscape.jpg"
       }
     ]
   }

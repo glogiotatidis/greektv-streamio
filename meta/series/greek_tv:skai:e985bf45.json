@@ -47,6 +47,13 @@
         "season": 1,
         "episode": 14,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/gbl/aek_olympiakos_gbl_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:e985bf45:2026-12-27-17",
+        "title": "STOIXIMAN GBL 2026-27 | ΠΑΟΚ - ΠΑΝΑΘΗΝΑΪΚΟΣ AKTOR 27/12/2026",
+        "season": 1,
+        "episode": 2026,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/athlitika/2026_2027/gbl/paok_pao_gbl_landscape.jpg"
       }
     ]
   }

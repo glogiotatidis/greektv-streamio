@@ -63,24 +63,45 @@
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
+        "id": "greek_tv:star_channel:50c6da9f:mission-grand-prix",
+        "title": "27/12/2026",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:50c6da9f:mission-circus",
+        "title": "27/12/2026",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:50c6da9f:mission-christmas",
+        "title": "27/12/2026",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+      },
+      {
         "id": "greek_tv:star_channel:50c6da9f:mission-rocket",
         "title": "Mission Rocket",
         "season": 1,
-        "episode": 9,
+        "episode": 12,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-invisible",
         "title": "Mission Invisible",
         "season": 1,
-        "episode": 10,
+        "episode": 13,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-lost-sheep",
         "title": "Mission Lost Sheep",
         "season": 1,
-        "episode": 11,
+        "episode": 14,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       }
     ]
