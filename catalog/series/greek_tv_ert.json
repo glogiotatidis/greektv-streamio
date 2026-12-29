@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "greek_tv:ert:663b2d6f",
+      "type": "series",
+      "name": "Νωρίς - Νωρίς",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/noris-noris/2026-2027-noris-noris-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:61453531",
       "type": "series",
       "name": "Πολιτική Κουζίνα",
@@ -35,12 +41,6 @@
       "type": "series",
       "name": "Μέρα με Χρώμα",
       "poster": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/2026-2027-gfx/meramexrwma-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:663b2d6f",
-      "type": "series",
-      "name": "Νωρίς - Νωρίς",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/noris-noris/2026-2027-noris-noris-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:932eca03",
@@ -169,16 +169,16 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/off-the-record-ertflix-poster.jpg"
     },
     {
-      "id": "greek_tv:ert:f6ed4d78",
-      "type": "series",
-      "name": "Ποδόσφαιρο | Superbet League 2 2026-27",
-      "poster": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/superbet-league-2-2026-2027-flat-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:99ff75da",
       "type": "series",
       "name": "ΠρΑΪμ",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/praim/praim-2026-27-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:9b90c7cd",
+      "type": "series",
+      "name": "Στο Κέντρο",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-kentro/sto-kentro-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:c745e384",
@@ -223,10 +223,10 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/handball-a1-gynaikon-2026-27/chantmpol-a1-gynaikon-2026-2027-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:9b90c7cd",
+      "id": "greek_tv:ert:f6ed4d78",
       "type": "series",
-      "name": "Στο Κέντρο",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/sto-kentro/sto-kentro-ertflix-img.jpg"
+      "name": "Ποδόσφαιρο | Superbet League 2 2026-27",
+      "poster": "https://files2.app.ertflix.gr/files/sports/sl2-26-27/superbet-league-2-2026-2027-flat-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:1966f29c",
@@ -451,16 +451,16 @@
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/efivoi-xoris-filtra/efivoichorisfiltra-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:d7517f57",
+      "type": "series",
+      "name": "Οι Κεραίες της Εποχής μας",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/oi-keraies-tis-epoxis-mas/oi-kerees-tis-epoxis-mas-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:57890c5e",
       "type": "series",
       "name": "Οι Κυρίες του Ρεμπέτικου",
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/oi-kyries-tou-rembetikou/oi-kyries-tou-rembetikou-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:4efcfc07",
-      "type": "series",
-      "name": "Ό,τι Αξίζει",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/oti-axizei-new/oti-axizei-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:9cf4d351",
@@ -505,10 +505,10 @@
       "poster": "https://files2.app.ertflix.gr/2025/series/to-aigaio-tes-zoes-mas/to-aigaio-tis-zois-mas-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:d7517f57",
+      "id": "greek_tv:ert:4efcfc07",
       "type": "series",
-      "name": "Οι Κεραίες της Εποχής μας",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/oi-keraies-tis-epoxis-mas/oi-kerees-tis-epoxis-mas-ertflix-img.jpg"
+      "name": "Ό,τι Αξίζει",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/oti-axizei-new/oti-axizei-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:b1e8fc0a",
@@ -571,16 +571,16 @@
       "poster": "https://files2.app.ertflix.gr/2025/series/musikology/musikology-ertflix-img-new.jpg"
     },
     {
+      "id": "greek_tv:ert:1aa6c7a0",
+      "type": "series",
+      "name": "Αληθινή Ζωή",
+      "poster": "https://files2.app.ertflix.gr/2024/series/true-life/alhthinh-zoh-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:80074e5c",
       "type": "series",
       "name": "Εθνικές Εκλογές 1974-2019",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ethnikes-ekloges-1974-2019/ethnikes-ekloges-1974-2019-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:2f2a2416",
-      "type": "series",
-      "name": "Ανοιχτό Βιβλίο",
-      "poster": "https://files2.app.ertflix.gr/2024/series/vivlio-anoixto/anoixto-biblio-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:1e0e1ea8",
@@ -625,10 +625,10 @@
       "poster": "https://files2.app.ertflix.gr/2024/series/wild-greece-new/agria-ellada-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:1aa6c7a0",
+      "id": "greek_tv:ert:2f2a2416",
       "type": "series",
-      "name": "Αληθινή Ζωή",
-      "poster": "https://files2.app.ertflix.gr/2024/series/true-life/alhthinh-zoh-ertflix-img.jpg"
+      "name": "Ανοιχτό Βιβλίο",
+      "poster": "https://files2.app.ertflix.gr/2024/series/vivlio-anoixto/anoixto-biblio-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:12c8536c",
@@ -739,28 +739,28 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/i-ellinida-maria-callas/maria-kalas-ertflix-img.jpg"
     },
     {
+      "id": "greek_tv:ert:a27343c7",
+      "type": "series",
+      "name": "One Way Ticket",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/one-way-ticket/one-way-ticket-ertflix-img.jpg"
+    },
+    {
       "id": "greek_tv:ert:6b4a81f0",
       "type": "series",
       "name": "Οι Μνήμες Πέτρωσαν Μέσα της",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mnhmes-tania/oi-mnhmes-petrosan-mesa-ths-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:6df6af5c",
+      "id": "greek_tv:ert:77c2a192",
       "type": "series",
-      "name": "Ακρίτες",
-      "poster": "https://files2.app.ertflix.gr/2023/ert3/akrites/akrites-ertflix-img.jpg"
+      "name": "Συναντήσεις με τη Μητέρα μου Λέλα Καραγιάννη",
+      "poster": "https://files2.app.ertflix.gr/files/ert-thimatai/synantiseis-me-tin-lela-karagianni/synanthseis-me-th-mhtera-moy-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:d8d84d3c",
       "type": "series",
       "name": "Νησιά στην Άκρη",
       "poster": "https://files2.app.ertflix.gr/2024/docs/nisia-stin-akri/se2/nisia-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:f297eb99",
-      "type": "series",
-      "name": "Σε μια Νέα Πατρίδα",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/se-mia-nea-patrida/se-mia-nea-patrida-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:6f376bc5",
@@ -793,10 +793,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-poster-hzoiallios-500x750.jpg"
     },
     {
-      "id": "greek_tv:ert:a27343c7",
+      "id": "greek_tv:ert:6df6af5c",
       "type": "series",
-      "name": "One Way Ticket",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/one-way-ticket/one-way-ticket-ertflix-img.jpg"
+      "name": "Ακρίτες",
+      "poster": "https://files2.app.ertflix.gr/2023/ert3/akrites/akrites-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:107b0f23",
@@ -805,10 +805,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/istoria-tou-typou/ta-tragoudia-pou-egrapsan-istoria-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:77c2a192",
+      "id": "greek_tv:ert:f297eb99",
       "type": "series",
-      "name": "Συναντήσεις με τη Μητέρα μου Λέλα Καραγιάννη",
-      "poster": "https://files2.app.ertflix.gr/files/ert-thimatai/synantiseis-me-tin-lela-karagianni/synanthseis-me-th-mhtera-moy-ertflix-img.jpg"
+      "name": "Σε μια Νέα Πατρίδα",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/se-mia-nea-patrida/se-mia-nea-patrida-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:cb36f287",
@@ -895,10 +895,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/diasporaegwemeis/diasporaegwemeis-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:c7dc38bd",
+      "id": "greek_tv:ert:c7950d9a",
       "type": "series",
-      "name": "Van life - Η Ζωή Έξω",
-      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/van-life/van-life-ertflix-poster.jpg"
+      "name": "Μια Εικόνα Χίλιες Σκέψεις",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mia-eikona-hilies-skepsis/mia-eikona-xilies-skepsis-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:3be01a29",
@@ -949,16 +949,16 @@
       "poster": "https://files2.app.ertflix.gr/files/mousiki/ertflix-poster-sing-the-spot-500x750.jpg"
     },
     {
-      "id": "greek_tv:ert:c7950d9a",
-      "type": "series",
-      "name": "Μια Εικόνα Χίλιες Σκέψεις",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mia-eikona-hilies-skepsis/mia-eikona-xilies-skepsis-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:a34873c2",
       "type": "series",
       "name": "Η Εποχή των Εικόνων",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epoxi-eikonon/epoxi-eikonwn-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:c7dc38bd",
+      "type": "series",
+      "name": "Van life - Η Ζωή Έξω",
+      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/van-life/van-life-ertflix-poster.jpg"
     },
     {
       "id": "greek_tv:ert:8efa5033",

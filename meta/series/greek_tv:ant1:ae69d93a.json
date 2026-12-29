@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "id": "greek_tv:ant1:ae69d93a",
+    "type": "series",
+    "name": "ΥΓΕΙΑ ΠΑΝΩ ΑΠ’ ΟΛΑ",
+    "poster": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Ygeia_Panp_Ap_Ola_1920x780_8d6243d4aa.jpg",
+    "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Ygeia_Panp_Ap_Ola_1920x780_8d6243d4aa.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:ant1:ae69d93a:y64w0lu10hd5pcsafewbssuz",
+        "title": "ΥΓΕΙΑ ΠΑΝΩ ΑΠ ΟΛΑ – ΕΠΕΙΣΟΔΙΟ 22 – 15ος ΚΥΚΛΟΣ",
+        "season": 15,
+        "episode": 22,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Ygeia_Panp_Ap_Ola_1920x780_8d6243d4aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:ae69d93a:y38m93l1l4ohd8l1amlto4ld",
+        "title": "ΥΓΕΙΑ ΠΑΝΩ ΑΠ ΟΛΑ – ΕΠΕΙΣΟΔΙΟ 23 – 15ος ΚΥΚΛΟΣ",
+        "season": 15,
+        "episode": 23,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Ygeia_Panp_Ap_Ola_1920x780_8d6243d4aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:ae69d93a:uut72m671ciotzmwjt8gc8z7",
+        "title": "ΥΓΕΙΑ ΠΑΝΩ ΑΠ ΟΛΑ – ΕΠΕΙΣΟΔΙΟ 24 – 15ος ΚΥΚΛΟΣ",
+        "season": 15,
+        "episode": 24,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Ygeia_Panp_Ap_Ola_1920x780_8d6243d4aa.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:ae69d93a:g0vkxy2krgzf3troa1knomc2",
+        "title": "ΥΓΕΙΑ ΠΑΝΩ ΑΠ ΟΛΑ – ΕΠΕΙΣΟΔΙΟ 25 – 15ος ΚΥΚΛΟΣ",
+        "season": 15,
+        "episode": 25,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_Ygeia_Panp_Ap_Ola_1920x780_8d6243d4aa.jpg"
+      }
+    ]
+  }
+}
