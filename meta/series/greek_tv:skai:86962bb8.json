@@ -15,9 +15,16 @@
       },
       {
         "id": "greek_tv:skai:86962bb8:2026-12-25-11",
-        "title": "Επεισόδιο 90",
+        "title": "25/12/2026",
         "season": 1,
-        "episode": 90,
+        "episode": 25,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:86962bb8:2026-12-28-11",
+        "title": "Επεισόδιο 91",
+        "season": 1,
+        "episode": 91,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/enimerosi/2026_2027/liveyou_landscape.jpg"
       }
     ]

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:mega_tv:db8e90ed",
+    "type": "series",
+    "name": "Αντώνης Ρέμος – 30 Χρόνια",
+    "poster": "https://www.megatv.com/wp-content/uploads/2026/12/Image_REMOS_XMAS_960X600.jpg",
+    "background": "https://www.megatv.com/wp-content/uploads/2026/12/Image_REMOS_XMAS_960X600.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:mega_tv:db8e90ed:backstage",
+        "title": "Backstage Ντοκιμαντέρ -",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/12/Image_REMOS_XMAS_960X600.jpg"
+      }
+    ]
+  }
+}

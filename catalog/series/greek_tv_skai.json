@@ -139,12 +139,6 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2024_2025/vardis_landscape.jpg"
     },
     {
-      "id": "greek_tv:skai:ae347638",
-      "type": "series",
-      "name": "Λευτέρης Παπαδόπουλος: Όλοι Σε Φωνάζαν Αρχηγό",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2024_2025/papadopoulos_landscape.jpg"
-    },
-    {
       "id": "greek_tv:skai:ab42ce26",
       "type": "series",
       "name": "Γειτονιές στο Πιάτο",
@@ -265,12 +259,6 @@
       "poster": "https://media.skaitv.gr/images/1280/0/files/docs/docs/1821_2.jpg"
     },
     {
-      "id": "greek_tv:skai:33a2bbe2",
-      "type": "series",
-      "name": "A Year on Planet Earth",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/docs/a_year_on_planet_earth/yearplanetearth_landscape1.jpg"
-    },
-    {
       "id": "greek_tv:skai:a71869e0",
       "type": "series",
       "name": "Το Μέλλον του Στέμματος",
@@ -286,7 +274,7 @@
       "id": "greek_tv:skai:279bb5b0",
       "type": "series",
       "name": "Ειδήσεις Ι Βραδινό Δελτίο",
-      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/magiriadis_landscape.jpg"
+      "poster": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/flitzani_landscape.jpg"
     },
     {
       "id": "greek_tv:skai:65fabb86",
