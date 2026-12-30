@@ -7,85 +7,85 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:4c6ac268:u6i96mv9lnloodtmeg99y4r6",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 29/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
         "id": "greek_tv:ant1:4c6ac268:b94rlafvqn9d7li2209e7wq3",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 28/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:qvnsm2ov6ft9h1zv140ce8bv",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 24/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:q8dl93m6pamhro3j717dp4sd",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 23/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:4c6ac268:uewa17337av3809hgdkms46q",
-        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 22/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:mws2aur91fjzsuj0wkagldu2",
-        "title": "Ο Τραμπ ανακοίνωσε επίθεση των ΗΠΑ στη Κούβα - Καλημέρα Ελλάδα - 28/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:s6hz97fci2a80ch6a8n7n1tq",
+        "title": "Θεσσαλονίκη: Άνδρας έπεσε με το αυτοκίνητό του στον Θερμαϊκό - Καλημέρα Ελλάδα - 30/12/2026 Ανασύρθηκε χωρίς τις αισθήσεις του.",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:nh72cirs191u0iq4it56vffo",
-        "title": "Τι σηματοδοτούν οι δύο κυβερνοεπιθέσεις σε ελληνικό σούπερ μάρκετ - Καλημέρα Ελλάδα - 28/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:i8m9dszew2r44ln4h08w6qrd",
+        "title": "Στην Επιτροπή Εξωτερικών Σχέσεων της αμερικανικής Γερουσίας ο Κρις Πάππας - Καλημέρα Ελλάδα - 30/12/2026",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:yzbg8ttyl6o09moflylewgf9",
-        "title": "Αυξημένα τα κρούσματα την περίοδο των εορτών - Καλημέρα Ελλάδα - 28/12/2026 Πίεση στα επείγοντα και ουρές στα φαρμακεία.",
+        "id": "greek_tv:ant1:4c6ac268:um2dgpvzn2pwoechpupzcyxh",
+        "title": "\"Καλπάζουν\" γρίπη και κορωνοϊός: Τριπλάσια από πέρυσι τα κρούσματα - Καλημέρα Ελλάδα - 29/12/2026 Ο Άδωνις Γεωργιάδης, υπουργός Υγείας και ο Νίκος Τζανάκης, καθηγητής Πνευμονολογίας, μιλούν στο...",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:v6rd9j523l3xttqgax3wtx0a",
-        "title": "Κατέρρευσε κτήριο στο Λεβερκούζεν - Αγνοούνται 11 άνθρωποι - Καλημέρα Ελλάδα - 28/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:r7i69uucsucheypviim484x6",
+        "title": "Αποκλειστικές πληροφορίες για το τι θα ειπωθεί στο τελευταίο Υπουργικό Συμβούλιο της χρονιάς - Καλημέρα Ελλάδα - 29/12/2026",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:nk34cgkweihhqtl40k1mibk9",
-        "title": "Ζίτσα Ιωαννίνων: Νεκρό 17χρονο παιδί σε τροχαίο - Καλημέρα Ελλάδα - 28/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:auctyh2qehjw2o8pno397xar",
+        "title": "Γιατί ο Τραμπ πάτησε το \"κουμπί\" στην Κούβα - Καλημέρα Ελλάδα - 29/12/2026 Ο Δημήτρης Καιρίδης διεθνολόγος και βουλευτής Ν.Δ., μιλάει στο Καλημέρα Ελλάδα.",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:vtj7z7q355f1ekrcqasqrp4z",
-        "title": "Ρεκόρ κατέγραψε η Βαρβάκειος τα Χριστούγεννα - Καλημέρα Ελλάδα - 28/12/2026 Γιατί ήταν μια από τις καλύτερες χρονιές.",
+        "id": "greek_tv:ant1:4c6ac268:u6jtqvjvh4eaarqn6jkkujh7",
+        "title": "Ο ANT1 μέσα στο διαμέρισμα που κάηκε στη Θεσσαλονίκη - Καλημέρα Ελλάδα - 29/12/2026 Τραυματίας ο 82χρονος ένοικός του.",
         "season": 1,
         "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:vxx084yhqoamx58ouxd47pww",
-        "title": "Η υπουργός Παιδείας, Σοφία Ζαχαράκη στο Καλημέρα Ελλάδα - 28/12/2026 Έρχεται πρωτόκολλο προστασίας στα σχολεία για τη διπλή επιδημία γρίπης και κορωνοϊού.",
+        "id": "greek_tv:ant1:4c6ac268:dhuajakotnc3n2qhrn8h5j7q",
+        "title": "Ο Άδωνις Γεωργιάδης στο Καλημέρα Ελλάδα - 29/12/2026 Α. Γεωργιάδης: \"Μια κανονική ευρωπαϊκή χώρα δεν κάνει πρόωρες εκλογές\".",
         "season": 1,
         "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:ul5rab1c3e56cl6jyg0cojwj",
-        "title": "Ο Ν. Ρωμανός και ο Γρ. Θεοδωράκης στο Καλημέρα Ελλάδα - 28/12/2026 Έρχονται κρίσιμες μέρες για το σκάνδαλο των υποκλοπών.",
+        "id": "greek_tv:ant1:4c6ac268:xq406theqfgx10n0mnq5mxrd",
+        "title": "Εκτός εορταστικού κλίματος η πολιτική αντιπαράθεση - Καλημέρα Ελλάδα - 29/12/2026 Η Χριστίνα Αλεξοπούλου και ο Γιάννης Βαρδακαστάνης, μιλούν στο Καλημέρα Ελλάδα.",
         "season": 1,
         "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"

@@ -7,59 +7,73 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:gh2k015qkxjpb9oe3xb6o76f",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 29/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:p33nm45dn953vj2qvq13yuv3",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 28/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:xgxyu4da2e0hfjk7w6qxlhym",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 23/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:cyez9je6tev3nc732g7qlt9h",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 22/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:tir1nepcr03fmtzkzsk4xhny",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 21/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:zbo0rdb9s4jdg60qapnmlwze",
-        "title": "O Στ. Ινεπέκογλου, πρόεδρος Δ.Σ. Ένωσης Εργαζομένων ΟΣΥ-ΗΛΠΑΠ, μιλάει στις Αποκαλύψεις Άγριος ξυλοδαρμός οδηγού τρόλεϊ από 24χρονο επειδή δεν σταμάτησε εκεί που ήθελε.",
+        "id": "greek_tv:ant1:106cd1b4:nqvnx71lgt9uoyml9f07w3s5",
+        "title": "H ιδιοκτήτρια του Πόνι στην Ερμιονίδα μιλάει στις Αποκαλύψεις",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:s2mpzr6nr907y3yao7iagyci",
-        "title": "Στις \"Αποκαλύψεις\" ο οδηγός τρόλεϊ που ξυλοκοπήθηκε από τον 24χρονο στο Περιστέρι",
+        "id": "greek_tv:ant1:106cd1b4:vmhtis73cfz2stii10if9avx",
+        "title": "Ηλικιωμένη περιγράφει στις Αποκαλύψεις πως έπεσε θύμα απάτης με το πρόσχημα της διαρροής ρεύματος",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:j2sizhs3utl96ucrzciq2slv",
-        "title": "Ανησυχία για τους Έλληνες που ζουν στην Κούβα μετά τους βομβαρδισμούς των ΗΠΑ Ένας κάτοικος της Κούβας και ιδιοκτήτης πρακτορείου ταξιδιών, μιλάει στις Αποκαλύψεις.",
+        "id": "greek_tv:ant1:106cd1b4:djn05da9xlg6e46iuurwn8d2",
+        "title": "Τι υποστηρίζει ο άνδρας που φέρεται ως ύποπτος για την κακοποίηση του πόνι στην Ερμιονίδα",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:f00mdbxskn3auy66q0pesdbl",
-        "title": "Οι Ηνωμένες Πολιτείες βομβάρδισαν εγκαταστάσεις στην Κούβα Ο Θεόδωρος Τσίκας, πολιτικός επιστήμονας-διεθνολόγος, μιλάει στις Αποκαλύψεις.",
+        "id": "greek_tv:ant1:106cd1b4:alha1ruglyyozpx95hirsdbn",
+        "title": "Η Ελ. Αρβανίτη, Νομ. Συμβ. Ειδ. Γραμ. για την Προστασία των Ζώων Συντροφιάς, μιλάει στις Αποκαλύψεις",
         "season": 1,
         "episode": 8,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:j78et5eizj8tp0twuvnls461",
+        "title": "Στις Αποκαλύψεις η ιδιοκτήτρια των αλόγων που κακομεταχειρίστηκε ο ύποπτος στην Ερμιονίδα",
+        "season": 1,
+        "episode": 9,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:e7yd02lesj0a8rjmi7oc8o9p",
+        "title": "Εξαρθρώθηκε συμμορία με λεία πάνω από 1.2 εκατ. ευρώ Άδειαζαν σπίτια ηλικιωμένων και \"πάντρευαν\" κλεμμένα αυτοκίνητα.",
+        "season": 1,
+        "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       }
     ]
