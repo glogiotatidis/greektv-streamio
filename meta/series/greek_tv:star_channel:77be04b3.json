@@ -61,20 +61,6 @@
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/bing-1920x1080.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:77be04b3:knack",
-        "title": "Knack",
-        "season": 1,
-        "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/bing-1920x1080.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:77be04b3:something-for-sula",
-        "title": "Something For Sula",
-        "season": 1,
-        "episode": 10,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/bing-1920x1080.jpg"
       }
     ]
   }

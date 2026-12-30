@@ -77,10 +77,38 @@
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/11/alphatv-series-rex-a-cops-best-friend-original-cover-horizontal-1.jpg"
       },
       {
-        "id": "greek_tv:alpha_tv:b9052632:813520-s1-epeisodio-11-4",
-        "title": "Σ1 – ΕΠΕΙΣΟΔΙΟ 11",
+        "id": "greek_tv:alpha_tv:b9052632:813523-s1-epeisodio-12-4",
+        "title": "Σ1 – ΕΠΕΙΣΟΔΙΟ 12",
         "season": 1,
-        "episode": 11,
+        "episode": 12,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/11/alphatv-series-rex-a-cops-best-friend-original-cover-horizontal-1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:b9052632:813526-s1-epeisodio-13-4",
+        "title": "Σ1 – ΕΠΕΙΣΟΔΙΟ 13",
+        "season": 1,
+        "episode": 13,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/11/alphatv-series-rex-a-cops-best-friend-original-cover-horizontal-1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:b9052632:813532-s1-epeisodio-14-3",
+        "title": "Σ1 – ΕΠΕΙΣΟΔΙΟ 14",
+        "season": 1,
+        "episode": 14,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/11/alphatv-series-rex-a-cops-best-friend-original-cover-horizontal-1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:b9052632:813538-s2-epeisodio-2-3",
+        "title": "Σ2 – ΕΠΕΙΣΟΔΙΟ 2",
+        "season": 2,
+        "episode": 2,
+        "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/11/alphatv-series-rex-a-cops-best-friend-original-cover-horizontal-1.jpg"
+      },
+      {
+        "id": "greek_tv:alpha_tv:b9052632:813541-s2-epeisodio-3-3",
+        "title": "Σ2 – ΕΠΕΙΣΟΔΙΟ 3",
+        "season": 2,
+        "episode": 3,
         "thumbnail": "https://www.alphatv.gr/wp-content/uploads/2026/11/alphatv-series-rex-a-cops-best-friend-original-cover-horizontal-1.jpg"
       }
     ]

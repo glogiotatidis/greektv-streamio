@@ -1,10 +1,10 @@
 {
   "metas": [
     {
-      "id": "greek_tv:ert:61453531",
+      "id": "greek_tv:ert:932eca03",
       "type": "series",
-      "name": "Πολιτική Κουζίνα",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/politiki-kouzina/politiki-kouzina-2026-27-ertflix-img.jpg"
+      "name": "Συνδέσεις",
+      "poster": "https://files2.app.ertflix.gr/syndesies-new/syndeseis2526-ertflix-img-new.jpg"
     },
     {
       "id": "greek_tv:ert:8de9addd",
@@ -55,16 +55,16 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/noris-noris/2026-2027-noris-noris-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:932eca03",
-      "type": "series",
-      "name": "Συνδέσεις",
-      "poster": "https://files2.app.ertflix.gr/syndesies-new/syndeseis2526-ertflix-img-new.jpg"
-    },
-    {
       "id": "greek_tv:ert:3ab63262",
       "type": "series",
       "name": "Off the Record",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/off-the-record-ertflix-poster.jpg"
+    },
+    {
+      "id": "greek_tv:ert:61453531",
+      "type": "series",
+      "name": "Πολιτική Κουζίνα",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/politiki-kouzina/politiki-kouzina-2026-27-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:a37db29d",
@@ -295,28 +295,16 @@
       "poster": "https://files2.app.ertflix.gr/files/sports/handball-premiere-2026-27/handball-premier-1-2026-27-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:0aba9315",
+      "id": "greek_tv:ert:77e856dc",
       "type": "series",
-      "name": "Θάλασσες μας Χώρισαν",
-      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/cc/thalassesmaschorisan-cc-ertflix-img.jpg"
+      "name": "4 Εποχές Ελλάδα",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/4-epoxes-ellada/4-epoxes-ellada-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:84f08fa8",
+      "id": "greek_tv:ert:845b20ab",
       "type": "series",
-      "name": "(AD, CC) Θάλασσες μας Χώρισαν",
-      "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/thalasses-mas-xorisan/ad-cc/thalassesmaschorisan-ad-cc-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:4b176f45",
-      "type": "series",
-      "name": "Δεύτερη Πατρίδα",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/defteri-patrida/deyteripatrida-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:fb2dca86",
-      "type": "series",
-      "name": "Λίστα Γάμου",
-      "poster": "https://files2.app.ertflix.gr/files/ert-thimatai/lista-gamou/lista-gamou-ertflix-img.jpg"
+      "name": "Project Περιφέρεια",
+      "poster": "https://files2.app.ertflix.gr/2026/shows/project-district/project-perifereia-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:0b61e926",
@@ -361,22 +349,22 @@
       "poster": "https://files2.app.ertflix.gr/files/ellinikes-seires/athina-thessaloniki/athina-thessaloniki-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:77e856dc",
-      "type": "series",
-      "name": "4 Εποχές Ελλάδα",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/4-epoxes-ellada/4-epoxes-ellada-ertflix-img.jpg"
-    },
-    {
-      "id": "greek_tv:ert:845b20ab",
-      "type": "series",
-      "name": "Project Περιφέρεια",
-      "poster": "https://files2.app.ertflix.gr/2026/shows/project-district/project-perifereia-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:df75fc0b",
       "type": "series",
       "name": "Ρίζες Abroad",
       "poster": "https://files2.app.ertflix.gr/files/enimerosi/rizes/new-creatives/rizes-abroad-ertflix-img-new.jpg"
+    },
+    {
+      "id": "greek_tv:ert:4b176f45",
+      "type": "series",
+      "name": "Δεύτερη Πατρίδα",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/defteri-patrida/deyteripatrida-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:fb2dca86",
+      "type": "series",
+      "name": "Λίστα Γάμου",
+      "poster": "https://files2.app.ertflix.gr/files/ert-thimatai/lista-gamou/lista-gamou-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:0b9b980e",
@@ -793,16 +781,16 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-poster-hzoiallios-500x750.jpg"
     },
     {
-      "id": "greek_tv:ert:38ea7244",
-      "type": "series",
-      "name": "Μια Κληρονομιά",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mia-klironomia/mia-klhronomia-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:a27343c7",
       "type": "series",
       "name": "One Way Ticket",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/one-way-ticket/one-way-ticket-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:107b0f23",
+      "type": "series",
+      "name": "Η Ιστορία του Ελληνικού Τύπου",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/istoria-tou-typou/ta-tragoudia-pou-egrapsan-istoria-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:77c2a192",
@@ -847,10 +835,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/ora-xorou/ora-xorou-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:107b0f23",
+      "id": "greek_tv:ert:38ea7244",
       "type": "series",
-      "name": "Η Ιστορία του Ελληνικού Τύπου",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/istoria-tou-typou/ta-tragoudia-pou-egrapsan-istoria-ertflix-img.jpg"
+      "name": "Μια Κληρονομιά",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mia-klironomia/mia-klhronomia-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:9513e4ef",
@@ -955,16 +943,16 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/mia-eikona-hilies-skepsis/mia-eikona-xilies-skepsis-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:3c47e164",
-      "type": "series",
-      "name": "Στα Άκρα",
-      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-sta-akra-flessa-640x360.jpg"
-    },
-    {
       "id": "greek_tv:ert:a34873c2",
       "type": "series",
       "name": "Η Εποχή των Εικόνων",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/epoxi-eikonon/epoxi-eikonwn-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:8efa5033",
+      "type": "series",
+      "name": "24 Ώρες στην Ελλάδα",
+      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-24oresellada-640x360.jpg"
     },
     {
       "id": "greek_tv:ert:fcccf3c7",
@@ -973,16 +961,16 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/kyriaki-sto-xorio-xana/kiriakistoxorioxana-ertflix-img.jpg"
     },
     {
-      "id": "greek_tv:ert:8bf0f3a4",
-      "type": "series",
-      "name": "Μουσικό Κουτί",
-      "poster": "https://files2.app.ertflix.gr/files/psychagogia/mousiko-kouti-2022-2023/mousiko-kouti-2022-23-ertflix-img.jpg"
-    },
-    {
       "id": "greek_tv:ert:2098bbd0",
       "type": "series",
       "name": "+Άνθρωποι",
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/synanthropoi/anthropoi-ertflix-img.jpg"
+    },
+    {
+      "id": "greek_tv:ert:f1990d9d",
+      "type": "series",
+      "name": "Κεραία",
+      "poster": "https://files2.app.ertflix.gr/files/enimerosi/keraia/s07/kerea-2026-27-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:95f8da50",
@@ -1009,10 +997,10 @@
       "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-poster-es-aurion-ta-spoudaia-500x750.jpg"
     },
     {
-      "id": "greek_tv:ert:8efa5033",
+      "id": "greek_tv:ert:3c47e164",
       "type": "series",
-      "name": "24 Ώρες στην Ελλάδα",
-      "poster": "https://files2.app.ertflix.gr/files/elllinika-docs/ertflix-24oresellada-640x360.jpg"
+      "name": "Στα Άκρα",
+      "poster": "https://files2.app.ertflix.gr/files/synentefxeis/ertflix-banner-sta-akra-flessa-640x360.jpg"
     },
     {
       "id": "greek_tv:ert:7a9af0f5",
@@ -1027,10 +1015,10 @@
       "poster": "https://files2.app.ertflix.gr/files/psychagogia/ertflix-banner-aytos-kai-o-allos-640x360.jpg"
     },
     {
-      "id": "greek_tv:ert:f1990d9d",
+      "id": "greek_tv:ert:8bf0f3a4",
       "type": "series",
-      "name": "Κεραία",
-      "poster": "https://files2.app.ertflix.gr/files/enimerosi/keraia/s07/kerea-2026-27-ertflix-img.jpg"
+      "name": "Μουσικό Κουτί",
+      "poster": "https://files2.app.ertflix.gr/files/psychagogia/mousiko-kouti-2022-2023/mousiko-kouti-2022-23-ertflix-img.jpg"
     },
     {
       "id": "greek_tv:ert:4afc7cfb",

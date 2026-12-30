@@ -7,18 +7,18 @@
     "background": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/off-the-record-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:3ab63262:off-the-record-331",
+        "title": "Τρίτη 29 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/20261229-off-the-record.jpg"
+      },
+      {
         "id": "greek_tv:ert:3ab63262:off-the-record-330",
         "title": "Δευτέρα 28 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/20261228-off-the-record.jpg"
-      },
-      {
-        "id": "greek_tv:ert:3ab63262:off-the-record-329",
-        "title": "Τετάρτη 23 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 2,
-        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/20261223-off-the-record.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/off-the-record/20261228-off-the-record.jpg"
       }
     ]
   }

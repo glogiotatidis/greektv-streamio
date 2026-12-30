@@ -624,10 +624,17 @@
       },
       {
         "id": "greek_tv:ert:17a41927:phasma-88",
-        "title": "Τρίτη 22 Δεκεμβρίου 2026",
+        "title": "Το Μάθημα για τη Ζωή | 22.12.26",
         "season": 5,
         "episode": 12,
         "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/fasma/2026-2027/ps058559-0012.jpg"
+      },
+      {
+        "id": "greek_tv:ert:17a41927:phasma-89",
+        "title": "Σινεμά, Κυβερνοασφάλεια, Μαθηματικά και AI, Ιατρική | 29.12.26",
+        "season": 5,
+        "episode": 13,
+        "thumbnail": "https://files2.app.ertflix.gr/files/enimerosi/fasma/2026-2027/ps058559-0013.jpg"
       }
     ]
   }

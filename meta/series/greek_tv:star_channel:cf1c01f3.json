@@ -105,45 +105,66 @@
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
       },
       {
+        "id": "greek_tv:star_channel:cf1c01f3:underwater-adventure",
+        "title": "29/12/2026",
+        "season": 1,
+        "episode": 15,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:cf1c01f3:magic-photo-booth",
+        "title": "29/12/2026",
+        "season": 1,
+        "episode": 16,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:cf1c01f3:submarine-adventure",
+        "title": "29/12/2026",
+        "season": 1,
+        "episode": 17,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:cf1c01f3:obstacle-course-chaos",
+        "title": "30/12/2026",
+        "season": 1,
+        "episode": 18,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:cf1c01f3:space-adventure",
+        "title": "30/12/2026",
+        "season": 1,
+        "episode": 19,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:cf1c01f3:tin-trouble",
+        "title": "30/12/2026",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
+      },
+      {
         "id": "greek_tv:star_channel:cf1c01f3:booba-in-the-future",
         "title": "Booba In The Future",
         "season": 1,
-        "episode": 15,
+        "episode": 21,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:cf1c01f3:circus-adventure",
         "title": "Circus Adventure",
         "season": 1,
-        "episode": 16,
+        "episode": 22,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:cf1c01f3:office",
         "title": "Office",
         "season": 1,
-        "episode": 17,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:cf1c01f3:underwater-adventure",
-        "title": "Underwater Adventure",
-        "season": 1,
-        "episode": 18,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:cf1c01f3:magic-photo-booth",
-        "title": "Magic Photo Booth",
-        "season": 1,
-        "episode": 19,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:cf1c01f3:submarine-adventure",
-        "title": "Submarine Adventure",
-        "season": 1,
-        "episode": 20,
+        "episode": 23,
         "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/booba-1920x1004.jpg"
       }
     ]
