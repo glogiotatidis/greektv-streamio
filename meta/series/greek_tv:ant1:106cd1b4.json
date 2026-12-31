@@ -7,73 +7,87 @@
     "background": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:106cd1b4:sotd8nm9izs6be0op7ifn6aa",
+        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 30/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
         "id": "greek_tv:ant1:106cd1b4:gh2k015qkxjpb9oe3xb6o76f",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 29/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:p33nm45dn953vj2qvq13yuv3",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 28/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
         "id": "greek_tv:ant1:106cd1b4:xgxyu4da2e0hfjk7w6qxlhym",
         "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 23/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:106cd1b4:cyez9je6tev3nc732g7qlt9h",
-        "title": "ΑΠΟΚΑΛΥΨΕΙΣ - 22/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:nqvnx71lgt9uoyml9f07w3s5",
-        "title": "H ιδιοκτήτρια του Πόνι στην Ερμιονίδα μιλάει στις Αποκαλύψεις",
+        "id": "greek_tv:ant1:106cd1b4:xa4lp28fgq0qogu43wc93skm",
+        "title": "Στις Αποκαλύψεις μιλάει η δικηγόρος του Ιταλού που κατήγγειλε την θεολόγο και τη «δαιμονολόγο»",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:vmhtis73cfz2stii10if9avx",
-        "title": "Ηλικιωμένη περιγράφει στις Αποκαλύψεις πως έπεσε θύμα απάτης με το πρόσχημα της διαρροής ρεύματος",
+        "id": "greek_tv:ant1:106cd1b4:xz7inropla7mztet5b3j9ls8",
+        "title": "Εντοπίσαμε τη «δαιμονολόγο» - η έντονη αντίδραση της στις ερωτήσεις της δημοσιογράφου των Αποκαλύψεων",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:djn05da9xlg6e46iuurwn8d2",
-        "title": "Τι υποστηρίζει ο άνδρας που φέρεται ως ύποπτος για την κακοποίηση του πόνι στην Ερμιονίδα",
+        "id": "greek_tv:ant1:106cd1b4:jfuenjzuey10d0ow4nrwpk2n",
+        "title": "Εικόνες σοκ: Ποντίκια κάνουν βόλτες στα μαγειρεία του νοσοκομείου Σωτηρία",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:alha1ruglyyozpx95hirsdbn",
-        "title": "Η Ελ. Αρβανίτη, Νομ. Συμβ. Ειδ. Γραμ. για την Προστασία των Ζώων Συντροφιάς, μιλάει στις Αποκαλύψεις",
+        "id": "greek_tv:ant1:106cd1b4:bocr61mrnt6v8cxlkr19pc7g",
+        "title": "Στις Αποκαλύψεις ο Ιταλός που κατήγγειλε τη θεολόγο και τη «δαιμονολόγο»",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:j78et5eizj8tp0twuvnls461",
-        "title": "Στις Αποκαλύψεις η ιδιοκτήτρια των αλόγων που κακομεταχειρίστηκε ο ύποπτος στην Ερμιονίδα",
+        "id": "greek_tv:ant1:106cd1b4:yp2aqfoccbitxsaswttmq78u",
+        "title": "Αποκάλυψη: Τα μηνύματα της θεολόγου στον 38χρονο Ιταλό Οι απειλές και η χειραγώγηση για τη… σωτηρία του.",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       },
       {
-        "id": "greek_tv:ant1:106cd1b4:e7yd02lesj0a8rjmi7oc8o9p",
-        "title": "Εξαρθρώθηκε συμμορία με λεία πάνω από 1.2 εκατ. ευρώ Άδειαζαν σπίτια ηλικιωμένων και \"πάντρευαν\" κλεμμένα αυτοκίνητα.",
+        "id": "greek_tv:ant1:106cd1b4:byuun2hccj7y3d5xuisv2bm9",
+        "title": "Στις Αποκαλύψεις δικηγόρος της θεολόγου που κατηγορείται ότι εξεπάτησε τον 38χρονο Ιταλό Δικηγόρος θεολόγου: «Δεν υπάρχει καμία απάτη, ούτε παραπλάνηση».",
         "season": 1,
         "episode": 10,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:x9dctvwqc8u08k1gi0njmx8m",
+        "title": "Στις Αποκαλύψεις η σύζυγος του «πιστολέρο» της Πετρούπολης Κατηγορείται και εκείνη",
+        "season": 1,
+        "episode": 11,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:106cd1b4:ul6unuqkia7cyqumx6sf5pga",
+        "title": "Στις Αποκαλύψεις ο «πιστολέρο» της Πετρούπολης «Πιστολέρο» της Πετρούπολης: «Είδα τη σύζυγο μου ματωμένη»",
+        "season": 1,
+        "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/HEADER_Minisite_APOKALYPSEIS_345dba9dab.jpg"
       }
     ]

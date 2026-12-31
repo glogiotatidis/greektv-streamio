@@ -7,92 +7,92 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:fa9db4c2:vz48syvpk7vtj7wl9xsjfbd4",
+        "title": "ΤΟ ΠΡΩΙΝΟ - 30/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
         "id": "greek_tv:ant1:fa9db4c2:kopzzki4jk01os6t79z4st8s",
         "title": "ΤΟ ΠΡΩΙΝΟ - 29/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:n24ebl32woh6y4xj0t17sj1p",
         "title": "ΤΟ ΠΡΩΙΝΟ - 28/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:uhpb7y7v2zf9a6ehufwcj1d8",
         "title": "ΤΟ ΠΡΩΙΝΟ - 24/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:zibjj3dkw2gybv4moqezbwez",
-        "title": "Μόδα – Το Πρωινό – 24/12/2026 Προτάσεις μόδας από το Πρωινό.",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:tpsh4yddo973oj95qe9sa60m",
-        "title": "Ο υπουργός Υγείας Άδωνις Γεωργιάδης μιλάει στο Πρωινό - 29/12/2026 Υποχρεωτικές οι μάσκες. Γρίπη και κορονοϊός σε έξαρση.",
+        "id": "greek_tv:ant1:fa9db4c2:kzkngmxfe12w0h1b62xn2sno",
+        "title": "H Ιωάννα Τούνη μιλάει στο Πρωινό - 30/12/2026 Ι. Τούνη: \"Ήρθα να αφήσω το παιδί μου και φεύγω\".",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:q3ukkl4ab66sbxetffonyazv",
-        "title": "H πρώτη εμφάνιση του Ηλ. Ψινάκη χωρίς γάζες μετά το λίφτινγκ - Το Πρωινό - 29/12/2026",
+        "id": "greek_tv:ant1:fa9db4c2:l6pjyagc2q32iuxec5wydq03",
+        "title": "Μ. Αεράκης: \"Ο Στ. Μαντζώρος είναι αδερφός μου\" - Το Πρωινό - 30/12/2026 Μ. Αεράκης: \"Ο Στ. Μαντζώρος είναι αδερφός μου, τον έχω μέσα στη καρδιά και τη ψυχή μου\".",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:hsrnbadx1i7emj4tdrkysm9x",
-        "title": "Δικαστικές περιπέτειες για τον Μιχάλη Ζαμπίδη - Το Πρωινό - 29/12/2026 Όλη η αλήθεια για τον αγώνα στο κλειστό του ΟΑΚΑ με τον Φλόιντ Μεϊγουέδερ που δεν έγινε ποτέ.",
+        "id": "greek_tv:ant1:fa9db4c2:gxoueanc2v61mhl1h2iapib8",
+        "title": "Social media μετά τα 15 έτη από την Πρωτοχρονιά και μετά - Το Πρωινό - 30/12/2026 Ο Νίκος Βασιλάκος, σύμβουλος Ψυχικής Υγείας Διαδικτύου, μιλάει στο Πρωινό.",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:trl8s0w7rsoc36hzq8jjzdoo",
-        "title": "Αν. Πάνια: \"Η Α. Βίσση μου ευχήθηκε για την παράσταση\" - Το Πρωινό - 29/12/2026 Αν. Πάνια: \"Η Α. Βίσση μου ευχήθηκε για την παράσταση και με πίεσε όταν της είπα για το θέατρο. Το...",
+        "id": "greek_tv:ant1:fa9db4c2:do165bo7www48n5kkycakr03",
+        "title": "Π. Καμμένος: \"Το δώρο που πήρα παίδι και θυμάμαι ήταν από τον πατέρα μου\" - Το Πρωινό - 30/12/2026 Π. Καμμένος: \"Το δώρο που πήρα παίδι και θυμάμαι ήταν από τον πατέρα μου, μια μάσκα και...",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:l6j1g3ssjcdf27467n5u38z5",
-        "title": "Ακύλας: \"Είμαι ευλογημένος και τυχερός με όλα όσα κάνω\" - Το Πρωινό - 29/12/2026 Ο Ακύλας μιλάει στο Πρωινό.",
+        "id": "greek_tv:ant1:fa9db4c2:dzhmn2o37dh1e55d2ghn8z9r",
+        "title": "Αθ. Οικονομάκου: \"Τώρα θα ξεκουραστώ με τα μικρούλια μου\" - Το Πρωινό - 30/12/2026 Αθ. Οικονομάκου: \"Τώρα θα ξεκουραστώ με τα μικρούλια μου. Είμαστε όλοι πολύ καλά\".",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
-        "id": "greek_tv:ant1:fa9db4c2:oi5r9ppvk73kjdg8a3piqnbh",
-        "title": "Στόλισε το σπίτι του με 21.500 λαμπάκια - Το Πρωινό - 29/12/2026 Στόλισε το σπίτι του με 21.500 λαμπάκια για να τον βλέπει η γυναίκα του από τον ουρανό που την έχασε...",
+        "id": "greek_tv:ant1:fa9db4c2:f37w3i09llbar1bpdbzfwrre",
+        "title": "O Χάρης Βαρθακούρης καλεσμένος στο Πρωινό - 30/12/2026 O Χάρης Βαρθακούρης σε μια εφ' όλης της ύλης συνέντευξη στο Πρωινό.",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:fa9db4c2:cerw5uq6tmr6d4xuzscwqlez",
-        "title": "O Βαγγέλης Περρής καλεσμένος στο Πρωινό - 29/12/2026 O Βαγγέλης Περρής σε μια εφ' όλης της ύλης συνέντευξη στο Πρωινό.",
-        "season": 1,
-        "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:j8tf45lse403l6l9yu194tay",
         "title": "Μόδα – Το Πρωινό – 29/12/2026 Προτάσεις μόδας από το Πρωινό.",
         "season": 1,
-        "episode": 12,
+        "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
       },
       {
         "id": "greek_tv:ant1:fa9db4c2:ptezcmcdgudgeaooj1dlipt5",
         "title": "Χριστουγεννιάτικο δέντρο από pizza rolls - Το Πρωινό - 28/12/2026 Ο Αλέξανδρος Παπανδρέου μας ετοιμάζει Χριστουγεννιάτικο δέντρο από pizza rolls.",
+        "season": 1,
+        "episode": 12,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
+      },
+      {
+        "id": "greek_tv:ant1:fa9db4c2:rcvx2k3rn9scb8dxe9kqjyz3",
+        "title": "Το Πρωινό - Παραμονή Πρωτοχρονιάς στις 09:50",
         "season": 1,
         "episode": 13,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_Minisite_To_Prwino_1920x780_2c97fba98c.jpg"
