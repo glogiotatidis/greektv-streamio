@@ -7,17 +7,24 @@
     "background": "https://www.megatv.com/wp-content/uploads/2026/12/Image_Becoming_960X600.jpg",
     "videos": [
       {
+        "id": "greek_tv:mega_tv:94b85c9b:zendaya",
+        "title": "Zendaya -",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/12/Image_Becoming_960X600.jpg"
+      },
+      {
         "id": "greek_tv:mega_tv:94b85c9b:johnny-depp",
         "title": "Johnny Depp -",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/12/Image_Becoming_960X600.jpg"
       },
       {
         "id": "greek_tv:mega_tv:94b85c9b:robert-pattinson",
         "title": "Robert Pattinson -",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.megatv.com/wp-content/uploads/2026/12/Image_Becoming_960X600.jpg"
       }
     ]

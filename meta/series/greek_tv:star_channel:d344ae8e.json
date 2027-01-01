@@ -3,162 +3,183 @@
     "id": "greek_tv:star_channel:d344ae8e",
     "type": "series",
     "name": "POCOYO",
-    "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg",
-    "background": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg",
+    "poster": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg",
+    "background": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg",
     "videos": [
       {
         "id": "greek_tv:star_channel:d344ae8e:patos-living-room",
         "title": "12/12/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:traffic-jam",
         "title": "12/12/2026",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:pocoyos-breakfast",
         "title": "12/12/2026",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:circus",
         "title": "19/12/2026",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:ellys-new-doll",
         "title": "19/12/2026",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:cinema",
         "title": "19/12/2026",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:art",
         "title": "25/12/2026",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:pocoyo-goes-to-school",
         "title": "25/12/2026",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:the-best-bedroom",
         "title": "25/12/2026",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:nurse-elly",
         "title": "26/12/2026",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:down-of-the-farm",
         "title": "26/12/2026",
         "season": 1,
         "episode": 11,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:pocoyo-recycles",
         "title": "26/12/2026",
         "season": 1,
         "episode": 12,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:picnic",
         "title": "28/12/2026",
         "season": 1,
         "episode": 13,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:pocoyos-band",
         "title": "28/12/2026",
         "season": 1,
         "episode": 14,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:the-garden",
         "title": "29/12/2026",
         "season": 1,
         "episode": 15,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:patos-shower",
         "title": "29/12/2026",
         "season": 1,
         "episode": 16,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:camping",
         "title": "30/12/2026",
         "season": 1,
         "episode": 17,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:ready-steady-go",
         "title": "30/12/2026",
         "season": 1,
         "episode": 18,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:colours",
         "title": "30/12/2026",
         "season": 1,
         "episode": 19,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:d344ae8e:playtime",
+        "title": "31/12/2026",
+        "season": 1,
+        "episode": 20,
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:d344ae8e:travel-with-pato",
+        "title": "31/12/2026",
+        "season": 1,
+        "episode": 21,
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:d344ae8e:space-mission",
+        "title": "31/12/2026",
+        "season": 1,
+        "episode": 22,
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:up-down",
         "title": "Up Down",
         "season": 1,
-        "episode": 20,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "episode": 23,
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:pocoyos-puppet-theatre",
         "title": "Pocoyos Puppet Theatre",
         "season": 1,
-        "episode": 21,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "episode": 24,
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:d344ae8e:ellys-playhouse",
         "title": "Ellys Playhouse",
         "season": 1,
-        "episode": 22,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
+        "episode": 25,
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/pocoyo-1920x1080.jpg"
       }
     ]
   }

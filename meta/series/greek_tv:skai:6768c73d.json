@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "id": "greek_tv:skai:6768c73d",
+    "type": "series",
+    "name": "Παραμονή Πρωτοχρονιάς στο Σύνταγμα",
+    "poster": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2026_2027/nye_landscape.jpg",
+    "background": "https://media.skaitv.gr/images/1280/0/files/psichagogia/2026_2027/nye_landscape.jpg",
+    "videos": [
+      {
+        "id": "greek_tv:skai:6768c73d:2026-12-31-23",
+        "title": "Επεισόδιο 1",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/psichagogia/2026_2027/nye_landscape.jpg"
+      }
+    ]
+  }
+}

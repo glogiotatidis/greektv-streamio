@@ -7,34 +7,6 @@
     "background": "https://media.skaitv.gr/images/1280/0/files/eidiseis/parousiastes/2026_2027/iwannidis_landscape.jpg",
     "videos": [
       {
-        "id": "greek_tv:skai:65fabb86:2026-12-25-13",
-        "title": "25/12/2026",
-        "season": 1,
-        "episode": 25,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:65fabb86:2026-12-26-13",
-        "title": "26/12/2026",
-        "season": 1,
-        "episode": 26,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:65fabb86:2026-12-27-13",
-        "title": "27/12/2026",
-        "season": 1,
-        "episode": 27,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
-      },
-      {
-        "id": "greek_tv:skai:65fabb86:2026-12-28-13",
-        "title": "Επεισόδιο 127",
-        "season": 1,
-        "episode": 127,
-        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/deimezis_landscape.jpg"
-      },
-      {
         "id": "greek_tv:skai:65fabb86:2026-12-29-13",
         "title": "Επεισόδιο 128",
         "season": 1,
@@ -46,6 +18,13 @@
         "title": "Επεισόδιο 129",
         "season": 1,
         "episode": 129,
+        "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/iwannidis_landscape.jpg"
+      },
+      {
+        "id": "greek_tv:skai:65fabb86:2026-12-31-13",
+        "title": "Επεισόδιο 130",
+        "season": 1,
+        "episode": 130,
         "thumbnail": "https://media.skaitv.gr/images/450/0/files/eidiseis/parousiastes/2026_2027/iwannidis_landscape.jpg"
       }
     ]

@@ -7,25 +7,25 @@
     "background": "https://files2.app.ertflix.gr/2026/news24/meta-tis-eideseis/meta-tis-eidhseis-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-84",
+        "title": "Τετάρτη 30 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/meta-tis-eideseis/20261230-meta.jpg"
+      },
+      {
         "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-83",
         "title": "Τρίτη 29 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261229-meta.jpg"
       },
       {
         "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-82",
         "title": "Δευτέρα 28 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/images/meta-20261228bmp4-2026-12-29-09h23m45s376.jpg"
-      },
-      {
-        "id": "greek_tv:ert:3b128a1a:meta-tis-eideseis-80",
-        "title": "Πέμπτη 24 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 3,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/images/meta-tis-eidhseis-christmas-24122026-4mbpsmp4-2026-12-23-09h15m22s710.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/meta-20261228bmp4-2026-12-29-09h23m45s376.jpg"
       }
     ]
   }

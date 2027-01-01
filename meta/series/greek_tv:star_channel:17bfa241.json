@@ -3,43 +3,43 @@
     "id": "greek_tv:star_channel:17bfa241",
     "type": "series",
     "name": "IQ 160",
-    "poster": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png",
-    "background": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png",
+    "poster": "/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png",
+    "background": "/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png",
     "videos": [
       {
         "id": "greek_tv:star_channel:17bfa241:iq-160-epeisodio-8-4os-kuklos",
         "title": "Επεισόδιο 8",
         "season": 4,
         "episode": 8,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
+        "thumbnail": "/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
       },
       {
         "id": "greek_tv:star_channel:17bfa241:iq-160-epeisodio-9-4os-kuklos",
         "title": "Επεισόδιο 9",
         "season": 4,
         "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
+        "thumbnail": "/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
       },
       {
         "id": "greek_tv:star_channel:17bfa241:iq-160-epeisodio-10-4os-kuklos",
         "title": "Επεισόδιο 10",
         "season": 4,
         "episode": 10,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
+        "thumbnail": "/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
       },
       {
         "id": "greek_tv:star_channel:17bfa241:iq-160-epeisodio-11-4os-kuklos",
         "title": "Επεισόδιο 11",
         "season": 4,
         "episode": 11,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
+        "thumbnail": "/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
       },
       {
         "id": "greek_tv:star_channel:17bfa241:iq-160-epeisodio-12-4os-kuklos",
         "title": "Επεισόδιο 12",
         "season": 4,
         "episode": 12,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
+        "thumbnail": "/tv/images/640x360/png/files/seires/iq_160/season_4/final/iq_160-s4-1920x1080-new.png"
       }
     ]
   }

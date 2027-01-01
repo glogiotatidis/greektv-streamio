@@ -7,32 +7,32 @@
     "background": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/2026-2027-gfx/meramexrwma-hbbtv-bg.jpg",
     "videos": [
       {
+        "id": "greek_tv:ert:e536dbd8:mera-me-khroma-878",
+        "title": "Πέμπτη 31 Δεκεμβρίου 2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/20261231-mera.jpg"
+      },
+      {
         "id": "greek_tv:ert:e536dbd8:mera-me-khroma-877",
         "title": "Τετάρτη 30 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261230-mera.jpg"
       },
       {
         "id": "greek_tv:ert:e536dbd8:mera-me-khroma-876",
         "title": "Τρίτη 29 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://files2.app.ertflix.gr/2026/images/20291229-mera.jpg"
       },
       {
         "id": "greek_tv:ert:e536dbd8:mera-me-khroma-875",
         "title": "Δευτέρα 28 Δεκεμβρίου 2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261228-mera.jpg"
-      },
-      {
-        "id": "greek_tv:ert:e536dbd8:mera-me-khroma-874",
-        "title": "Πέμπτη 24 Δεκεμβρίου 2026",
-        "season": 1,
         "episode": 4,
-        "thumbnail": "https://files2.app.ertflix.gr/2026/news24/mera-me-xroma/20261224-mera.jpg"
+        "thumbnail": "https://files2.app.ertflix.gr/2026/images/20261228-mera.jpg"
       }
     ]
   }

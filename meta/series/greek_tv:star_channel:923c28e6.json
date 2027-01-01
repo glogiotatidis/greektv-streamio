@@ -3,1240 +3,1240 @@
     "id": "greek_tv:star_channel:923c28e6",
     "type": "series",
     "name": "ΜΕΣΗΜΕΡΙΑΝΟ ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ",
-    "poster": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg",
-    "background": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg",
+    "poster": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg",
+    "background": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg",
     "videos": [
       {
         "id": "greek_tv:star_channel:923c28e6:10102026-mesimeriano-deltio-eidiseon",
         "title": "10/10/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:11102026-mesimeriano-deltio-eidiseon",
         "title": "11/10/2026",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:12102026-mesimeriano-deltio-eidiseon",
         "title": "12/10/2026",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:13102026-mesimeriano-deltio-eidiseon",
         "title": "13/10/2026",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:14102026-mesimeriano-deltio-eidiseon",
         "title": "14/10/2026",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:15102026-mesimeriano-deltio-eidiseon",
         "title": "15/10/2026",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:16102026-mesimeriano-deltio-eidiseon",
         "title": "16/10/2026",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:17102026-mesimeriano-deltio-eidiseon",
         "title": "17/10/2026",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:18102026-mesimeriano-deltio-eidiseon",
         "title": "18/10/2026",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:19102026-mesimeriano-deltio-eidiseon",
         "title": "19/10/2026",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:20102026-mesimeriano-deltio-eidiseon",
         "title": "20/10/2026",
         "season": 1,
         "episode": 11,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:21102026-mesimeriano-deltio-eidiseon",
         "title": "21/10/2026",
         "season": 1,
         "episode": 12,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:22102026-mesimeriano-deltio-eidiseon",
         "title": "22/10/2026",
         "season": 1,
         "episode": 13,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:23102026-mesimeriano-deltio-eidiseon",
         "title": "23/10/2026",
         "season": 1,
         "episode": 14,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:24102026-mesimeriano-deltio-eidiseon",
         "title": "24/10/2026",
         "season": 1,
         "episode": 15,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:25102026-mesimeriano-deltio-eidiseon",
         "title": "25/10/2026",
         "season": 1,
         "episode": 16,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:26102026-mesimeriano-deltio-eidiseon",
         "title": "26/10/2026",
         "season": 1,
         "episode": 17,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:27102026-mesimeriano-deltio-eidiseon",
         "title": "27/10/2026",
         "season": 1,
         "episode": 18,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:28102026-mesimeriano-deltio-eidiseon",
         "title": "28/10/2026",
         "season": 1,
         "episode": 19,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:29102026-mesimeriano-deltio-eidiseon",
         "title": "29/10/2026",
         "season": 1,
         "episode": 20,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:30102026-mesimeriano-deltio-eidiseon",
         "title": "30/10/2026",
         "season": 1,
         "episode": 21,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:31102026-mesimeriano-deltio-eidiseon",
         "title": "31/10/2026",
         "season": 1,
         "episode": 22,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:10112026-mesimeriano-deltio-eidiseon",
         "title": "10/11/2026",
         "season": 1,
         "episode": 23,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:11112026-mesimeriano-deltio-eidiseon",
         "title": "11/11/2026",
         "season": 1,
         "episode": 24,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:12112026-mesimeriano-deltio-eidiseon",
         "title": "12/11/2026",
         "season": 1,
         "episode": 25,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:13112026-mesimeriano-deltio-eidiseon",
         "title": "13/11/2026",
         "season": 1,
         "episode": 26,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:14112026-mesimeriano-deltio-eidiseon",
         "title": "14/11/2026",
         "season": 1,
         "episode": 27,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:15112026-mesimeriano-deltio-eidiseon",
         "title": "15/11/2026",
         "season": 1,
         "episode": 28,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:16112026-mesimeriano-deltio-eidiseon",
         "title": "16/11/2026",
         "season": 1,
         "episode": 29,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:17112026-mesimeriano-deltio-eidiseon",
         "title": "17/11/2026",
         "season": 1,
         "episode": 30,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:18112026-mesimeriano-deltio-eidiseon",
         "title": "18/11/2026",
         "season": 1,
         "episode": 31,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:19112026-mesimeriano-deltio-eidiseon",
         "title": "19/11/2026",
         "season": 1,
         "episode": 32,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:20112026-mesimeriano-deltio-eidiseon",
         "title": "20/11/2026",
         "season": 1,
         "episode": 33,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:21112026-mesimeriano-deltio-eidiseon",
         "title": "21/11/2026",
         "season": 1,
         "episode": 34,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:22112026-mesimeriano-deltio-eidiseon",
         "title": "22/11/2026",
         "season": 1,
         "episode": 35,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:23112026-mesimeriano-deltio-eidiseon",
         "title": "23/11/2026",
         "season": 1,
         "episode": 36,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:24112026-mesimeriano-deltio-eidiseon",
         "title": "24/11/2026",
         "season": 1,
         "episode": 37,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:25112026-mesimeriano-deltio-eidiseon",
         "title": "25/11/2026",
         "season": 1,
         "episode": 38,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:26112026-mesimeriano-deltio-eidiseon",
         "title": "26/11/2026",
         "season": 1,
         "episode": 39,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:27112026-mesimeriano-deltio-eidiseon",
         "title": "27/11/2026",
         "season": 1,
         "episode": 40,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:28112026-mesimeriano-deltio-eidiseon",
         "title": "28/11/2026",
         "season": 1,
         "episode": 41,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:29112026-mesimeriano-deltio-eidiseon",
         "title": "29/11/2026",
         "season": 1,
         "episode": 42,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:30112026-mesimeriano-deltio-eidiseon",
         "title": "30/11/2026",
         "season": 1,
         "episode": 43,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:12122026-mesimeriano-deltio-eidiseon",
         "title": "12/12/2026",
         "season": 1,
         "episode": 44,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:13122026-mesimeriano-deltio-eidiseon",
         "title": "13/12/2026",
         "season": 1,
         "episode": 45,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:14122026-mesimeriano-deltio-eidiseon",
         "title": "14/12/2026",
         "season": 1,
         "episode": 46,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:15122026-mesimeriano-deltio-eidiseon",
         "title": "15/12/2026",
         "season": 1,
         "episode": 47,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:16122026-mesimeriano-deltio-eidiseon",
         "title": "16/12/2026",
         "season": 1,
         "episode": 48,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:17122026-mesimeriano-deltio-eidiseon",
         "title": "17/12/2026",
         "season": 1,
         "episode": 49,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:18122026-mesimeriano-deltio-eidiseon",
         "title": "18/12/2026",
         "season": 1,
         "episode": 50,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:19122026-mesimeriano-deltio-eidiseon",
         "title": "19/12/2026",
         "season": 1,
         "episode": 51,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:20122026-mesimeriano-deltio-eidiseon",
         "title": "20/12/2026",
         "season": 1,
         "episode": 52,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:21122026-mesimeriano-deltio-eidiseon",
         "title": "21/12/2026",
         "season": 1,
         "episode": 53,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:22122026-mesimeriano-deltio-eidiseon",
         "title": "22/12/2026",
         "season": 1,
         "episode": 54,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:23122026-mesimeriano-deltio-eidiseon",
         "title": "23/12/2026",
         "season": 1,
         "episode": 55,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:24122026-mesimeriano-deltio-eidiseon",
         "title": "24/12/2026",
         "season": 1,
         "episode": 56,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:25122026-mesimeriano-deltio-eidiseon",
         "title": "25/12/2026",
         "season": 1,
         "episode": 57,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:26122026-mesimeriano-deltio-eidiseon",
         "title": "26/12/2026",
         "season": 1,
         "episode": 58,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:27122026-mesimeriano-deltio-eidiseon",
         "title": "27/12/2026",
         "season": 1,
         "episode": 59,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:28122026-mesimeriano-deltio-eidiseon",
         "title": "28/12/2026",
         "season": 1,
         "episode": 60,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:29122026-mesimeriano-deltio-eidiseon",
         "title": "29/12/2026",
         "season": 1,
         "episode": 61,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:30122026-mesimeriano-deltio-eidiseon",
         "title": "30/12/2026",
         "season": 1,
         "episode": 62,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:923c28e6:31122026-mesimeriano-deltio-eidiseon",
+        "title": "31/12/2026",
+        "season": 1,
+        "episode": 63,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:9122026-mesimeriano-deltio-eidiseon",
         "title": "9122026 Mesimeriano Deltio Eidiseon",
         "season": 1,
-        "episode": 63,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "episode": 64,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:8122026-mesimeriano-deltio-eidiseon",
         "title": "8122026 Mesimeriano Deltio Eidiseon",
         "season": 1,
-        "episode": 64,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "episode": 65,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:7122026-mesimeriano-deltio-eidiseon",
         "title": "7122026 Mesimeriano Deltio Eidiseon",
         "season": 1,
-        "episode": 65,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "episode": 66,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:6122026-mesimeriano-deltio-eidiseon",
         "title": "6122026 Mesimeriano Deltio Eidiseon",
         "season": 1,
-        "episode": 66,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "episode": 67,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:5122026-mesimeriano-deltio-eidiseon",
         "title": "5122026 Mesimeriano Deltio Eidiseon",
         "season": 1,
-        "episode": 67,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:923c28e6:4122026-mesimeriano-deltio-eidiseon",
-        "title": "4122026 Mesimeriano Deltio Eidiseon",
-        "season": 1,
         "episode": 68,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:9112026-mesimeriano-deltio-eidiseon",
         "title": "9112026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 69,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:8112026-mesimeriano-deltio-eidiseon",
         "title": "8112026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 70,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:7112026-mesimeriano-deltio-eidiseon",
         "title": "7112026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 71,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:6112026-mesimeriano-deltio-eidiseon",
         "title": "6112026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 72,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:9102026-mesimeriano-deltio-eidiseon",
         "title": "9102026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 73,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:8102026-mesimeriano-deltio-eidiseon",
         "title": "8102026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 74,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:7102026-mesimeriano-deltio-eidiseon",
         "title": "7102026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 75,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:3092026-mesimeriano-deltio-eidiseon",
         "title": "3092026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 76,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2992026-mesimeriano-deltio-eidiseon",
         "title": "2992026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 77,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2892026-mesimeriano-deltio-eidiseon",
         "title": "2892026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 78,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2792026-mesimeriano-deltio-eidiseon",
         "title": "2792026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 79,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2692026-mesimeriano-deltio-eidiseon",
         "title": "2692026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 80,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2592026-mesimeriano-deltio-eidiseon",
         "title": "2592026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 81,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2492026-mesimeriano-deltio-eidiseon",
         "title": "2492026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 82,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2392026-mesimeriano-deltio-eidiseon",
         "title": "2392026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 83,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2292026-mesimeriano-deltio-eidiseon",
         "title": "2292026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 84,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2192026-mesimeriano-deltio-eidiseon",
         "title": "2192026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 85,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2092026-mesimeriano-deltio-eidiseon",
         "title": "2092026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 86,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1992026-mesimeriano-deltio-eidiseon",
         "title": "1992026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 87,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1892026-mesimeriano-deltio-eidiseon",
         "title": "1892026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 88,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1792026-mesimeriano-deltio-eidiseon",
         "title": "1792026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 89,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1692026-mesimeriano-deltio-eidiseon",
         "title": "1692026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 90,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1592026-mesimeriano-deltio-eidiseon",
         "title": "1592026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 91,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1492026-mesimeriano-deltio-eidiseon",
         "title": "1492026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 92,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1392026-mesimeriano-deltio-eidiseon",
         "title": "1392026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 93,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1292026-mesimeriano-deltio-eidiseon",
         "title": "1292026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 94,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1192026-mesimeriano-deltio-eidiseon",
         "title": "1192026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 95,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1092026-mesimeriano-deltio-eidiseon",
         "title": "1092026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 96,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:992026-mesimeriano-deltio-eidiseon",
         "title": "992026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 97,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:892026-mesimeriano-deltio-eidiseon",
         "title": "892026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 98,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:792026-mesimeriano-deltio-eidiseon",
         "title": "792026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 99,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:692026-mesimeriano-deltio-eidiseon",
         "title": "692026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 100,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:3182026-mesimeriano-deltio-eidiseon",
         "title": "3182026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 101,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:3082026-mesimeriano-deltio-eidiseon",
         "title": "3082026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 102,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2982026-mesimeriano-deltio-eidiseon",
         "title": "2982026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 103,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2882026-mesimeriano-deltio-eidiseon",
         "title": "2882026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 104,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2782026-mesimeriano-deltio-eidiseon",
         "title": "2782026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 105,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2682026-mesimeriano-deltio-eidiseon",
         "title": "2682026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 106,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2582026-mesimeriano-deltio-eidiseon",
         "title": "2582026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 107,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2482026-mesimeriano-deltio-eidiseon",
         "title": "2482026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 108,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2382026-mesimeriano-deltio-eidiseon",
         "title": "2382026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 109,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2282026-mesimeriano-deltio-eidiseon",
         "title": "2282026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 110,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2182026-mesimeriano-deltio-eidiseon",
         "title": "2182026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 111,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2082026-mesimeriano-deltio-eidiseon",
         "title": "2082026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 112,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1982026-mesimeriano-deltio-eidiseon",
         "title": "1982026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 113,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1882026-mesimeriano-deltio-eidiseon",
         "title": "1882026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 114,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1782026-mesimeriano-deltio-eidiseon",
         "title": "1782026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 115,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1682026-mesimeriano-deltio-eidiseon",
         "title": "1682026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 116,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1582026-mesimeriano-deltio-eidiseon",
         "title": "1582026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 117,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1482026-mesimeriano-deltio-eidiseon",
         "title": "1482026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 118,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1382026-mesimeriano-deltio-eidiseon",
         "title": "1382026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 119,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1282026-mesimeriano-deltio-eidiseon",
         "title": "1282026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 120,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1182026-mesimeriano-deltio-eidiseon",
         "title": "1182026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 121,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1082026-mesimeriano-deltio-eidiseon",
         "title": "1082026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 122,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:982026-mesimeriano-deltio-eidiseon",
         "title": "982026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 123,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:882026-mesimeriano-deltio-eidiseon",
         "title": "882026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 124,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:782026-mesimeriano-deltio-eidiseon",
         "title": "782026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 125,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:3172026-mesimeriano-deltio-eidiseon",
         "title": "3172026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 126,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:3072026-mesimeriano-deltio-eidiseon",
         "title": "3072026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 127,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2972026-mesimeriano-deltio-eidiseon",
         "title": "2972026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 128,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2872026-mesimeriano-deltio-eidiseon",
         "title": "2872026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 129,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2772026-mesimeriano-deltio-eidiseon",
         "title": "2772026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 130,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2672026-mesimeriano-deltio-eidiseon",
         "title": "2672026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 131,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2572026-mesimeriano-deltio-eidiseon",
         "title": "2572026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 132,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2472026-mesimeriano-deltio-eidiseon",
         "title": "2472026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 133,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2372026-mesimeriano-deltio-eidiseon",
         "title": "2372026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 134,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2272026-mesimeriano-deltio-eidiseon",
         "title": "2272026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 135,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2172026-mesimeriano-deltio-eidiseon",
         "title": "2172026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 136,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2072026-mesimeriano-deltio-eidiseon",
         "title": "2072026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 137,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1972026-mesimeriano-deltio-eidiseon",
         "title": "1972026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 138,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1872026-mesimeriano-deltio-eidiseon",
         "title": "1872026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 139,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1772026-mesimeriano-deltio-eidiseon",
         "title": "1772026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 140,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1672026-mesimeriano-deltio-eidiseon",
         "title": "1672026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 141,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1572026-mesimeriano-deltio-eidiseon",
         "title": "1572026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 142,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1472026-mesimeriano-deltio-eidiseon",
         "title": "1472026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 143,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1372026-mesimeriano-deltio-eidiseon",
         "title": "1372026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 144,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1272026-mesimeriano-deltio-eidiseon",
         "title": "1272026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 145,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1172026-mesimeriano-deltio-eidiseon",
         "title": "1172026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 146,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1072026-mesimeriano-deltio-eidiseon",
         "title": "1072026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 147,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:972026-mesimeriano-deltio-eidiseon",
         "title": "972026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 148,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:872026-mesimeriano-deltio-eidiseon",
         "title": "872026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 149,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:772026-mesimeriano-deltio-eidiseon",
         "title": "772026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 150,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:3062026-mesimeriano-deltio-eidiseon",
         "title": "3062026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 151,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2962026-mesimeriano-deltio-eidiseon",
         "title": "2962026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 152,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2862026-mesimeriano-deltio-eidiseon",
         "title": "2862026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 153,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2762026-mesimeriano-deltio-eidiseon",
         "title": "2762026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 154,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2662026-mesimeriano-deltio-eidiseon",
         "title": "2662026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 155,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2562026-mesimeriano-deltio-eidiseon",
         "title": "2562026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 156,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2462026-mesimeriano-deltio-eidiseon",
         "title": "2462026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 157,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2362026-mesimeriano-deltio-eidiseon",
         "title": "2362026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 158,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2262026-mesimeriano-deltio-eidiseon",
         "title": "2262026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 159,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2162026-mesimeriano-deltio-eidiseon",
         "title": "2162026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 160,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:2062026-mesimeriano-deltio-eidiseon",
         "title": "2062026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 161,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1962026-mesimeriano-deltio-eidiseon",
         "title": "1962026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 162,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1862026-mesimeriano-deltio-eidiseon",
         "title": "1862026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 163,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1762026-mesimeriano-deltio-eidiseon",
         "title": "1762026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 164,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1662026-mesimeriano-deltio-eidiseon",
         "title": "1662026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 165,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1562026-mesimeriano-deltio-eidiseon",
         "title": "1562026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 166,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1462026-mesimeriano-deltio-eidiseon",
         "title": "1462026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 167,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1362026-mesimeriano-deltio-eidiseon",
         "title": "1362026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 168,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1262026-mesimeriano-deltio-eidiseon",
         "title": "1262026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 169,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1162026-mesimeriano-deltio-eidiseon",
         "title": "1162026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 170,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:1062026-mesimeriano-deltio-eidiseon",
         "title": "1062026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 171,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:962026-mesimeriano-deltio-eidiseon",
         "title": "962026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 172,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:862026-mesimeriano-deltio-eidiseon",
         "title": "862026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 173,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:762026-mesimeriano-deltio-eidiseon",
         "title": "762026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 174,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:662026-mesimeriano-deltio-eidiseon",
         "title": "662026 Mesimeriano Deltio Eidiseon",
         "season": 1,
         "episode": 175,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:923c28e6:attiki-i-mahi-me-tis-anazopuroseis-ti-leei-o-ekprosopos-tupou-purosvestikou-somatos",
         "title": "Attiki I Mahi Me Tis Anazopuroseis Ti Leei O Ekprosopos Tupou Purosvestikou Somatos",
         "season": 1,
         "episode": 176,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Eugenidis_1920x1004_2021-22.jpg"
       }
     ]
   }

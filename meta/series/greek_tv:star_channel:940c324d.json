@@ -3,50 +3,43 @@
     "id": "greek_tv:star_channel:940c324d",
     "type": "series",
     "name": "ΤΡΟΧΟΣ ΤΗΣ ΤΥΧΗΣ",
-    "poster": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png",
-    "background": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png",
+    "poster": "/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png",
+    "background": "/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png",
     "videos": [
-      {
-        "id": "greek_tv:star_channel:940c324d:17122026-trohos-tis-tuhis",
-        "title": "17/12/2026",
-        "season": 1,
-        "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
-      },
       {
         "id": "greek_tv:star_channel:940c324d:18122026-trohos-tis-tuhis",
         "title": "18/12/2026",
         "season": 1,
-        "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
+        "episode": 1,
+        "thumbnail": "/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:940c324d:21122026-trohos-tis-tuhis",
         "title": "21/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
+        "episode": 2,
+        "thumbnail": "/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:940c324d:22122026-trohos-tis-tuhis",
         "title": "22/12/2026",
         "season": 1,
-        "episode": 4,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
+        "episode": 3,
+        "thumbnail": "/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:940c324d:23122026-trohos-tis-tuhis",
         "title": "23/12/2026",
         "season": 1,
-        "episode": 5,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
+        "episode": 4,
+        "thumbnail": "/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:940c324d:24122026-trohos-tis-tuhis",
         "title": "24/12/2026",
         "season": 1,
-        "episode": 6,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
+        "episode": 5,
+        "thumbnail": "/tv/images/640x360/png/files/ttt_2026-27/final/troxos_tis_tuxis_2026-27-1920x1080.png"
       }
     ]
   }

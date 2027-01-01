@@ -3,92 +3,92 @@
     "id": "greek_tv:star_channel:5bcfe350",
     "type": "series",
     "name": "MINIBODS",
-    "poster": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png",
-    "background": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png",
+    "poster": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png",
+    "background": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png",
     "videos": [
       {
         "id": "greek_tv:star_channel:5bcfe350:bump-in-the-night",
         "title": "13/12/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:jeffs-messy-guest",
         "title": "13/12/2026",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:fruits-of-labor",
         "title": "13/12/2026",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:paint-time-trouble",
         "title": "20/12/2026",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:cracked",
         "title": "20/12/2026",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:cupcake-chaos",
         "title": "20/12/2026",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:snowhoof",
         "title": "27/12/2026",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:snowbod",
         "title": "27/12/2026",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:set-free-the-snack",
         "title": "27/12/2026",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:sick-day-trick",
         "title": "Sick Day Trick",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:lulus-big-adventure",
         "title": "Lulus Big Adventure",
         "season": 1,
         "episode": 11,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       },
       {
         "id": "greek_tv:star_channel:5bcfe350:halloween-treat-hunt",
         "title": "Halloween Treat Hunt",
         "season": 1,
         "episode": 12,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
+        "thumbnail": "/tv/images/640x360/png/files/starland/minibods-1920x1080.png"
       }
     ]
   }

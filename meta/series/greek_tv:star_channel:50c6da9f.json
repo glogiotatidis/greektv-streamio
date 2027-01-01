@@ -3,85 +3,85 @@
     "id": "greek_tv:star_channel:50c6da9f",
     "type": "series",
     "name": "THE WEASY FAMILY",
-    "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg",
-    "background": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg",
+    "poster": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg",
+    "background": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg",
     "videos": [
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-drone",
         "title": "13/12/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-makeover",
         "title": "13/12/2026",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-make-up",
         "title": "13/12/2026",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-movie-night",
         "title": "20/12/2026",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-robot-farmer",
         "title": "20/12/2026",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-grand-prix",
         "title": "27/12/2026",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-circus",
         "title": "27/12/2026",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-christmas",
         "title": "27/12/2026",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-rocket",
         "title": "Mission Rocket",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-invisible",
         "title": "Mission Invisible",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       },
       {
         "id": "greek_tv:star_channel:50c6da9f:mission-lost-sheep",
         "title": "Mission Lost Sheep",
         "season": 1,
         "episode": 11,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/the_weasy_family-1920x1080.jpg"
       }
     ]
   }

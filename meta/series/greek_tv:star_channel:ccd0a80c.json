@@ -3,71 +3,78 @@
     "id": "greek_tv:star_channel:ccd0a80c",
     "type": "series",
     "name": "STAR ΚΑΙΡΟΣ",
-    "poster": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg",
-    "background": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg",
+    "poster": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg",
+    "background": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg",
     "videos": [
       {
         "id": "greek_tv:star_channel:ccd0a80c:22122026-star-kairos",
         "title": "22/12/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:ccd0a80c:23122026-star-kairos",
         "title": "23/12/2026",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:ccd0a80c:24122026-star-kairos",
         "title": "24/12/2026",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:ccd0a80c:25122026-star-kairos",
         "title": "25/12/2026",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:ccd0a80c:26122026-star-kairos",
         "title": "26/12/2026",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:ccd0a80c:27122026-star-kairos",
         "title": "27/12/2026",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:ccd0a80c:28122026-star-kairos",
         "title": "28/12/2026",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:ccd0a80c:29122026-star-kairos",
         "title": "29/12/2026",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       },
       {
         "id": "greek_tv:star_channel:ccd0a80c:30122026-star-kairos",
         "title": "30/12/2026",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:ccd0a80c:31122026-star-kairos",
+        "title": "31/12/2026",
+        "season": 1,
+        "episode": 10,
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarKairos_1920x1004.jpg"
       }
     ]
   }

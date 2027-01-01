@@ -579,6 +579,13 @@
         "season": 3,
         "episode": 10,
         "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/ps058530-0010-parea-eortastiko-xristougennon-2026.jpg"
+      },
+      {
+        "id": "greek_tv:ert:24a6f915:parea-88",
+        "title": "Ρεβεγιόν Πρωτοχρονιάς",
+        "season": 3,
+        "episode": 11,
+        "thumbnail": "https://files2.app.ertflix.gr/files/psychagogia/parea/2026-2027/ps058530-0011-parea-eortastiki-ekpompi-2026.jpg"
       }
     ]
   }

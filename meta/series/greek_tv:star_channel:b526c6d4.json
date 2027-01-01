@@ -3,1233 +3,1233 @@
     "id": "greek_tv:star_channel:b526c6d4",
     "type": "series",
     "name": "ΔΕΛΤΙΟ ΕΙΔΗΣΕΩΝ ΣΤΗ ΝΟΗΜΑΤΙΚΗ",
-    "poster": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg",
-    "background": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg",
+    "poster": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg",
+    "background": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg",
     "videos": [
       {
         "id": "greek_tv:star_channel:b526c6d4:10102026-deltio-eidiseon-sti-noimatiki",
         "title": "10/10/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:11102026-deltio-eidiseon-sti-noimatiki",
         "title": "11/10/2026",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:12102026-deltio-eidiseon-sti-noimatiki",
         "title": "12/10/2026",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:13102026-deltio-eidiseon-sti-noimatiki",
         "title": "13/10/2026",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:14102026-deltio-eidiseon-sti-noimatiki",
         "title": "14/10/2026",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:15102026-deltio-eidiseon-sti-noimatiki",
         "title": "15/10/2026",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:16102026-deltio-eidiseon-sti-noimatiki",
         "title": "16/10/2026",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:17102026-deltio-eidiseon-sti-noimatiki",
         "title": "17/10/2026",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:18102026-deltio-eidiseon-sti-noimatiki",
         "title": "18/10/2026",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:19102026-deltio-eidiseon-sti-noimatiki",
         "title": "19/10/2026",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:20102026-deltio-eidiseon-sti-noimatiki",
         "title": "20/10/2026",
         "season": 1,
         "episode": 11,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:21102026-deltio-eidiseon-sti-noimatiki",
         "title": "21/10/2026",
         "season": 1,
         "episode": 12,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:22102026-deltio-eidiseon-sti-noimatiki",
         "title": "22/10/2026",
         "season": 1,
         "episode": 13,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:23102026-deltio-eidiseon-sti-noimatiki",
         "title": "23/10/2026",
         "season": 1,
         "episode": 14,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:24102026-deltio-eidiseon-sti-noimatiki",
         "title": "24/10/2026",
         "season": 1,
         "episode": 15,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:25102026-deltio-eidiseon-sti-noimatiki",
         "title": "25/10/2026",
         "season": 1,
         "episode": 16,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:26102026-deltio-eidiseon-sti-noimatiki",
         "title": "26/10/2026",
         "season": 1,
         "episode": 17,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:27102026-deltio-eidiseon-sti-noimatiki",
         "title": "27/10/2026",
         "season": 1,
         "episode": 18,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:28102026-deltio-eidiseon-sti-noimatiki",
         "title": "28/10/2026",
         "season": 1,
         "episode": 19,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:29102026-deltio-eidiseon-sti-noimatiki",
         "title": "29/10/2026",
         "season": 1,
         "episode": 20,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:30102026-deltio-eidiseon-sti-noimatiki",
         "title": "30/10/2026",
         "season": 1,
         "episode": 21,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:31102026-deltio-eidiseon-sti-noimatiki",
         "title": "31/10/2026",
         "season": 1,
         "episode": 22,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:10112026-deltio-eidiseon-sti-noimatiki",
         "title": "10/11/2026",
         "season": 1,
         "episode": 23,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:11112026-deltio-eidiseon-sti-noimatiki",
         "title": "11/11/2026",
         "season": 1,
         "episode": 24,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:12112026-deltio-eidiseon-sti-noimatiki",
         "title": "12/11/2026",
         "season": 1,
         "episode": 25,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:13112026-deltio-eidiseon-sti-noimatiki",
         "title": "13/11/2026",
         "season": 1,
         "episode": 26,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:14112026-deltio-eidiseon-sti-noimatiki",
         "title": "14/11/2026",
         "season": 1,
         "episode": 27,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:15112026-deltio-eidiseon-sti-noimatiki",
         "title": "15/11/2026",
         "season": 1,
         "episode": 28,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:16112026-deltio-eidiseon-sti-noimatiki",
         "title": "16/11/2026",
         "season": 1,
         "episode": 29,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:17112026-deltio-eidiseon-sti-noimatiki",
         "title": "17/11/2026",
         "season": 1,
         "episode": 30,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:18112026-deltio-eidiseon-sti-noimatiki",
         "title": "18/11/2026",
         "season": 1,
         "episode": 31,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:19112026-deltio-eidiseon-sti-noimatiki",
         "title": "19/11/2026",
         "season": 1,
         "episode": 32,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:20112026-deltio-eidiseon-sti-noimatiki",
         "title": "20/11/2026",
         "season": 1,
         "episode": 33,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:21112026-deltio-eidiseon-sti-noimatiki",
         "title": "21/11/2026",
         "season": 1,
         "episode": 34,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:22112026-deltio-eidiseon-sti-noimatiki",
         "title": "22/11/2026",
         "season": 1,
         "episode": 35,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:23112026-deltio-eidiseon-sti-noimatiki",
         "title": "23/11/2026",
         "season": 1,
         "episode": 36,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:24112026-deltio-eidiseon-sti-noimatiki",
         "title": "24/11/2026",
         "season": 1,
         "episode": 37,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:25112026-deltio-eidiseon-sti-noimatiki",
         "title": "25/11/2026",
         "season": 1,
         "episode": 38,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:26112026-deltio-eidiseon-sti-noimatiki",
         "title": "26/11/2026",
         "season": 1,
         "episode": 39,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:27112026-deltio-eidiseon-sti-noimatiki",
         "title": "27/11/2026",
         "season": 1,
         "episode": 40,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:28112026-deltio-eidiseon-sti-noimatiki",
         "title": "28/11/2026",
         "season": 1,
         "episode": 41,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:29112026-deltio-eidiseon-sti-noimatiki",
         "title": "29/11/2026",
         "season": 1,
         "episode": 42,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:30112026-deltio-eidiseon-sti-noimatiki",
         "title": "30/11/2026",
         "season": 1,
         "episode": 43,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:12122026-deltio-eidiseon-sti-noimatiki",
         "title": "12/12/2026",
         "season": 1,
         "episode": 44,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:13122026-deltio-eidiseon-sti-noimatiki",
         "title": "13/12/2026",
         "season": 1,
         "episode": 45,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:14122026-deltio-eidiseon-sti-noimatiki",
         "title": "14/12/2026",
         "season": 1,
         "episode": 46,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:15122026-deltio-eidiseon-sti-noimatiki",
         "title": "15/12/2026",
         "season": 1,
         "episode": 47,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:16122026-deltio-eidiseon-sti-noimatiki",
         "title": "16/12/2026",
         "season": 1,
         "episode": 48,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:17122026-deltio-eidiseon-sti-noimatiki",
         "title": "17/12/2026",
         "season": 1,
         "episode": 49,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:18122026-deltio-eidiseon-sti-noimatiki",
         "title": "18/12/2026",
         "season": 1,
         "episode": 50,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:19122026-deltio-eidiseon-sti-noimatiki",
         "title": "19/12/2026",
         "season": 1,
         "episode": 51,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:20122026-deltio-eidiseon-sti-noimatiki",
         "title": "20/12/2026",
         "season": 1,
         "episode": 52,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:21122026-deltio-eidiseon-sti-noimatiki",
         "title": "21/12/2026",
         "season": 1,
         "episode": 53,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:22122026-deltio-eidiseon-sti-noimatiki",
         "title": "22/12/2026",
         "season": 1,
         "episode": 54,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:23122026-deltio-eidiseon-sti-noimatiki",
         "title": "23/12/2026",
         "season": 1,
         "episode": 55,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:24122026-deltio-eidiseon-sti-noimatiki",
         "title": "24/12/2026",
         "season": 1,
         "episode": 56,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:25122026-deltio-eidiseon-sti-noimatiki",
         "title": "25/12/2026",
         "season": 1,
         "episode": 57,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:26122026-deltio-eidiseon-sti-noimatiki",
         "title": "26/12/2026",
         "season": 1,
         "episode": 58,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:27122026-deltio-eidiseon-sti-noimatiki",
         "title": "27/12/2026",
         "season": 1,
         "episode": 59,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:28122026-deltio-eidiseon-sti-noimatiki",
         "title": "28/12/2026",
         "season": 1,
         "episode": 60,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:29122026-deltio-eidiseon-sti-noimatiki",
         "title": "29/12/2026",
         "season": 1,
         "episode": 61,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:30122026-deltio-eidiseon-sti-noimatiki",
         "title": "30/12/2026",
         "season": 1,
         "episode": 62,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+      },
+      {
+        "id": "greek_tv:star_channel:b526c6d4:31122026-deltio-eidiseon-sti-noimatiki",
+        "title": "31/12/2026",
+        "season": 1,
+        "episode": 63,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:9122026-deltio-eidiseon-sti-noimatiki",
         "title": "9122026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
-        "episode": 63,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "episode": 64,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:8122026-deltio-eidiseon-sti-noimatiki",
         "title": "8122026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
-        "episode": 64,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "episode": 65,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:7122026-deltio-eidiseon-sti-noimatiki",
         "title": "7122026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
-        "episode": 65,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "episode": 66,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:6122026-deltio-eidiseon-sti-noimatiki",
         "title": "6122026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
-        "episode": 66,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "episode": 67,
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:5122026-deltio-eidiseon-sti-noimatiki",
         "title": "5122026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
-        "episode": 67,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
-      },
-      {
-        "id": "greek_tv:star_channel:b526c6d4:4122026-deltio-eidiseon-sti-noimatiki",
-        "title": "4122026 Deltio Eidiseon Sti Noimatiki",
-        "season": 1,
         "episode": 68,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:9112026-deltio-eidiseon-sti-noimatiki",
         "title": "9112026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 69,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:8112026-deltio-eidiseon-sti-noimatiki",
         "title": "8112026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 70,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:7112026-deltio-eidiseon-sti-noimatiki",
         "title": "7112026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 71,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:6112026-deltio-eidiseon-sti-noimatiki",
         "title": "6112026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 72,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:9102026-deltio-eidiseon-sti-noimatiki",
         "title": "9102026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 73,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:8102026-deltio-eidiseon-sti-noimatiki",
         "title": "8102026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 74,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:7102026-deltio-eidiseon-sti-noimatiki",
         "title": "7102026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 75,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:3092026-deltio-eidiseon-sti-noimatiki",
         "title": "3092026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 76,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2992026-deltio-eidiseon-sti-noimatiki",
         "title": "2992026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 77,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2892026-deltio-eidiseon-sti-noimatiki",
         "title": "2892026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 78,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2792026-deltio-eidiseon-sti-noimatiki",
         "title": "2792026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 79,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2692026-deltio-eidiseon-sti-noimatiki",
         "title": "2692026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 80,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2592026-deltio-eidiseon-sti-noimatiki",
         "title": "2592026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 81,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2492026-deltio-eidiseon-sti-noimatiki",
         "title": "2492026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 82,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2392026-deltio-eidiseon-sti-noimatiki",
         "title": "2392026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 83,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2292026-deltio-eidiseon-sti-noimatiki",
         "title": "2292026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 84,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2192026-deltio-eidiseon-sti-noimatiki",
         "title": "2192026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 85,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2092026-deltio-eidiseon-sti-noimatiki",
         "title": "2092026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 86,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1992026-deltio-eidiseon-sti-noimatiki",
         "title": "1992026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 87,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1892026-deltio-eidiseon-sti-noimatiki",
         "title": "1892026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 88,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1792026-deltio-eidiseon-sti-noimatiki",
         "title": "1792026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 89,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1692026-deltio-eidiseon-sti-noimatiki",
         "title": "1692026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 90,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1592026-deltio-eidiseon-sti-noimatiki",
         "title": "1592026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 91,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1492026-deltio-eidiseon-sti-noimatiki",
         "title": "1492026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 92,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1392026-deltio-eidiseon-sti-noimatiki",
         "title": "1392026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 93,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1292026-deltio-eidiseon-sti-noimatiki",
         "title": "1292026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 94,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1192026-deltio-eidiseon-sti-noimatiki",
         "title": "1192026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 95,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1092026-deltio-eidiseon-sti-noimatiki",
         "title": "1092026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 96,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:992026-deltio-eidiseon-sti-noimatiki",
         "title": "992026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 97,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:892026-deltio-eidiseon-sti-noimatiki",
         "title": "892026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 98,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:792026-deltio-eidiseon-sti-noimatiki",
         "title": "792026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 99,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:692026-deltio-eidiseon-sti-noimatiki",
         "title": "692026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 100,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:3182026-deltio-eidiseon-sti-noimatiki",
         "title": "3182026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 101,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:3082026-deltio-eidiseon-sti-noimatiki",
         "title": "3082026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 102,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2982026-deltio-eidiseon-sti-noimatiki",
         "title": "2982026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 103,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2882026-deltio-eidiseon-sti-noimatiki",
         "title": "2882026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 104,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2782026-deltio-eidiseon-sti-noimatiki",
         "title": "2782026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 105,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2682026-deltio-eidiseon-sti-noimatiki",
         "title": "2682026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 106,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2582026-deltio-eidiseon-sti-noimatiki",
         "title": "2582026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 107,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2482026-deltio-eidiseon-sti-noimatiki",
         "title": "2482026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 108,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2382026-deltio-eidiseon-sti-noimatiki",
         "title": "2382026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 109,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2282026-deltio-eidiseon-sti-noimatiki",
         "title": "2282026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 110,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2182026-deltio-eidiseon-sti-noimatiki",
         "title": "2182026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 111,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2082026-deltio-eidiseon-sti-noimatiki",
         "title": "2082026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 112,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1982026-deltio-eidiseon-sti-noimatiki",
         "title": "1982026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 113,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1882026-deltio-eidiseon-sti-noimatiki",
         "title": "1882026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 114,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1782026-deltio-eidiseon-sti-noimatiki",
         "title": "1782026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 115,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1682026-deltio-eidiseon-sti-noimatiki",
         "title": "1682026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 116,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1582026-deltio-eidiseon-sti-noimatiki",
         "title": "1582026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 117,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1482026-deltio-eidiseon-sti-noimatiki",
         "title": "1482026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 118,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1382026-deltio-eidiseon-sti-noimatiki",
         "title": "1382026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 119,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1282026-deltio-eidiseon-sti-noimatiki",
         "title": "1282026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 120,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1182026-deltio-eidiseon-sti-noimatiki",
         "title": "1182026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 121,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1082026-deltio-eidiseon-sti-noimatiki",
         "title": "1082026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 122,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:982026-deltio-eidiseon-sti-noimatiki",
         "title": "982026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 123,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:882026-deltio-eidiseon-sti-noimatiki",
         "title": "882026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 124,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:782026-deltio-eidiseon-sti-noimatiki",
         "title": "782026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 125,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:3172026-deltio-eidiseon-sti-noimatiki",
         "title": "3172026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 126,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:3072026-deltio-eidiseon-sti-noimatiki",
         "title": "3072026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 127,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2972026-deltio-eidiseon-sti-noimatiki",
         "title": "2972026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 128,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2872026-deltio-eidiseon-sti-noimatiki",
         "title": "2872026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 129,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2772026-deltio-eidiseon-sti-noimatiki",
         "title": "2772026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 130,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2672026-deltio-eidiseon-sti-noimatiki",
         "title": "2672026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 131,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2572026-deltio-eidiseon-sti-noimatiki",
         "title": "2572026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 132,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2472026-deltio-eidiseon-sti-noimatiki",
         "title": "2472026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 133,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2372026-deltio-eidiseon-sti-noimatiki",
         "title": "2372026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 134,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2272026-deltio-eidiseon-sti-noimatiki",
         "title": "2272026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 135,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2172026-deltio-eidiseon-sti-noimatiki",
         "title": "2172026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 136,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2072026-deltio-eidiseon-sti-noimatiki",
         "title": "2072026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 137,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1972026-deltio-eidiseon-sti-noimatiki",
         "title": "1972026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 138,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1872026-deltio-eidiseon-sti-noimatiki",
         "title": "1872026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 139,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1772026-deltio-eidiseon-sti-noimatiki",
         "title": "1772026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 140,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1672026-deltio-eidiseon-sti-noimatiki",
         "title": "1672026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 141,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1572026-deltio-eidiseon-sti-noimatiki",
         "title": "1572026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 142,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1472026-deltio-eidiseon-sti-noimatiki",
         "title": "1472026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 143,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1372026-deltio-eidiseon-sti-noimatiki",
         "title": "1372026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 144,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1272026-deltio-eidiseon-sti-noimatiki",
         "title": "1272026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 145,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1172026-deltio-eidiseon-sti-noimatiki",
         "title": "1172026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 146,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1072026-deltio-eidiseon-sti-noimatiki",
         "title": "1072026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 147,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:972026-deltio-eidiseon-sti-noimatiki",
         "title": "972026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 148,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:872026-deltio-eidiseon-sti-noimatiki",
         "title": "872026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 149,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:772026-deltio-eidiseon-sti-noimatiki",
         "title": "772026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 150,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:3062026-deltio-eidiseon-sti-noimatiki",
         "title": "3062026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 151,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2962026-deltio-eidiseon-sti-noimatiki",
         "title": "2962026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 152,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2862026-deltio-eidiseon-sti-noimatiki",
         "title": "2862026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 153,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2762026-deltio-eidiseon-sti-noimatiki",
         "title": "2762026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 154,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2662026-deltio-eidiseon-sti-noimatiki",
         "title": "2662026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 155,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2562026-deltio-eidiseon-sti-noimatiki",
         "title": "2562026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 156,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2462026-deltio-eidiseon-sti-noimatiki",
         "title": "2462026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 157,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2362026-deltio-eidiseon-sti-noimatiki",
         "title": "2362026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 158,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2262026-deltio-eidiseon-sti-noimatiki",
         "title": "2262026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 159,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2162026-deltio-eidiseon-sti-noimatiki",
         "title": "2162026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 160,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:2062026-deltio-eidiseon-sti-noimatiki",
         "title": "2062026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 161,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1962026-deltio-eidiseon-sti-noimatiki",
         "title": "1962026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 162,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1862026-deltio-eidiseon-sti-noimatiki",
         "title": "1862026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 163,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1762026-deltio-eidiseon-sti-noimatiki",
         "title": "1762026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 164,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1662026-deltio-eidiseon-sti-noimatiki",
         "title": "1662026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 165,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1562026-deltio-eidiseon-sti-noimatiki",
         "title": "1562026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 166,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1462026-deltio-eidiseon-sti-noimatiki",
         "title": "1462026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 167,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1362026-deltio-eidiseon-sti-noimatiki",
         "title": "1362026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 168,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1262026-deltio-eidiseon-sti-noimatiki",
         "title": "1262026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 169,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1162026-deltio-eidiseon-sti-noimatiki",
         "title": "1162026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 170,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:1062026-deltio-eidiseon-sti-noimatiki",
         "title": "1062026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 171,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:962026-deltio-eidiseon-sti-noimatiki",
         "title": "962026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 172,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:862026-deltio-eidiseon-sti-noimatiki",
         "title": "862026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 173,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:762026-deltio-eidiseon-sti-noimatiki",
         "title": "762026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 174,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       },
       {
         "id": "greek_tv:star_channel:b526c6d4:662026-deltio-eidiseon-sti-noimatiki",
         "title": "662026 Deltio Eidiseon Sti Noimatiki",
         "season": 1,
         "episode": 175,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
+        "thumbnail": "/tv/images/640x360/2/jpg/files/Tragomallou_1920x1004_2021-22.jpg"
       }
     ]
   }

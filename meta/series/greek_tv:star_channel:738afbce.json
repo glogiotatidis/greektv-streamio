@@ -3,15 +3,15 @@
     "id": "greek_tv:star_channel:738afbce",
     "type": "series",
     "name": "Ο ΝΤΑΓΚ ΑΠΟΣΥΝΔΕΕΤΑΙ (DOUG UNPLUGS)",
-    "poster": "https://www.star.gr/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg",
-    "background": "https://www.star.gr/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg",
+    "poster": "/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg",
+    "background": "/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg",
     "videos": [
       {
         "id": "greek_tv:star_channel:738afbce:carnival-bots-busy-bots",
         "title": "26/12/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg"
+        "thumbnail": "/tv/images/640x360/jpg/files/starland/doug_unplugs-1920x1080.jpg"
       }
     ]
   }

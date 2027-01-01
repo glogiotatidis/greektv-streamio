@@ -3,29 +3,29 @@
     "id": "greek_tv:star_channel:4922bd32",
     "type": "series",
     "name": "1% CLUB",
-    "poster": "https://www.star.gr/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png",
-    "background": "https://www.star.gr/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png",
+    "poster": "/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png",
+    "background": "/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png",
     "videos": [
       {
         "id": "greek_tv:star_channel:4922bd32:11122026-1-club",
         "title": "11/12/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png"
+        "thumbnail": "/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png"
       },
       {
         "id": "greek_tv:star_channel:4922bd32:18122026-1-club",
         "title": "18/12/2026",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png"
+        "thumbnail": "/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png"
       },
       {
         "id": "greek_tv:star_channel:4922bd32:4122026-1-club",
         "title": "4122026 1 Club",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png"
+        "thumbnail": "/tv/images/640x360/png/files/1_percent_club/semifinal/1_percent_club-1920x1080-semifinal.png"
       }
     ]
   }

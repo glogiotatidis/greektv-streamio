@@ -7,92 +7,92 @@
     "background": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg",
     "videos": [
       {
+        "id": "greek_tv:ant1:4c6ac268:xqndvchujjsob8n0k4fm0aw7",
+        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 31/12/2026",
+        "season": 1,
+        "episode": 1,
+        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
+      },
+      {
         "id": "greek_tv:ant1:4c6ac268:l2t6ilg7ut1npnimhcjf17yd",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 30/12/2026",
         "season": 1,
-        "episode": 1,
+        "episode": 2,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:u6i96mv9lnloodtmeg99y4r6",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 29/12/2026",
         "season": 1,
-        "episode": 2,
+        "episode": 3,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
         "id": "greek_tv:ant1:4c6ac268:b94rlafvqn9d7li2209e7wq3",
         "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 28/12/2026",
         "season": 1,
-        "episode": 3,
-        "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
-      },
-      {
-        "id": "greek_tv:ant1:4c6ac268:qvnsm2ov6ft9h1zv140ce8bv",
-        "title": "ΚΑΛΗΜΕΡΑ ΕΛΛΑΔΑ – 24/12/2026",
-        "season": 1,
         "episode": 4,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:sfuj1t6wu05tth8qayx201u0",
-        "title": "Ο Αιμίλιος Βουγιουκλάκης, διοικητής Ασκληπιείου Βούλας, μιλάει στο Καλημέρα Ελλάδα - 30/12/2026 Σαρώνουν Γρίπη Α και κορονοϊός - Μεγάλη πίεση σε νοσοκομεία και φαρμακεία.",
+        "id": "greek_tv:ant1:4c6ac268:m1evkvdva4rtzdkt02hs63qq",
+        "title": "Δίκη Υποκλοπών: Η Α. Παπαδάκη, δικηγ. Χρ. Σπίρτζη και ο Δ. Αναστασόπουλος, στο Καλημέρα Ελλάδα - 31/12/2026 Θύελλα αντιδράσεων από την απόφαση Μητσοτάκη.",
         "season": 1,
         "episode": 5,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:vinj1m9v6s7noyajfiekovnk",
-        "title": "Εισαγγελική έρευνα για τη στάση Δημητριάδη στη δίκη των υποκλοπών - Καλημέρα Ελλάδα - 30/12/2026 Ο Ζαχαρίας Κεσσές και ο Γιώργος Βήτας, μιλούν στο Καλημέρα Ελλάδα.",
+        "id": "greek_tv:ant1:4c6ac268:yyf4hwg1u6c8314npz59mnj6",
+        "title": "Τα κάλαντα της Πρωτοχρονιάς στο πλατό του Καλημέρα Ελλάδα - 31/12/2026 Τα κάλαντα της Πρωτοχρονιάς από τη Λακωνική Σχολή των Εκπαιδευτηρίων Φραγκή.",
         "season": 1,
         "episode": 6,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:fws8r67z9fhz7nu7owwqq4wm",
-        "title": "Αρχή για το ξέπλυμα: Αδήλωτες περιουσίες άνω των 10. εκατ. ευρώ - Καλημέρα Ελλάδα - 30/12/2026 Οι φορολογικές μας υποχρεώσεις μέχρι το τέλος του χρόνου.",
+        "id": "greek_tv:ant1:4c6ac268:lr0mr3mlmq0aax1om0cw1sit",
+        "title": "Στέιτ Ντιπάρτμεντ: \"Κρίσιμο βήμα\" η απομάκρυνση των S-400 - Καλημέρα Ελλάδα - 31/12/2026 Ινδονησία, Αιθιοπία, Εμιράτα και ο δρόμος προς τα F-35 μέσω Κογκρέσου.",
         "season": 1,
         "episode": 7,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:s6hz97fci2a80ch6a8n7n1tq",
-        "title": "Θεσσαλονίκη: Άνδρας έπεσε με το αυτοκίνητό του στον Θερμαϊκό - Καλημέρα Ελλάδα - 30/12/2026 Ανασύρθηκε χωρίς τις αισθήσεις του.",
+        "id": "greek_tv:ant1:4c6ac268:mkk0ybshtunb11bzy1yo33ub",
+        "title": "Νοσ. \"Σωτηρία\": Εμφανίστηκαν ποντίκια - Κλείνουν σήμερα τα μαγειρία - Καλημέρα Ελλάδα - 31/12/2026",
         "season": 1,
         "episode": 8,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:i8m9dszew2r44ln4h08w6qrd",
-        "title": "Στην Επιτροπή Εξωτερικών Σχέσεων της αμερικανικής Γερουσίας ο Κρις Πάππας - Καλημέρα Ελλάδα - 30/12/2026",
+        "id": "greek_tv:ant1:4c6ac268:rohlmto0g1unilkmeldzh555",
+        "title": "Τα κάλαντα της Πρωτοχρονιάς από τον Σύλλογο Ποντίων Καλαριάς \"Οι Μίθριοι\" - Καλημέρα Ελλάδα - 31/12/2026 Μουσικές, πολιτισμός και ιστορία.",
         "season": 1,
         "episode": 9,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:cuf0x1p6cklj9qitbvkprc1o",
-        "title": "Τζιχαντιστές αποκεφάλισαν 34 χριστιανούς - Καλημέρα Ελλάδα - 30/12/2026 Καταδίκη από το ελληνικό ΥΠ.ΕΞ. για τη σφαγή χριστιανών.",
+        "id": "greek_tv:ant1:4c6ac268:jhfgzk7r8pkcyhozjal94idd",
+        "title": "Νέα Ζηλανδία: Πρωτοχρονιά με τον μοναδικό Έλληνα στο Ουακίκι - Καλημέρα Ελλάδα - 31/12/2026",
         "season": 1,
         "episode": 10,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:bwujihc397oahlyz779dycr2",
-        "title": "Ο Δημήτρης Παπαστεργίου, υπουργός Ψηφιακής Διακυβέρνησης και Τεχνητής Νοημοσύνης, στο Καλημέρα Ελλάδα - 30/12/2026 Δ. Παπαστεργίου: \"Η τεχνητή νοημοσύνη θα ανατρέψει ό,τι ξέραμε μέχρι τώρα\".",
+        "id": "greek_tv:ant1:4c6ac268:egay44xebynsx5u5frzxm9cp",
+        "title": "Ο Μιχάλης Χρυσοχοΐδης, υπουργός Προστασίας του Πολίτη, στο Καλημέρα Ελλάδα – 31/12/2026 Μιχάλης Χρυσοχοΐδης: \"Σύντομα θα εφαρμόσουμε το ναρκοτέστ\".",
         "season": 1,
         "episode": 11,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:izyfp3kuw28w0gxyjsjwcfol",
-        "title": "Γιατί \"πάγωσε\" η αλλαγή του εκλογικού νόμου - Καλημέρα Ελλάδα - 30/12/2026 Ο Γ. Βρεττάκος και ο Ν. Φαραντούρης, μιλούν στο Καλημέρα Ελλάδα.",
+        "id": "greek_tv:ant1:4c6ac268:nguc4jw44va39khy0okma0vl",
+        "title": "Όχι υπουργοί στη δίκη των υποκλοπών - Θύελλα αντιδράσεων από την απόφαση Μητσοτάκη - Καλημέρα Ελλάδα - 31/12/2026 Η Μαρία Συρεγγέλα και η Άννα Παπαδοπούλου, μιλούν στο Καλημέρα Ελλάδα.",
         "season": 1,
         "episode": 12,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"
       },
       {
-        "id": "greek_tv:ant1:4c6ac268:ymq4sdn3akbrzsd6zwmaozcj",
-        "title": "Καιρός - Καλημέρα Ελλάδα - 28/12/2026 Ο Ανδρέας Ζάβαλης μας ενημερώνει για τον καιρό.",
+        "id": "greek_tv:ant1:4c6ac268:z0go2fjya707a3g1simrci4q",
+        "title": "Καιρός - Καλημέρα Ελλάδα - 31/12/2026 Η Χαρά Μάλεση μας ενημερώνει για τον καιρό.",
         "season": 1,
         "episode": 13,
         "thumbnail": "https://www.antenna.gr/imgHandler/1920/Header_1920x780_Kalimera_Ellada_b434e69395.jpg"

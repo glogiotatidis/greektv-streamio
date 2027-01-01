@@ -3,484 +3,484 @@
     "id": "greek_tv:star_channel:312da8f0",
     "type": "series",
     "name": "STARS SYSTEM",
-    "poster": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg",
-    "background": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg",
+    "poster": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg",
+    "background": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg",
     "videos": [
       {
         "id": "greek_tv:star_channel:312da8f0:12102026-stars-system",
         "title": "12/10/2026",
         "season": 1,
         "episode": 1,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:13102026-stars-system",
         "title": "13/10/2026",
         "season": 1,
         "episode": 2,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:14102026-stars-system",
         "title": "14/10/2026",
         "season": 1,
         "episode": 3,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:15102026-stars-system",
         "title": "15/10/2026",
         "season": 1,
         "episode": 4,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:16102026-stars-system",
         "title": "16/10/2026",
         "season": 1,
         "episode": 5,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:19102026-stars-system",
         "title": "19/10/2026",
         "season": 1,
         "episode": 6,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:20102026-stars-system",
         "title": "20/10/2026",
         "season": 1,
         "episode": 7,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:21102026-stars-system",
         "title": "21/10/2026",
         "season": 1,
         "episode": 8,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:22102026-stars-system",
         "title": "22/10/2026",
         "season": 1,
         "episode": 9,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:23102026-stars-system",
         "title": "23/10/2026",
         "season": 1,
         "episode": 10,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:26102026-stars-system",
         "title": "26/10/2026",
         "season": 1,
         "episode": 11,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:27102026-stars-system",
         "title": "27/10/2026",
         "season": 1,
         "episode": 12,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:29102026-stars-system",
         "title": "29/10/2026",
         "season": 1,
         "episode": 13,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:30102026-stars-system",
         "title": "30/10/2026",
         "season": 1,
         "episode": 14,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:02112026-stars-system",
         "title": "02/11/2026",
         "season": 1,
         "episode": 15,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:03112026-stars-system",
         "title": "03/11/2026",
         "season": 1,
         "episode": 16,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:10112026-stars-system",
         "title": "10/11/2026",
         "season": 1,
         "episode": 17,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:11112026-stars-system",
         "title": "11/11/2026",
         "season": 1,
         "episode": 18,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:12112026-stars-system",
         "title": "12/11/2026",
         "season": 1,
         "episode": 19,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:13112026-stars-system",
         "title": "13/11/2026",
         "season": 1,
         "episode": 20,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:16112026-stars-system",
         "title": "16/11/2026",
         "season": 1,
         "episode": 21,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:17112026-stars-system",
         "title": "17/11/2026",
         "season": 1,
         "episode": 22,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:18112026-stars-system",
         "title": "18/11/2026",
         "season": 1,
         "episode": 23,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:19112026-stars-system",
         "title": "19/11/2026",
         "season": 1,
         "episode": 24,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:20112026-stars-system",
         "title": "20/11/2026",
         "season": 1,
         "episode": 25,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:23112026-stars-system",
         "title": "23/11/2026",
         "season": 1,
         "episode": 26,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:24112026-stars-system",
         "title": "24/11/2026",
         "season": 1,
         "episode": 27,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:25112026-stars-system",
         "title": "25/11/2026",
         "season": 1,
         "episode": 28,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:26112026-stars-system",
         "title": "26/11/2026",
         "season": 1,
         "episode": 29,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:27112026-stars-system",
         "title": "27/11/2026",
         "season": 1,
         "episode": 30,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:30112026-stars-system",
         "title": "30/11/2026",
         "season": 1,
         "episode": 31,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:01122026-stars-system",
         "title": "01/12/2026",
         "season": 1,
         "episode": 32,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:02122026-stars-system",
         "title": "02/12/2026",
         "season": 1,
         "episode": 33,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:10122026-stars-system",
         "title": "10/12/2026",
         "season": 1,
         "episode": 34,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:11122026-stars-system",
         "title": "11/12/2026",
         "season": 1,
         "episode": 35,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:14122026-stars-system",
         "title": "14/12/2026",
         "season": 1,
         "episode": 36,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:15122026-stars-system",
         "title": "15/12/2026",
         "season": 1,
         "episode": 37,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:16122026-stars-system",
         "title": "16/12/2026",
         "season": 1,
         "episode": 38,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:17122026-stars-system",
         "title": "17/12/2026",
         "season": 1,
         "episode": 39,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:18122026-stars-system",
         "title": "18/12/2026",
         "season": 1,
         "episode": 40,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:21122026-stars-system",
         "title": "21/12/2026",
         "season": 1,
         "episode": 41,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:22122026-stars-system",
         "title": "22/12/2026",
         "season": 1,
         "episode": 42,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:23122026-stars-system",
         "title": "23/12/2026",
         "season": 1,
         "episode": 43,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:24122026-stars-system",
         "title": "24/12/2026",
         "season": 1,
         "episode": 44,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:9122026-stars-system",
         "title": "9122026 Stars System",
         "season": 1,
         "episode": 45,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:8122026-stars-system",
         "title": "8122026 Stars System",
         "season": 1,
         "episode": 46,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:7122026-stars-system",
         "title": "7122026 Stars System",
         "season": 1,
         "episode": 47,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:4122026-stars-system",
         "title": "4122026 Stars System",
         "season": 1,
         "episode": 48,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:3122026-stars-system",
         "title": "3122026 Stars System",
         "season": 1,
         "episode": 49,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:9112026-stars-system",
         "title": "9112026 Stars System",
         "season": 1,
         "episode": 50,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:6112026-stars-system",
         "title": "6112026 Stars System",
         "season": 1,
         "episode": 51,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:5112026-stars-system",
         "title": "5112026 Stars System",
         "season": 1,
         "episode": 52,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:4112026-stars-system",
         "title": "4112026 Stars System",
         "season": 1,
         "episode": 53,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:9102026-stars-system",
         "title": "9102026 Stars System",
         "season": 1,
         "episode": 54,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:8102026-stars-system",
         "title": "8102026 Stars System",
         "season": 1,
         "episode": 55,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:7102026-stars-system",
         "title": "7102026 Stars System",
         "season": 1,
         "episode": 56,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:6102026-stars-system",
         "title": "6102026 Stars System",
         "season": 1,
         "episode": 57,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:5102026-stars-system",
         "title": "5102026 Stars System",
         "season": 1,
         "episode": 58,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:2102026-stars-system",
         "title": "2102026 Stars System",
         "season": 1,
         "episode": 59,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:1102026-stars-system",
         "title": "1102026 Stars System",
         "season": 1,
         "episode": 60,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:3092026-stars-system",
         "title": "3092026 Stars System",
         "season": 1,
         "episode": 61,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:2992026-stars-system",
         "title": "2992026 Stars System",
         "season": 1,
         "episode": 62,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:2892026-stars-system",
         "title": "2892026 Stars System",
         "season": 1,
         "episode": 63,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:2592026-stars-system",
         "title": "2592026 Stars System",
         "season": 1,
         "episode": 64,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:2492026-stars-system",
         "title": "2492026 Stars System",
         "season": 1,
         "episode": 65,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:2392026-stars-system",
         "title": "2392026 Stars System",
         "season": 1,
         "episode": 66,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:2292026-stars-system",
         "title": "2292026 Stars System",
         "season": 1,
         "episode": 67,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       },
       {
         "id": "greek_tv:star_channel:312da8f0:2192026-stars-system",
         "title": "2192026 Stars System",
         "season": 1,
         "episode": 68,
-        "thumbnail": "https://www.star.gr/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
+        "thumbnail": "/tv/images/640x360/3/jpg/files/StarsSystem_1920x1004a_2021-22_logo.jpg"
       }
     ]
   }
